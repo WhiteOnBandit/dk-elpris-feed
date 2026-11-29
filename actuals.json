@@ -1,299 +1,11 @@
 {
-  "generated_at": "2026-11-28T12:35:48Z",
+  "generated_at": "2026-11-29T12:35:48Z",
   "dataset": "DayAheadPrices",
   "resolution": "PT1H",
-  "known_day_ahead_until": "2026-11-29T23:00:00Z",
+  "known_day_ahead_until": "2026-11-30T23:00:00Z",
   "source": "Energinet Data Service, DayAheadPrices, middel pr. time",
   "total": 214,
   "records": [
-    {
-      "TimeUTC": "2026-11-25T12:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 233.619999,
-      "DayAheadPriceDKK": 1746.122595
-    },
-    {
-      "TimeUTC": "2026-11-25T12:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 318.692505,
-      "DayAheadPriceDKK": 2381.971521
-    },
-    {
-      "TimeUTC": "2026-11-25T13:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 260.657493,
-      "DayAheadPriceDKK": 1948.206238
-    },
-    {
-      "TimeUTC": "2026-11-25T13:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 324.005005,
-      "DayAheadPriceDKK": 2421.678208
-    },
-    {
-      "TimeUTC": "2026-11-25T14:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 284.82,
-      "DayAheadPriceDKK": 2128.801642
-    },
-    {
-      "TimeUTC": "2026-11-25T14:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 352.23999,
-      "DayAheadPriceDKK": 2632.712135
-    },
-    {
-      "TimeUTC": "2026-11-25T15:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 298.607506,
-      "DayAheadPriceDKK": 2231.85222
-    },
-    {
-      "TimeUTC": "2026-11-25T15:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 332.897499,
-      "DayAheadPriceDKK": 2488.142485
-    },
-    {
-      "TimeUTC": "2026-11-25T16:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 297.010002,
-      "DayAheadPriceDKK": 2219.912159
-    },
-    {
-      "TimeUTC": "2026-11-25T16:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 316.134995,
-      "DayAheadPriceDKK": 2362.856176
-    },
-    {
-      "TimeUTC": "2026-11-25T17:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 293.327492,
-      "DayAheadPriceDKK": 2192.388341
-    },
-    {
-      "TimeUTC": "2026-11-25T17:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 299.142502,
-      "DayAheadPriceDKK": 2235.850889
-    },
-    {
-      "TimeUTC": "2026-11-25T18:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 272.949997,
-      "DayAheadPriceDKK": 2040.08287
-    },
-    {
-      "TimeUTC": "2026-11-25T18:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 280.277504,
-      "DayAheadPriceDKK": 2094.850122
-    },
-    {
-      "TimeUTC": "2026-11-25T19:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 244.5075,
-      "DayAheadPriceDKK": 1827.497955
-    },
-    {
-      "TimeUTC": "2026-11-25T19:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 249.737499,
-      "DayAheadPriceDKK": 1866.588017
-    },
-    {
-      "TimeUTC": "2026-11-25T20:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 232.334999,
-      "DayAheadPriceDKK": 1736.518251
-    },
-    {
-      "TimeUTC": "2026-11-25T20:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 235.345001,
-      "DayAheadPriceDKK": 1759.01561
-    },
-    {
-      "TimeUTC": "2026-11-25T21:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 214.052502,
-      "DayAheadPriceDKK": 1599.871207
-    },
-    {
-      "TimeUTC": "2026-11-25T21:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 217.290001,
-      "DayAheadPriceDKK": 1624.068925
-    },
-    {
-      "TimeUTC": "2026-11-25T22:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 212.387501,
-      "DayAheadPriceDKK": 1587.426658
-    },
-    {
-      "TimeUTC": "2026-11-25T22:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 212.877499,
-      "DayAheadPriceDKK": 1591.088999
-    },
-    {
-      "TimeUTC": "2026-11-25T23:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 201.942501,
-      "DayAheadPriceDKK": 1509.399029
-    },
-    {
-      "TimeUTC": "2026-11-25T23:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 205.380001,
-      "DayAheadPriceDKK": 1535.092277
-    },
-    {
-      "TimeUTC": "2026-11-26T00:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 202.942501,
-      "DayAheadPriceDKK": 1516.873429
-    },
-    {
-      "TimeUTC": "2026-11-26T00:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 205.752502,
-      "DayAheadPriceDKK": 1537.876503
-    },
-    {
-      "TimeUTC": "2026-11-26T01:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 199.310001,
-      "DayAheadPriceDKK": 1489.722675
-    },
-    {
-      "TimeUTC": "2026-11-26T01:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 201.932495,
-      "DayAheadPriceDKK": 1509.324243
-    },
-    {
-      "TimeUTC": "2026-11-26T02:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 194.674999,
-      "DayAheadPriceDKK": 1455.078812
-    },
-    {
-      "TimeUTC": "2026-11-26T02:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 198.875,
-      "DayAheadPriceDKK": 1486.4713
-    },
-    {
-      "TimeUTC": "2026-11-26T03:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 197.764999,
-      "DayAheadPriceDKK": 1478.174712
-    },
-    {
-      "TimeUTC": "2026-11-26T03:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 201.962498,
-      "DayAheadPriceDKK": 1509.548493
-    },
-    {
-      "TimeUTC": "2026-11-26T04:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 204.915001,
-      "DayAheadPriceDKK": 1531.616681
-    },
-    {
-      "TimeUTC": "2026-11-26T04:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 209.009998,
-      "DayAheadPriceDKK": 1562.224331
-    },
-    {
-      "TimeUTC": "2026-11-26T05:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 227.092499,
-      "DayAheadPriceDKK": 1697.380173
-    },
-    {
-      "TimeUTC": "2026-11-26T05:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 241.732506,
-      "DayAheadPriceDKK": 1806.805439
-    },
-    {
-      "TimeUTC": "2026-11-26T06:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 295.592499,
-      "DayAheadPriceDKK": 2209.376571
-    },
-    {
-      "TimeUTC": "2026-11-26T06:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 310.487496,
-      "DayAheadPriceDKK": 2320.707736
-    },
-    {
-      "TimeUTC": "2026-11-26T07:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 326.940002,
-      "DayAheadPriceDKK": 2443.680355
-    },
-    {
-      "TimeUTC": "2026-11-26T07:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 336.845001,
-      "DayAheadPriceDKK": 2517.714277
-    },
-    {
-      "TimeUTC": "2026-11-26T08:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 329.064995,
-      "DayAheadPriceDKK": 2459.563395
-    },
-    {
-      "TimeUTC": "2026-11-26T08:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 338.577507,
-      "DayAheadPriceDKK": 2530.663717
-    },
-    {
-      "TimeUTC": "2026-11-26T09:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 320.915008,
-      "DayAheadPriceDKK": 2398.64714
-    },
-    {
-      "TimeUTC": "2026-11-26T09:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 330.504998,
-      "DayAheadPriceDKK": 2470.326554
-    },
-    {
-      "TimeUTC": "2026-11-26T10:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 316.315002,
-      "DayAheadPriceDKK": 2364.264855
-    },
-    {
-      "TimeUTC": "2026-11-26T10:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 325.932503,
-      "DayAheadPriceDKK": 2436.149899
-    },
-    {
-      "TimeUTC": "2026-11-26T11:00:00",
-      "PriceArea": "DK1",
-      "DayAheadPriceEUR": 310.777504,
-      "DayAheadPriceDKK": 2322.875376
-    },
-    {
-      "TimeUTC": "2026-11-26T11:00:00",
-      "PriceArea": "DK2",
-      "DayAheadPriceEUR": 328.287506,
-      "DayAheadPriceDKK": 2453.752137
-    },
     {
       "TimeUTC": "2026-11-26T12:00:00",
       "PriceArea": "DK1",
@@ -1289,6 +1001,294 @@
       "PriceArea": "DK2",
       "DayAheadPriceEUR": 195.092503,
       "DayAheadPriceDKK": 1458.062838
+    },
+    {
+      "TimeUTC": "2026-11-29T23:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 195.979999,
+      "DayAheadPriceDKK": 1464.695722
+    },
+    {
+      "TimeUTC": "2026-11-29T23:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 192.335003,
+      "DayAheadPriceDKK": 1437.45411
+    },
+    {
+      "TimeUTC": "2026-11-30T00:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 188.929996,
+      "DayAheadPriceDKK": 1412.006115
+    },
+    {
+      "TimeUTC": "2026-11-30T00:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 188.824997,
+      "DayAheadPriceDKK": 1411.22138
+    },
+    {
+      "TimeUTC": "2026-11-30T01:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 182.897499,
+      "DayAheadPriceDKK": 1366.92104
+    },
+    {
+      "TimeUTC": "2026-11-30T01:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 182.789997,
+      "DayAheadPriceDKK": 1366.117603
+    },
+    {
+      "TimeUTC": "2026-11-30T02:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 180.667503,
+      "DayAheadPriceDKK": 1350.254719
+    },
+    {
+      "TimeUTC": "2026-11-30T02:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 180.55,
+      "DayAheadPriceDKK": 1349.376531
+    },
+    {
+      "TimeUTC": "2026-11-30T03:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 180.5275,
+      "DayAheadPriceDKK": 1349.208377
+    },
+    {
+      "TimeUTC": "2026-11-30T03:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 180.435001,
+      "DayAheadPriceDKK": 1348.517069
+    },
+    {
+      "TimeUTC": "2026-11-30T04:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 192.890003,
+      "DayAheadPriceDKK": 1441.602017
+    },
+    {
+      "TimeUTC": "2026-11-30T04:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 193.990002,
+      "DayAheadPriceDKK": 1449.823076
+    },
+    {
+      "TimeUTC": "2026-11-30T05:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 224.285,
+      "DayAheadPriceDKK": 1676.238803
+    },
+    {
+      "TimeUTC": "2026-11-30T05:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 250.637501,
+      "DayAheadPriceDKK": 1873.189491
+    },
+    {
+      "TimeUTC": "2026-11-30T06:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 267.262505,
+      "DayAheadPriceDKK": 1997.439782
+    },
+    {
+      "TimeUTC": "2026-11-30T06:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 292.587501,
+      "DayAheadPriceDKK": 2186.71121
+    },
+    {
+      "TimeUTC": "2026-11-30T07:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 285.099991,
+      "DayAheadPriceDKK": 2130.751801
+    },
+    {
+      "TimeUTC": "2026-11-30T07:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 302.949997,
+      "DayAheadPriceDKK": 2264.157393
+    },
+    {
+      "TimeUTC": "2026-11-30T08:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 284.985008,
+      "DayAheadPriceDKK": 2129.892454
+    },
+    {
+      "TimeUTC": "2026-11-30T08:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 296.445,
+      "DayAheadPriceDKK": 2215.540995
+    },
+    {
+      "TimeUTC": "2026-11-30T09:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 269.014999,
+      "DayAheadPriceDKK": 2010.5374
+    },
+    {
+      "TimeUTC": "2026-11-30T09:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 289.270005,
+      "DayAheadPriceDKK": 2161.917233
+    },
+    {
+      "TimeUTC": "2026-11-30T10:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 249.82,
+      "DayAheadPriceDKK": 1867.079732
+    },
+    {
+      "TimeUTC": "2026-11-30T10:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 280.367501,
+      "DayAheadPriceDKK": 2095.382589
+    },
+    {
+      "TimeUTC": "2026-11-30T11:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 237.439999,
+      "DayAheadPriceDKK": 1774.555318
+    },
+    {
+      "TimeUTC": "2026-11-30T11:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 272.287506,
+      "DayAheadPriceDKK": 2034.995134
+    },
+    {
+      "TimeUTC": "2026-11-30T12:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 240.830002,
+      "DayAheadPriceDKK": 1799.891186
+    },
+    {
+      "TimeUTC": "2026-11-30T12:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 286.324997,
+      "DayAheadPriceDKK": 2139.907128
+    },
+    {
+      "TimeUTC": "2026-11-30T13:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 248.052494,
+      "DayAheadPriceDKK": 1853.869925
+    },
+    {
+      "TimeUTC": "2026-11-30T13:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 304.802498,
+      "DayAheadPriceDKK": 2278.002429
+    },
+    {
+      "TimeUTC": "2026-11-30T14:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 251.435001,
+      "DayAheadPriceDKK": 1879.149771
+    },
+    {
+      "TimeUTC": "2026-11-30T14:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 313.777496,
+      "DayAheadPriceDKK": 2345.078876
+    },
+    {
+      "TimeUTC": "2026-11-30T15:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 245.934998,
+      "DayAheadPriceDKK": 1838.044393
+    },
+    {
+      "TimeUTC": "2026-11-30T15:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 328.555,
+      "DayAheadPriceDKK": 2455.521505
+    },
+    {
+      "TimeUTC": "2026-11-30T16:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 247.909996,
+      "DayAheadPriceDKK": 1852.804937
+    },
+    {
+      "TimeUTC": "2026-11-30T16:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 331.200004,
+      "DayAheadPriceDKK": 2475.289473
+    },
+    {
+      "TimeUTC": "2026-11-30T17:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 244.299996,
+      "DayAheadPriceDKK": 1825.824876
+    },
+    {
+      "TimeUTC": "2026-11-30T17:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 286.765007,
+      "DayAheadPriceDKK": 2143.195633
+    },
+    {
+      "TimeUTC": "2026-11-30T18:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 233.272503,
+      "DayAheadPriceDKK": 1743.408704
+    },
+    {
+      "TimeUTC": "2026-11-30T18:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 262.710003,
+      "DayAheadPriceDKK": 1963.415747
+    },
+    {
+      "TimeUTC": "2026-11-30T19:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 215.612503,
+      "DayAheadPriceDKK": 1611.423164
+    },
+    {
+      "TimeUTC": "2026-11-30T19:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 219.505001,
+      "DayAheadPriceDKK": 1640.514526
+    },
+    {
+      "TimeUTC": "2026-11-30T20:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 196.392506,
+      "DayAheadPriceDKK": 1467.77867
+    },
+    {
+      "TimeUTC": "2026-11-30T20:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 199.919998,
+      "DayAheadPriceDKK": 1494.142089
+    },
+    {
+      "TimeUTC": "2026-11-30T21:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 180.525002,
+      "DayAheadPriceDKK": 1349.189704
+    },
+    {
+      "TimeUTC": "2026-11-30T21:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 177.182499,
+      "DayAheadPriceDKK": 1324.208841
+    },
+    {
+      "TimeUTC": "2026-11-30T22:00:00",
+      "PriceArea": "DK1",
+      "DayAheadPriceEUR": 168.507503,
+      "DayAheadPriceDKK": 1259.374529
+    },
+    {
+      "TimeUTC": "2026-11-30T22:00:00",
+      "PriceArea": "DK2",
+      "DayAheadPriceEUR": 165.370003,
+      "DayAheadPriceDKK": 1235.92579
     }
   ]
 }
