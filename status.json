@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T12:07:27Z",
+  "generated_at": "2026-11-30T12:45:29Z",
   "jobs": {
     "forecast": {
       "conclusion": null,
       "status": "in_progress",
       "event": "workflow_dispatch",
-      "started_at": "2026-11-30T12:05:16Z",
+      "started_at": "2026-11-30T12:35:14Z",
       "late": false
     },
     "dmi-snapshot": {
