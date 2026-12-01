@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-11-30T12:35:49Z",
-  "last_success_at": "2026-11-30T12:35:49Z",
-  "origin_utc": "2026-11-30T12:00:00Z",
-  "price_max_utc": "2026-12-01T22:00:00Z",
-  "weather_run_utc": "2026-11-30T00:00:00Z",
+  "generated_at": "2026-12-01T12:05:49Z",
+  "last_success_at": "2026-12-01T12:05:49Z",
+  "origin_utc": "2026-12-01T12:00:00Z",
+  "price_max_utc": "2026-12-02T22:00:00Z",
+  "weather_run_utc": "2026-12-01T00:00:00Z",
   "model_version": "model-v2",
   "model_source": "retrained",
   "interval_calibration": {
-    "2": 0.0159,
-    "3": 0.0055,
-    "4": 0.0549,
-    "5": 0.0726,
-    "6": 0.071,
-    "7": 0.0606
+    "2": 0.01,
+    "3": 0.0123,
+    "4": 0.064,
+    "5": 0.0679,
+    "6": 0.0873,
+    "7": 0.0678
   },
   "training_rows": 95838,
   "training_origins": 363,
-  "training_window_start_utc": "2025-12-01T12:00:00Z",
-  "training_window_end_utc": "2026-11-28T12:00:00Z",
+  "training_window_start_utc": "2025-12-02T12:00:00Z",
+  "training_window_end_utc": "2026-11-29T12:00:00Z",
   "training_skipped_days": 0,
   "training_warning": null,
   "published": true,
   "coverage_note": "P10–P90 justeres hver dag ud fra modellens fejl de seneste 28 dage og sigter mod, at 80 procent af timerne ligger inden for. Den målte dækning står i accuracy.json.",
   "published_forecast_note": "Published forecast excludes known day-ahead hours; those prices are published separately in actuals.json.",
-  "issued_run_count": 375,
-  "dmi_days": 45,
-  "energinet_days": 52,
+  "issued_run_count": 376,
+  "dmi_days": 46,
+  "energinet_days": 53,
   "archive_missing_dates": {
     "ecmwf": [],
     "dmi": [
@@ -33,12 +33,12 @@
       "2026-10-18",
       "2026-10-19",
       "2026-10-20",
-      "2026-11-30"
+      "2026-12-01"
     ],
     "energinet": []
   },
   "archive_complete": false,
-  "started_local": "2026-11-30T13:35",
+  "started_local": "2026-12-01T13:05",
   "schedule_late": false,
   "snapshot_warning": null
 }
