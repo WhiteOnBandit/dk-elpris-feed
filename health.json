@@ -1,22 +1,43 @@
 {
-  "generated_at": "2026-12-09T12:05:51Z",
-  "last_success_at": "2026-12-08T12:35:47Z",
+  "generated_at": "2026-12-09T12:35:49Z",
+  "last_success_at": "2026-12-09T12:35:49Z",
   "origin_utc": "2026-12-09T12:00:00Z",
-  "published": false,
-  "detail": "Kendt day-ahead er ikke komplet.",
-  "coverage_note": "De udgivne P10–P90 er de rå kvantiler og ikke et 80-procents-bånd. Den målte dækning på udgivne forecasts står i accuracy.json.",
+  "price_max_utc": "2026-12-10T22:00:00Z",
+  "weather_run_utc": "2026-12-09T00:00:00Z",
+  "model_version": "model-v3",
+  "model_source": "retrained",
+  "level_correction": {
+    "2": 0.1803,
+    "3": 0.1857,
+    "4": 0.2341,
+    "5": 0.2471,
+    "6": 0.2073,
+    "7": 0.2235
+  },
+  "interval_calibration": {
+    "2": 0.0323,
+    "3": 0.0409,
+    "4": 0.091,
+    "5": 0.1387,
+    "6": 0.1437,
+    "7": 0.0853
+  },
+  "training_rows": 95838,
+  "training_origins": 363,
+  "training_window_start_utc": "2025-12-10T12:00:00Z",
+  "training_window_end_utc": "2026-12-07T12:00:00Z",
+  "training_skipped_days": 0,
+  "training_warning": null,
+  "published": true,
+  "coverage_note": "P10–P90 justeres hver dag ud fra modellens fejl de seneste 28 dage og sigter mod, at 80 procent af timerne ligger inden for. Den målte dækning står i accuracy.json.",
   "published_forecast_note": "Published forecast excludes known day-ahead hours; those prices are published separately in actuals.json.",
-  "issued_run_count": 772,
-  "region_days": 772,
+  "issued_run_count": 773,
+  "region_days": 773,
   "dmi_days": 54,
   "energinet_days": 61,
   "archive_missing_dates": {
-    "ecmwf": [
-      "2026-12-09"
-    ],
-    "ecmwf_region": [
-      "2026-12-09"
-    ],
+    "ecmwf": [],
+    "ecmwf_region": [],
     "dmi": [
       "2026-10-17",
       "2026-10-18",
@@ -27,7 +48,7 @@
     "energinet": []
   },
   "archive_complete": false,
-  "started_local": "2026-12-09T13:05",
+  "started_local": "2026-12-09T13:35",
   "schedule_late": false,
   "snapshot_warning": null
 }
