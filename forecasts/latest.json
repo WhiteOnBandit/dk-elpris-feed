@@ -1,2411 +1,2411 @@
 {
-  "generated_at": "2026-12-11T12:06:01Z",
+  "generated_at": "2026-12-12T12:36:03Z",
   "model_version": "model-v3",
   "resolution": "PT1H",
   "unit": "EUR/MWh",
   "weather_license": "Adapted from ECMWF IFS 0.25 degree forecast data by ECMWF, licensed under CC BY 4.0, available at https://data.ecmwf.int/forecasts/",
   "zones": {
     "DK1": {
-      "known_day_ahead_until": "2026-12-12T23:00:00Z",
+      "known_day_ahead_until": "2026-12-13T23:00:00Z",
       "forecast": [
         {
-          "time": "2026-12-12T23:00:00Z",
-          "p10_eur_mwh": 161.145,
-          "p50_eur_mwh": 199.665,
-          "p90_eur_mwh": 247.929,
-          "p10_oere_kwh": 120.214,
-          "p50_oere_kwh": 148.95,
-          "p90_oere_kwh": 184.955
-        },
-        {
-          "time": "2026-12-13T00:00:00Z",
-          "p10_eur_mwh": 162.88,
-          "p50_eur_mwh": 192.686,
-          "p90_eur_mwh": 244.321,
-          "p10_oere_kwh": 121.508,
-          "p50_oere_kwh": 143.744,
-          "p90_oere_kwh": 182.264
-        },
-        {
-          "time": "2026-12-13T01:00:00Z",
-          "p10_eur_mwh": 159.51,
-          "p50_eur_mwh": 181.568,
-          "p90_eur_mwh": 236.291,
-          "p10_oere_kwh": 118.994,
-          "p50_oere_kwh": 135.45,
-          "p90_oere_kwh": 176.273
-        },
-        {
-          "time": "2026-12-13T02:00:00Z",
-          "p10_eur_mwh": 152.639,
-          "p50_eur_mwh": 168.311,
-          "p90_eur_mwh": 236.827,
-          "p10_oere_kwh": 113.869,
-          "p50_oere_kwh": 125.56,
-          "p90_oere_kwh": 176.673
-        },
-        {
-          "time": "2026-12-13T03:00:00Z",
-          "p10_eur_mwh": 151.124,
-          "p50_eur_mwh": 165.98,
-          "p90_eur_mwh": 235.928,
-          "p10_oere_kwh": 112.739,
-          "p50_oere_kwh": 123.821,
-          "p90_oere_kwh": 176.002
-        },
-        {
-          "time": "2026-12-13T04:00:00Z",
-          "p10_eur_mwh": 153.993,
-          "p50_eur_mwh": 165.282,
-          "p90_eur_mwh": 242.572,
-          "p10_oere_kwh": 114.879,
-          "p50_oere_kwh": 123.3,
-          "p90_oere_kwh": 180.959
-        },
-        {
-          "time": "2026-12-13T05:00:00Z",
-          "p10_eur_mwh": 153.683,
-          "p50_eur_mwh": 168.547,
-          "p90_eur_mwh": 249.177,
-          "p10_oere_kwh": 114.648,
-          "p50_oere_kwh": 125.736,
-          "p90_oere_kwh": 185.886
-        },
-        {
-          "time": "2026-12-13T06:00:00Z",
-          "p10_eur_mwh": 163.155,
-          "p50_eur_mwh": 178.744,
-          "p90_eur_mwh": 257.403,
-          "p10_oere_kwh": 121.714,
-          "p50_oere_kwh": 133.343,
-          "p90_oere_kwh": 192.023
-        },
-        {
-          "time": "2026-12-13T07:00:00Z",
-          "p10_eur_mwh": 168.818,
-          "p50_eur_mwh": 184.481,
-          "p90_eur_mwh": 261.882,
-          "p10_oere_kwh": 125.938,
-          "p50_oere_kwh": 137.623,
-          "p90_oere_kwh": 195.364
-        },
-        {
-          "time": "2026-12-13T08:00:00Z",
-          "p10_eur_mwh": 165.109,
-          "p50_eur_mwh": 188.059,
-          "p90_eur_mwh": 267.507,
-          "p10_oere_kwh": 123.171,
-          "p50_oere_kwh": 140.292,
-          "p90_oere_kwh": 199.56
-        },
-        {
-          "time": "2026-12-13T09:00:00Z",
-          "p10_eur_mwh": 161.503,
-          "p50_eur_mwh": 190.156,
-          "p90_eur_mwh": 261.252,
-          "p10_oere_kwh": 120.481,
-          "p50_oere_kwh": 141.856,
-          "p90_oere_kwh": 194.894
-        },
-        {
-          "time": "2026-12-13T10:00:00Z",
-          "p10_eur_mwh": 163.302,
-          "p50_eur_mwh": 193.813,
-          "p90_eur_mwh": 268.515,
-          "p10_oere_kwh": 121.823,
-          "p50_oere_kwh": 144.584,
-          "p90_oere_kwh": 200.312
-        },
-        {
-          "time": "2026-12-13T11:00:00Z",
-          "p10_eur_mwh": 161.955,
-          "p50_eur_mwh": 201.354,
-          "p90_eur_mwh": 266.982,
-          "p10_oere_kwh": 120.819,
-          "p50_oere_kwh": 150.21,
-          "p90_oere_kwh": 199.168
-        },
-        {
-          "time": "2026-12-13T12:00:00Z",
-          "p10_eur_mwh": 159.211,
-          "p50_eur_mwh": 211.988,
-          "p90_eur_mwh": 281.077,
-          "p10_oere_kwh": 118.771,
-          "p50_oere_kwh": 158.143,
-          "p90_oere_kwh": 209.684
-        },
-        {
-          "time": "2026-12-13T13:00:00Z",
-          "p10_eur_mwh": 164.192,
-          "p50_eur_mwh": 210.775,
-          "p90_eur_mwh": 279.618,
-          "p10_oere_kwh": 122.487,
-          "p50_oere_kwh": 157.238,
-          "p90_oere_kwh": 208.595
-        },
-        {
-          "time": "2026-12-13T14:00:00Z",
-          "p10_eur_mwh": 173.169,
-          "p50_eur_mwh": 215.088,
-          "p90_eur_mwh": 286.806,
-          "p10_oere_kwh": 129.184,
-          "p50_oere_kwh": 160.455,
-          "p90_oere_kwh": 213.958
-        },
-        {
-          "time": "2026-12-13T15:00:00Z",
-          "p10_eur_mwh": 183.678,
-          "p50_eur_mwh": 234.095,
-          "p90_eur_mwh": 297.18,
-          "p10_oere_kwh": 137.024,
-          "p50_oere_kwh": 174.635,
-          "p90_oere_kwh": 221.696
-        },
-        {
-          "time": "2026-12-13T16:00:00Z",
-          "p10_eur_mwh": 186.473,
-          "p50_eur_mwh": 246.018,
-          "p90_eur_mwh": 309.733,
-          "p10_oere_kwh": 139.109,
-          "p50_oere_kwh": 183.529,
-          "p90_oere_kwh": 231.061
-        },
-        {
-          "time": "2026-12-13T17:00:00Z",
-          "p10_eur_mwh": 185.148,
-          "p50_eur_mwh": 246.396,
-          "p90_eur_mwh": 309.582,
-          "p10_oere_kwh": 138.12,
-          "p50_oere_kwh": 183.811,
-          "p90_oere_kwh": 230.948
-        },
-        {
-          "time": "2026-12-13T18:00:00Z",
-          "p10_eur_mwh": 178.855,
-          "p50_eur_mwh": 239.412,
-          "p90_eur_mwh": 301.638,
-          "p10_oere_kwh": 133.425,
-          "p50_oere_kwh": 178.601,
-          "p90_oere_kwh": 225.022
-        },
-        {
-          "time": "2026-12-13T19:00:00Z",
-          "p10_eur_mwh": 175.552,
-          "p50_eur_mwh": 230.803,
-          "p90_eur_mwh": 285.232,
-          "p10_oere_kwh": 130.962,
-          "p50_oere_kwh": 172.179,
-          "p90_oere_kwh": 212.783
-        },
-        {
-          "time": "2026-12-13T20:00:00Z",
-          "p10_eur_mwh": 171.622,
-          "p50_eur_mwh": 223.71,
-          "p90_eur_mwh": 276.148,
-          "p10_oere_kwh": 128.03,
-          "p50_oere_kwh": 166.887,
-          "p90_oere_kwh": 206.007
-        },
-        {
-          "time": "2026-12-13T21:00:00Z",
-          "p10_eur_mwh": 169.769,
-          "p50_eur_mwh": 212.045,
-          "p90_eur_mwh": 270.719,
-          "p10_oere_kwh": 126.648,
-          "p50_oere_kwh": 158.186,
-          "p90_oere_kwh": 201.956
-        },
-        {
-          "time": "2026-12-13T22:00:00Z",
-          "p10_eur_mwh": 160.248,
-          "p50_eur_mwh": 204.678,
-          "p90_eur_mwh": 261.897,
-          "p10_oere_kwh": 119.545,
-          "p50_oere_kwh": 152.69,
-          "p90_oere_kwh": 195.375
-        },
-        {
           "time": "2026-12-13T23:00:00Z",
-          "p10_eur_mwh": 178.878,
-          "p50_eur_mwh": 215.689,
-          "p90_eur_mwh": 270.126,
-          "p10_oere_kwh": 133.443,
-          "p50_oere_kwh": 160.904,
-          "p90_oere_kwh": 201.514
+          "p10_eur_mwh": 169.956,
+          "p50_eur_mwh": 199.424,
+          "p90_eur_mwh": 231.995,
+          "p10_oere_kwh": 126.787,
+          "p50_oere_kwh": 148.77,
+          "p90_oere_kwh": 173.068
         },
         {
           "time": "2026-12-14T00:00:00Z",
-          "p10_eur_mwh": 173.009,
-          "p50_eur_mwh": 211.033,
-          "p90_eur_mwh": 261.255,
-          "p10_oere_kwh": 129.065,
-          "p50_oere_kwh": 157.431,
-          "p90_oere_kwh": 194.896
+          "p10_eur_mwh": 166.436,
+          "p50_eur_mwh": 198.002,
+          "p90_eur_mwh": 232.491,
+          "p10_oere_kwh": 124.161,
+          "p50_oere_kwh": 147.709,
+          "p90_oere_kwh": 173.438
         },
         {
           "time": "2026-12-14T01:00:00Z",
-          "p10_eur_mwh": 176.418,
-          "p50_eur_mwh": 209.58,
-          "p90_eur_mwh": 260.382,
-          "p10_oere_kwh": 131.608,
-          "p50_oere_kwh": 156.347,
-          "p90_oere_kwh": 194.245
+          "p10_eur_mwh": 166.951,
+          "p50_eur_mwh": 198.536,
+          "p90_eur_mwh": 226.071,
+          "p10_oere_kwh": 124.545,
+          "p50_oere_kwh": 148.108,
+          "p90_oere_kwh": 168.649
         },
         {
           "time": "2026-12-14T02:00:00Z",
-          "p10_eur_mwh": 172.391,
-          "p50_eur_mwh": 210.395,
-          "p90_eur_mwh": 263.024,
-          "p10_oere_kwh": 128.603,
-          "p50_oere_kwh": 156.955,
-          "p90_oere_kwh": 196.216
+          "p10_eur_mwh": 165.977,
+          "p50_eur_mwh": 197.374,
+          "p90_eur_mwh": 224.449,
+          "p10_oere_kwh": 123.819,
+          "p50_oere_kwh": 147.241,
+          "p90_oere_kwh": 167.439
         },
         {
           "time": "2026-12-14T03:00:00Z",
-          "p10_eur_mwh": 170.303,
-          "p50_eur_mwh": 210.59,
-          "p90_eur_mwh": 261.733,
-          "p10_oere_kwh": 127.046,
-          "p50_oere_kwh": 157.1,
-          "p90_oere_kwh": 195.253
+          "p10_eur_mwh": 161.993,
+          "p50_eur_mwh": 193.175,
+          "p90_eur_mwh": 223.139,
+          "p10_oere_kwh": 120.847,
+          "p50_oere_kwh": 144.108,
+          "p90_oere_kwh": 166.461
         },
         {
           "time": "2026-12-14T04:00:00Z",
-          "p10_eur_mwh": 176.366,
-          "p50_eur_mwh": 226.002,
-          "p90_eur_mwh": 299.469,
-          "p10_oere_kwh": 131.569,
-          "p50_oere_kwh": 168.597,
-          "p90_oere_kwh": 223.404
+          "p10_eur_mwh": 162.475,
+          "p50_eur_mwh": 196.965,
+          "p90_eur_mwh": 234.035,
+          "p10_oere_kwh": 121.206,
+          "p50_oere_kwh": 146.936,
+          "p90_oere_kwh": 174.59
         },
         {
           "time": "2026-12-14T05:00:00Z",
-          "p10_eur_mwh": 187.294,
-          "p50_eur_mwh": 266.417,
-          "p90_eur_mwh": 365.533,
-          "p10_oere_kwh": 139.722,
-          "p50_oere_kwh": 198.747,
-          "p90_oere_kwh": 272.687
+          "p10_eur_mwh": 175.013,
+          "p50_eur_mwh": 224.924,
+          "p90_eur_mwh": 278.506,
+          "p10_oere_kwh": 130.56,
+          "p50_oere_kwh": 167.793,
+          "p90_oere_kwh": 207.765
         },
         {
           "time": "2026-12-14T06:00:00Z",
-          "p10_eur_mwh": 197.515,
-          "p50_eur_mwh": 305.364,
-          "p90_eur_mwh": 416.221,
-          "p10_oere_kwh": 147.346,
-          "p50_oere_kwh": 227.801,
-          "p90_oere_kwh": 310.501
+          "p10_eur_mwh": 178.859,
+          "p50_eur_mwh": 251.457,
+          "p90_eur_mwh": 319.24,
+          "p10_oere_kwh": 133.429,
+          "p50_oere_kwh": 187.587,
+          "p90_oere_kwh": 238.153
         },
         {
           "time": "2026-12-14T07:00:00Z",
-          "p10_eur_mwh": 207.05,
-          "p50_eur_mwh": 318.343,
-          "p90_eur_mwh": 423.913,
-          "p10_oere_kwh": 154.46,
-          "p50_oere_kwh": 237.484,
-          "p90_oere_kwh": 316.239
+          "p10_eur_mwh": 192.921,
+          "p50_eur_mwh": 261.181,
+          "p90_eur_mwh": 337.989,
+          "p10_oere_kwh": 143.919,
+          "p50_oere_kwh": 194.841,
+          "p90_oere_kwh": 252.14
         },
         {
           "time": "2026-12-14T08:00:00Z",
-          "p10_eur_mwh": 204.396,
-          "p50_eur_mwh": 310.522,
-          "p90_eur_mwh": 419.003,
-          "p10_oere_kwh": 152.48,
-          "p50_oere_kwh": 231.65,
-          "p90_oere_kwh": 312.576
+          "p10_eur_mwh": 191.409,
+          "p50_eur_mwh": 266.479,
+          "p90_eur_mwh": 327.66,
+          "p10_oere_kwh": 142.791,
+          "p50_oere_kwh": 198.793,
+          "p90_oere_kwh": 244.434
         },
         {
           "time": "2026-12-14T09:00:00Z",
-          "p10_eur_mwh": 195.748,
-          "p50_eur_mwh": 298.21,
-          "p90_eur_mwh": 415.11,
-          "p10_oere_kwh": 146.028,
-          "p50_oere_kwh": 222.465,
-          "p90_oere_kwh": 309.672
+          "p10_eur_mwh": 182.625,
+          "p50_eur_mwh": 264.469,
+          "p90_eur_mwh": 319.958,
+          "p10_oere_kwh": 136.238,
+          "p50_oere_kwh": 197.294,
+          "p90_oere_kwh": 238.688
         },
         {
           "time": "2026-12-14T10:00:00Z",
-          "p10_eur_mwh": 193.653,
-          "p50_eur_mwh": 289.01,
-          "p90_eur_mwh": 390.93,
-          "p10_oere_kwh": 144.465,
-          "p50_oere_kwh": 215.601,
-          "p90_oere_kwh": 291.634
+          "p10_eur_mwh": 180.011,
+          "p50_eur_mwh": 259.407,
+          "p90_eur_mwh": 316.272,
+          "p10_oere_kwh": 134.288,
+          "p50_oere_kwh": 193.518,
+          "p90_oere_kwh": 235.939
         },
         {
           "time": "2026-12-14T11:00:00Z",
-          "p10_eur_mwh": 190.179,
-          "p50_eur_mwh": 291.861,
-          "p90_eur_mwh": 380.833,
-          "p10_oere_kwh": 141.874,
-          "p50_oere_kwh": 217.728,
-          "p90_oere_kwh": 284.102
+          "p10_eur_mwh": 180.105,
+          "p50_eur_mwh": 255.296,
+          "p90_eur_mwh": 316.005,
+          "p10_oere_kwh": 134.359,
+          "p50_oere_kwh": 190.451,
+          "p90_oere_kwh": 235.74
         },
         {
           "time": "2026-12-14T12:00:00Z",
-          "p10_eur_mwh": 192.198,
-          "p50_eur_mwh": 304.719,
-          "p90_eur_mwh": 400.796,
-          "p10_oere_kwh": 143.379,
-          "p50_oere_kwh": 227.321,
-          "p90_oere_kwh": 298.994
+          "p10_eur_mwh": 164.636,
+          "p50_eur_mwh": 248.298,
+          "p90_eur_mwh": 331.207,
+          "p10_oere_kwh": 122.818,
+          "p50_oere_kwh": 185.23,
+          "p90_oere_kwh": 247.08
         },
         {
           "time": "2026-12-14T13:00:00Z",
-          "p10_eur_mwh": 199.799,
-          "p50_eur_mwh": 303.589,
-          "p90_eur_mwh": 409.675,
-          "p10_oere_kwh": 149.05,
-          "p50_oere_kwh": 226.478,
-          "p90_oere_kwh": 305.617
+          "p10_eur_mwh": 177.553,
+          "p50_eur_mwh": 253.591,
+          "p90_eur_mwh": 330.341,
+          "p10_oere_kwh": 132.454,
+          "p50_oere_kwh": 189.179,
+          "p90_oere_kwh": 246.434
         },
         {
           "time": "2026-12-14T14:00:00Z",
-          "p10_eur_mwh": 213.988,
-          "p50_eur_mwh": 303.865,
-          "p90_eur_mwh": 416.349,
-          "p10_oere_kwh": 159.635,
-          "p50_oere_kwh": 226.684,
-          "p90_oere_kwh": 310.596
+          "p10_eur_mwh": 188.425,
+          "p50_eur_mwh": 256.869,
+          "p90_eur_mwh": 339.274,
+          "p10_oere_kwh": 140.565,
+          "p50_oere_kwh": 191.624,
+          "p90_oere_kwh": 253.098
         },
         {
           "time": "2026-12-14T15:00:00Z",
-          "p10_eur_mwh": 225.596,
-          "p50_eur_mwh": 317.017,
-          "p90_eur_mwh": 459.348,
-          "p10_oere_kwh": 168.294,
-          "p50_oere_kwh": 236.495,
-          "p90_oere_kwh": 342.674
+          "p10_eur_mwh": 193.67,
+          "p50_eur_mwh": 264.473,
+          "p90_eur_mwh": 351.41,
+          "p10_oere_kwh": 144.478,
+          "p50_oere_kwh": 197.297,
+          "p90_oere_kwh": 262.152
         },
         {
           "time": "2026-12-14T16:00:00Z",
-          "p10_eur_mwh": 223.402,
-          "p50_eur_mwh": 321.006,
-          "p90_eur_mwh": 436.934,
-          "p10_oere_kwh": 166.658,
-          "p50_oere_kwh": 239.471,
-          "p90_oere_kwh": 325.953
+          "p10_eur_mwh": 194.154,
+          "p50_eur_mwh": 269.51,
+          "p90_eur_mwh": 352.839,
+          "p10_oere_kwh": 144.839,
+          "p50_oere_kwh": 201.055,
+          "p90_oere_kwh": 263.218
         },
         {
           "time": "2026-12-14T17:00:00Z",
-          "p10_eur_mwh": 218.904,
-          "p50_eur_mwh": 318.566,
-          "p90_eur_mwh": 412.751,
-          "p10_oere_kwh": 163.302,
-          "p50_oere_kwh": 237.651,
-          "p90_oere_kwh": 307.912
+          "p10_eur_mwh": 194.42,
+          "p50_eur_mwh": 266.289,
+          "p90_eur_mwh": 348.312,
+          "p10_oere_kwh": 145.038,
+          "p50_oere_kwh": 198.652,
+          "p90_oere_kwh": 259.841
         },
         {
           "time": "2026-12-14T18:00:00Z",
-          "p10_eur_mwh": 197.384,
-          "p50_eur_mwh": 282.522,
-          "p90_eur_mwh": 367.649,
-          "p10_oere_kwh": 147.249,
-          "p50_oere_kwh": 210.762,
-          "p90_oere_kwh": 274.266
+          "p10_eur_mwh": 179.154,
+          "p50_eur_mwh": 242.49,
+          "p90_eur_mwh": 322.08,
+          "p10_oere_kwh": 133.649,
+          "p50_oere_kwh": 180.897,
+          "p90_oere_kwh": 240.272
         },
         {
           "time": "2026-12-14T19:00:00Z",
-          "p10_eur_mwh": 188.906,
-          "p50_eur_mwh": 259.266,
-          "p90_eur_mwh": 316.568,
-          "p10_oere_kwh": 140.924,
-          "p50_oere_kwh": 193.413,
-          "p90_oere_kwh": 236.16
+          "p10_eur_mwh": 171.034,
+          "p50_eur_mwh": 223.774,
+          "p90_eur_mwh": 287.966,
+          "p10_oere_kwh": 127.591,
+          "p50_oere_kwh": 166.935,
+          "p90_oere_kwh": 214.822
         },
         {
           "time": "2026-12-14T20:00:00Z",
-          "p10_eur_mwh": 183.067,
-          "p50_eur_mwh": 246.471,
-          "p90_eur_mwh": 295.966,
-          "p10_oere_kwh": 136.568,
-          "p50_oere_kwh": 183.867,
-          "p90_oere_kwh": 220.791
+          "p10_eur_mwh": 156.182,
+          "p50_eur_mwh": 208.864,
+          "p90_eur_mwh": 266.182,
+          "p10_oere_kwh": 116.512,
+          "p50_oere_kwh": 155.812,
+          "p90_oere_kwh": 198.572
         },
         {
           "time": "2026-12-14T21:00:00Z",
-          "p10_eur_mwh": 179.094,
-          "p50_eur_mwh": 229.358,
-          "p90_eur_mwh": 270.103,
-          "p10_oere_kwh": 133.604,
-          "p50_oere_kwh": 171.101,
-          "p90_oere_kwh": 201.497
+          "p10_eur_mwh": 154.581,
+          "p50_eur_mwh": 196.213,
+          "p90_eur_mwh": 243.548,
+          "p10_oere_kwh": 115.318,
+          "p50_oere_kwh": 146.375,
+          "p90_oere_kwh": 181.687
         },
         {
           "time": "2026-12-14T22:00:00Z",
-          "p10_eur_mwh": 155.467,
-          "p50_eur_mwh": 211.913,
-          "p90_eur_mwh": 260.756,
-          "p10_oere_kwh": 115.978,
-          "p50_oere_kwh": 158.087,
-          "p90_oere_kwh": 194.524
+          "p10_eur_mwh": 139.461,
+          "p50_eur_mwh": 176.706,
+          "p90_eur_mwh": 222.264,
+          "p10_oere_kwh": 104.038,
+          "p50_oere_kwh": 131.823,
+          "p90_oere_kwh": 165.809
         },
         {
           "time": "2026-12-14T23:00:00Z",
-          "p10_eur_mwh": 147.52,
-          "p50_eur_mwh": 192.854,
-          "p90_eur_mwh": 239.028,
-          "p10_oere_kwh": 110.05,
-          "p50_oere_kwh": 143.869,
-          "p90_oere_kwh": 178.315
+          "p10_eur_mwh": 107.244,
+          "p50_eur_mwh": 164.587,
+          "p90_eur_mwh": 208.72,
+          "p10_oere_kwh": 80.004,
+          "p50_oere_kwh": 122.782,
+          "p90_oere_kwh": 155.705
         },
         {
           "time": "2026-12-15T00:00:00Z",
-          "p10_eur_mwh": 130.932,
-          "p50_eur_mwh": 184.045,
-          "p90_eur_mwh": 233.729,
-          "p10_oere_kwh": 97.676,
-          "p50_oere_kwh": 137.297,
-          "p90_oere_kwh": 174.362
+          "p10_eur_mwh": 100.393,
+          "p50_eur_mwh": 155.811,
+          "p90_eur_mwh": 207.056,
+          "p10_oere_kwh": 74.893,
+          "p50_oere_kwh": 116.235,
+          "p90_oere_kwh": 154.464
         },
         {
           "time": "2026-12-15T01:00:00Z",
-          "p10_eur_mwh": 127.893,
-          "p50_eur_mwh": 182.397,
-          "p90_eur_mwh": 231.826,
-          "p10_oere_kwh": 95.408,
-          "p50_oere_kwh": 136.068,
-          "p90_oere_kwh": 172.942
+          "p10_eur_mwh": 101.232,
+          "p50_eur_mwh": 157.648,
+          "p90_eur_mwh": 204.166,
+          "p10_oere_kwh": 75.519,
+          "p50_oere_kwh": 117.606,
+          "p90_oere_kwh": 152.308
         },
         {
           "time": "2026-12-15T02:00:00Z",
-          "p10_eur_mwh": 126.467,
-          "p50_eur_mwh": 182.204,
-          "p90_eur_mwh": 229.867,
-          "p10_oere_kwh": 94.344,
-          "p50_oere_kwh": 135.924,
-          "p90_oere_kwh": 171.481
+          "p10_eur_mwh": 98.873,
+          "p50_eur_mwh": 156.657,
+          "p90_eur_mwh": 204.455,
+          "p10_oere_kwh": 73.759,
+          "p50_oere_kwh": 116.866,
+          "p90_oere_kwh": 152.523
         },
         {
           "time": "2026-12-15T03:00:00Z",
-          "p10_eur_mwh": 128.953,
-          "p50_eur_mwh": 180.012,
-          "p90_eur_mwh": 231.368,
-          "p10_oere_kwh": 96.199,
-          "p50_oere_kwh": 134.289,
-          "p90_oere_kwh": 172.601
+          "p10_eur_mwh": 91.462,
+          "p50_eur_mwh": 157.34,
+          "p90_eur_mwh": 206.452,
+          "p10_oere_kwh": 68.23,
+          "p50_oere_kwh": 117.376,
+          "p90_oere_kwh": 154.013
         },
         {
           "time": "2026-12-15T04:00:00Z",
-          "p10_eur_mwh": 131.907,
-          "p50_eur_mwh": 182.375,
-          "p90_eur_mwh": 234.741,
-          "p10_oere_kwh": 98.403,
-          "p50_oere_kwh": 136.052,
-          "p90_oere_kwh": 175.117
+          "p10_eur_mwh": 95.868,
+          "p50_eur_mwh": 176.633,
+          "p90_eur_mwh": 217.016,
+          "p10_oere_kwh": 71.517,
+          "p50_oere_kwh": 131.768,
+          "p90_oere_kwh": 161.894
         },
         {
           "time": "2026-12-15T05:00:00Z",
-          "p10_eur_mwh": 154.349,
-          "p50_eur_mwh": 201.642,
-          "p90_eur_mwh": 260.295,
-          "p10_oere_kwh": 115.144,
-          "p50_oere_kwh": 150.425,
-          "p90_oere_kwh": 194.18
+          "p10_eur_mwh": 108.115,
+          "p50_eur_mwh": 198.171,
+          "p90_eur_mwh": 241.86,
+          "p10_oere_kwh": 80.654,
+          "p50_oere_kwh": 147.836,
+          "p90_oere_kwh": 180.428
         },
         {
           "time": "2026-12-15T06:00:00Z",
-          "p10_eur_mwh": 165.683,
-          "p50_eur_mwh": 243.652,
-          "p90_eur_mwh": 294.485,
-          "p10_oere_kwh": 123.599,
-          "p50_oere_kwh": 181.764,
-          "p90_oere_kwh": 219.686
+          "p10_eur_mwh": 121.844,
+          "p50_eur_mwh": 222.705,
+          "p90_eur_mwh": 261.617,
+          "p10_oere_kwh": 90.896,
+          "p50_oere_kwh": 166.138,
+          "p90_oere_kwh": 195.166
         },
         {
           "time": "2026-12-15T07:00:00Z",
-          "p10_eur_mwh": 186.347,
-          "p50_eur_mwh": 269.002,
-          "p90_eur_mwh": 322.557,
-          "p10_oere_kwh": 139.014,
-          "p50_oere_kwh": 200.676,
-          "p90_oere_kwh": 240.627
+          "p10_eur_mwh": 126.637,
+          "p50_eur_mwh": 241.098,
+          "p90_eur_mwh": 273.155,
+          "p10_oere_kwh": 94.471,
+          "p50_oere_kwh": 179.859,
+          "p90_oere_kwh": 203.774
         },
         {
           "time": "2026-12-15T08:00:00Z",
-          "p10_eur_mwh": 188.446,
-          "p50_eur_mwh": 267.551,
-          "p90_eur_mwh": 328.667,
-          "p10_oere_kwh": 140.581,
-          "p50_oere_kwh": 199.593,
-          "p90_oere_kwh": 245.186
+          "p10_eur_mwh": 124.971,
+          "p50_eur_mwh": 235.096,
+          "p90_eur_mwh": 275.576,
+          "p10_oere_kwh": 93.228,
+          "p50_oere_kwh": 175.382,
+          "p90_oere_kwh": 205.58
         },
         {
           "time": "2026-12-15T09:00:00Z",
-          "p10_eur_mwh": 181.895,
-          "p50_eur_mwh": 261.315,
-          "p90_eur_mwh": 322.196,
-          "p10_oere_kwh": 135.693,
-          "p50_oere_kwh": 194.941,
-          "p90_oere_kwh": 240.358
+          "p10_eur_mwh": 121.924,
+          "p50_eur_mwh": 216.501,
+          "p90_eur_mwh": 273.71,
+          "p10_oere_kwh": 90.955,
+          "p50_oere_kwh": 161.509,
+          "p90_oere_kwh": 204.187
         },
         {
           "time": "2026-12-15T10:00:00Z",
-          "p10_eur_mwh": 176.312,
-          "p50_eur_mwh": 261.555,
-          "p90_eur_mwh": 321.97,
-          "p10_oere_kwh": 131.529,
-          "p50_oere_kwh": 195.12,
-          "p90_oere_kwh": 240.19
+          "p10_eur_mwh": 123.997,
+          "p50_eur_mwh": 220.196,
+          "p90_eur_mwh": 270.455,
+          "p10_oere_kwh": 92.502,
+          "p50_oere_kwh": 164.266,
+          "p90_oere_kwh": 201.759
         },
         {
           "time": "2026-12-15T11:00:00Z",
-          "p10_eur_mwh": 160.905,
-          "p50_eur_mwh": 249.108,
-          "p90_eur_mwh": 323.093,
-          "p10_oere_kwh": 120.035,
-          "p50_oere_kwh": 185.834,
-          "p90_oere_kwh": 241.027
+          "p10_eur_mwh": 123.997,
+          "p50_eur_mwh": 214.551,
+          "p90_eur_mwh": 267.046,
+          "p10_oere_kwh": 92.502,
+          "p50_oere_kwh": 160.055,
+          "p90_oere_kwh": 199.216
         },
         {
           "time": "2026-12-15T12:00:00Z",
-          "p10_eur_mwh": 157.199,
-          "p50_eur_mwh": 262.49,
-          "p90_eur_mwh": 350.607,
-          "p10_oere_kwh": 117.27,
-          "p50_oere_kwh": 195.818,
-          "p90_oere_kwh": 261.552
+          "p10_eur_mwh": 119.701,
+          "p50_eur_mwh": 223.913,
+          "p90_eur_mwh": 276.667,
+          "p10_oere_kwh": 89.297,
+          "p50_oere_kwh": 167.039,
+          "p90_oere_kwh": 206.394
         },
         {
           "time": "2026-12-15T13:00:00Z",
-          "p10_eur_mwh": 168.283,
-          "p50_eur_mwh": 267.828,
-          "p90_eur_mwh": 360.142,
-          "p10_oere_kwh": 125.539,
-          "p50_oere_kwh": 199.8,
-          "p90_oere_kwh": 268.666
+          "p10_eur_mwh": 132.637,
+          "p50_eur_mwh": 225.491,
+          "p90_eur_mwh": 278.592,
+          "p10_oere_kwh": 98.947,
+          "p50_oere_kwh": 168.216,
+          "p90_oere_kwh": 207.83
         },
         {
           "time": "2026-12-15T14:00:00Z",
-          "p10_eur_mwh": 179.953,
-          "p50_eur_mwh": 274.649,
-          "p90_eur_mwh": 371.251,
-          "p10_oere_kwh": 134.245,
-          "p50_oere_kwh": 204.888,
-          "p90_oere_kwh": 276.953
+          "p10_eur_mwh": 134.521,
+          "p50_eur_mwh": 239.492,
+          "p90_eur_mwh": 291.014,
+          "p10_oere_kwh": 100.353,
+          "p50_oere_kwh": 178.661,
+          "p90_oere_kwh": 217.096
         },
         {
           "time": "2026-12-15T15:00:00Z",
-          "p10_eur_mwh": 187.846,
-          "p50_eur_mwh": 283.632,
-          "p90_eur_mwh": 383.466,
-          "p10_oere_kwh": 140.133,
-          "p50_oere_kwh": 211.589,
-          "p90_oere_kwh": 286.065
+          "p10_eur_mwh": 135.17,
+          "p50_eur_mwh": 259.346,
+          "p90_eur_mwh": 297.681,
+          "p10_oere_kwh": 100.837,
+          "p50_oere_kwh": 193.472,
+          "p90_oere_kwh": 222.07
         },
         {
           "time": "2026-12-15T16:00:00Z",
-          "p10_eur_mwh": 186.282,
-          "p50_eur_mwh": 290.98,
-          "p90_eur_mwh": 397.663,
-          "p10_oere_kwh": 138.967,
-          "p50_oere_kwh": 217.071,
-          "p90_oere_kwh": 296.656
+          "p10_eur_mwh": 144.698,
+          "p50_eur_mwh": 267.392,
+          "p90_eur_mwh": 312.867,
+          "p10_oere_kwh": 107.945,
+          "p50_oere_kwh": 199.474,
+          "p90_oere_kwh": 233.399
         },
         {
           "time": "2026-12-15T17:00:00Z",
-          "p10_eur_mwh": 185.115,
-          "p50_eur_mwh": 288.151,
-          "p90_eur_mwh": 398.431,
-          "p10_oere_kwh": 138.096,
-          "p50_oere_kwh": 214.96,
-          "p90_oere_kwh": 297.229
+          "p10_eur_mwh": 146.432,
+          "p50_eur_mwh": 264.088,
+          "p90_eur_mwh": 312.894,
+          "p10_oere_kwh": 109.238,
+          "p50_oere_kwh": 197.009,
+          "p90_oere_kwh": 233.419
         },
         {
           "time": "2026-12-15T18:00:00Z",
-          "p10_eur_mwh": 169.691,
-          "p50_eur_mwh": 266.394,
-          "p90_eur_mwh": 367.348,
-          "p10_oere_kwh": 126.589,
-          "p50_oere_kwh": 198.73,
-          "p90_oere_kwh": 274.042
+          "p10_eur_mwh": 136.855,
+          "p50_eur_mwh": 247.934,
+          "p90_eur_mwh": 300.112,
+          "p10_oere_kwh": 102.094,
+          "p50_oere_kwh": 184.959,
+          "p90_oere_kwh": 223.883
         },
         {
           "time": "2026-12-15T19:00:00Z",
-          "p10_eur_mwh": 156.306,
-          "p50_eur_mwh": 251.214,
-          "p90_eur_mwh": 333.055,
-          "p10_oere_kwh": 116.604,
-          "p50_oere_kwh": 187.406,
-          "p90_oere_kwh": 248.459
+          "p10_eur_mwh": 133.212,
+          "p50_eur_mwh": 232.069,
+          "p90_eur_mwh": 282.593,
+          "p10_oere_kwh": 99.376,
+          "p50_oere_kwh": 173.123,
+          "p90_oere_kwh": 210.814
         },
         {
           "time": "2026-12-15T20:00:00Z",
-          "p10_eur_mwh": 148.083,
-          "p50_eur_mwh": 243.685,
-          "p90_eur_mwh": 319.9,
-          "p10_oere_kwh": 110.47,
-          "p50_oere_kwh": 181.789,
-          "p90_oere_kwh": 238.645
+          "p10_eur_mwh": 133.446,
+          "p50_eur_mwh": 225.353,
+          "p90_eur_mwh": 265.291,
+          "p10_oere_kwh": 99.551,
+          "p50_oere_kwh": 168.113,
+          "p90_oere_kwh": 197.907
         },
         {
           "time": "2026-12-15T21:00:00Z",
-          "p10_eur_mwh": 134.464,
-          "p50_eur_mwh": 224.662,
-          "p90_eur_mwh": 289.607,
-          "p10_oere_kwh": 100.31,
-          "p50_oere_kwh": 167.598,
-          "p90_oere_kwh": 216.046
+          "p10_eur_mwh": 135.93,
+          "p50_eur_mwh": 212.372,
+          "p90_eur_mwh": 239.573,
+          "p10_oere_kwh": 101.404,
+          "p50_oere_kwh": 158.43,
+          "p90_oere_kwh": 178.721
         },
         {
           "time": "2026-12-15T22:00:00Z",
-          "p10_eur_mwh": 107.512,
-          "p50_eur_mwh": 202.547,
-          "p90_eur_mwh": 271.805,
-          "p10_oere_kwh": 80.204,
-          "p50_oere_kwh": 151.1,
-          "p90_oere_kwh": 202.766
+          "p10_eur_mwh": 117.127,
+          "p50_eur_mwh": 197.096,
+          "p90_eur_mwh": 219.048,
+          "p10_oere_kwh": 87.377,
+          "p50_oere_kwh": 147.033,
+          "p90_oere_kwh": 163.41
         },
         {
           "time": "2026-12-15T23:00:00Z",
-          "p10_eur_mwh": 90.68,
-          "p50_eur_mwh": 206.436,
-          "p90_eur_mwh": 280.015,
-          "p10_oere_kwh": 67.648,
-          "p50_oere_kwh": 154.001,
-          "p90_oere_kwh": 208.891
+          "p10_eur_mwh": 119.531,
+          "p50_eur_mwh": 187.346,
+          "p90_eur_mwh": 221.351,
+          "p10_oere_kwh": 89.17,
+          "p50_oere_kwh": 139.76,
+          "p90_oere_kwh": 165.128
         },
         {
           "time": "2026-12-16T00:00:00Z",
-          "p10_eur_mwh": 87.88,
-          "p50_eur_mwh": 184.166,
-          "p90_eur_mwh": 275.965,
-          "p10_oere_kwh": 65.559,
-          "p50_oere_kwh": 137.388,
-          "p90_oere_kwh": 205.87
+          "p10_eur_mwh": 124.836,
+          "p50_eur_mwh": 166.123,
+          "p90_eur_mwh": 220.313,
+          "p10_oere_kwh": 93.127,
+          "p50_oere_kwh": 123.928,
+          "p90_oere_kwh": 164.353
         },
         {
           "time": "2026-12-16T01:00:00Z",
-          "p10_eur_mwh": 85.133,
-          "p50_eur_mwh": 176.479,
-          "p90_eur_mwh": 271.035,
-          "p10_oere_kwh": 63.51,
-          "p50_oere_kwh": 131.653,
-          "p90_oere_kwh": 202.192
+          "p10_eur_mwh": 118.458,
+          "p50_eur_mwh": 163.968,
+          "p90_eur_mwh": 217.02,
+          "p10_oere_kwh": 88.369,
+          "p50_oere_kwh": 122.32,
+          "p90_oere_kwh": 161.897
         },
         {
           "time": "2026-12-16T02:00:00Z",
-          "p10_eur_mwh": 84.043,
-          "p50_eur_mwh": 175.393,
-          "p90_eur_mwh": 268.902,
-          "p10_oere_kwh": 62.696,
-          "p50_oere_kwh": 130.843,
-          "p90_oere_kwh": 200.601
+          "p10_eur_mwh": 114.624,
+          "p50_eur_mwh": 156.74,
+          "p90_eur_mwh": 215.249,
+          "p10_oere_kwh": 85.509,
+          "p50_oere_kwh": 116.928,
+          "p90_oere_kwh": 160.576
         },
         {
           "time": "2026-12-16T03:00:00Z",
-          "p10_eur_mwh": 81.732,
-          "p50_eur_mwh": 179.667,
-          "p90_eur_mwh": 268.692,
-          "p10_oere_kwh": 60.972,
-          "p50_oere_kwh": 134.031,
-          "p90_oere_kwh": 200.445
+          "p10_eur_mwh": 109.152,
+          "p50_eur_mwh": 155.742,
+          "p90_eur_mwh": 214.644,
+          "p10_oere_kwh": 81.428,
+          "p50_oere_kwh": 116.183,
+          "p90_oere_kwh": 160.125
         },
         {
           "time": "2026-12-16T04:00:00Z",
-          "p10_eur_mwh": 83.36,
-          "p50_eur_mwh": 174.379,
-          "p90_eur_mwh": 271.697,
-          "p10_oere_kwh": 62.186,
-          "p50_oere_kwh": 130.087,
-          "p90_oere_kwh": 202.686
+          "p10_eur_mwh": 111.241,
+          "p50_eur_mwh": 155.807,
+          "p90_eur_mwh": 215.935,
+          "p10_oere_kwh": 82.986,
+          "p50_oere_kwh": 116.232,
+          "p90_oere_kwh": 161.088
         },
         {
           "time": "2026-12-16T05:00:00Z",
-          "p10_eur_mwh": 99.719,
-          "p50_eur_mwh": 193.811,
-          "p90_eur_mwh": 297.789,
-          "p10_oere_kwh": 74.391,
-          "p50_oere_kwh": 144.583,
-          "p90_oere_kwh": 222.15
+          "p10_eur_mwh": 124.732,
+          "p50_eur_mwh": 174.668,
+          "p90_eur_mwh": 246.502,
+          "p10_oere_kwh": 93.05,
+          "p50_oere_kwh": 130.302,
+          "p90_oere_kwh": 183.891
         },
         {
           "time": "2026-12-16T06:00:00Z",
-          "p10_eur_mwh": 116.384,
-          "p50_eur_mwh": 223.634,
-          "p90_eur_mwh": 332.622,
-          "p10_oere_kwh": 86.822,
-          "p50_oere_kwh": 166.831,
-          "p90_oere_kwh": 248.136
+          "p10_eur_mwh": 139.208,
+          "p50_eur_mwh": 192.365,
+          "p90_eur_mwh": 257.305,
+          "p10_oere_kwh": 103.849,
+          "p50_oere_kwh": 143.504,
+          "p90_oere_kwh": 191.95
         },
         {
           "time": "2026-12-16T07:00:00Z",
-          "p10_eur_mwh": 124.114,
-          "p50_eur_mwh": 236.866,
-          "p90_eur_mwh": 343.684,
-          "p10_oere_kwh": 92.589,
-          "p50_oere_kwh": 176.702,
-          "p90_oere_kwh": 256.388
+          "p10_eur_mwh": 145.197,
+          "p50_eur_mwh": 200.455,
+          "p90_eur_mwh": 267.104,
+          "p10_oere_kwh": 108.317,
+          "p50_oere_kwh": 149.539,
+          "p90_oere_kwh": 199.259
         },
         {
           "time": "2026-12-16T08:00:00Z",
-          "p10_eur_mwh": 137.215,
-          "p50_eur_mwh": 243.239,
-          "p90_eur_mwh": 342.627,
-          "p10_oere_kwh": 102.363,
-          "p50_oere_kwh": 181.457,
-          "p90_oere_kwh": 255.6
+          "p10_eur_mwh": 139.633,
+          "p50_eur_mwh": 200.655,
+          "p90_eur_mwh": 261.516,
+          "p10_oere_kwh": 104.166,
+          "p50_oere_kwh": 149.689,
+          "p90_oere_kwh": 195.091
         },
         {
           "time": "2026-12-16T09:00:00Z",
-          "p10_eur_mwh": 135.8,
-          "p50_eur_mwh": 238.958,
-          "p90_eur_mwh": 338.599,
-          "p10_oere_kwh": 101.307,
-          "p50_oere_kwh": 178.263,
-          "p90_oere_kwh": 252.595
+          "p10_eur_mwh": 129.709,
+          "p50_eur_mwh": 195.515,
+          "p90_eur_mwh": 259.639,
+          "p10_oere_kwh": 96.763,
+          "p50_oere_kwh": 145.854,
+          "p90_oere_kwh": 193.691
         },
         {
           "time": "2026-12-16T10:00:00Z",
-          "p10_eur_mwh": 133.212,
-          "p50_eur_mwh": 232.955,
-          "p90_eur_mwh": 336.807,
-          "p10_oere_kwh": 99.376,
-          "p50_oere_kwh": 173.784,
-          "p90_oere_kwh": 251.258
+          "p10_eur_mwh": 136.85,
+          "p50_eur_mwh": 194.909,
+          "p90_eur_mwh": 255.368,
+          "p10_oere_kwh": 102.09,
+          "p50_oere_kwh": 145.402,
+          "p90_oere_kwh": 190.505
         },
         {
           "time": "2026-12-16T11:00:00Z",
-          "p10_eur_mwh": 135.381,
-          "p50_eur_mwh": 227.153,
-          "p90_eur_mwh": 330.79,
-          "p10_oere_kwh": 100.994,
-          "p50_oere_kwh": 169.456,
-          "p90_oere_kwh": 246.77
+          "p10_eur_mwh": 136.198,
+          "p50_eur_mwh": 190.235,
+          "p90_eur_mwh": 253.935,
+          "p10_oere_kwh": 101.603,
+          "p50_oere_kwh": 141.915,
+          "p90_oere_kwh": 189.436
         },
         {
           "time": "2026-12-16T12:00:00Z",
-          "p10_eur_mwh": 115.565,
-          "p50_eur_mwh": 220.853,
-          "p90_eur_mwh": 353.2,
-          "p10_oere_kwh": 86.212,
-          "p50_oere_kwh": 164.756,
-          "p90_oere_kwh": 263.487
+          "p10_eur_mwh": 130.875,
+          "p50_eur_mwh": 201.459,
+          "p90_eur_mwh": 273.285,
+          "p10_oere_kwh": 97.633,
+          "p50_oere_kwh": 150.288,
+          "p90_oere_kwh": 203.871
         },
         {
           "time": "2026-12-16T13:00:00Z",
-          "p10_eur_mwh": 123.052,
-          "p50_eur_mwh": 231.138,
-          "p90_eur_mwh": 355.455,
-          "p10_oere_kwh": 91.797,
-          "p50_oere_kwh": 172.429,
-          "p90_oere_kwh": 265.169
+          "p10_eur_mwh": 140.621,
+          "p50_eur_mwh": 213.637,
+          "p90_eur_mwh": 273.894,
+          "p10_oere_kwh": 104.903,
+          "p50_oere_kwh": 159.373,
+          "p90_oere_kwh": 204.325
         },
         {
           "time": "2026-12-16T14:00:00Z",
-          "p10_eur_mwh": 124.696,
-          "p50_eur_mwh": 232.102,
-          "p90_eur_mwh": 358.83,
-          "p10_oere_kwh": 93.023,
-          "p50_oere_kwh": 173.148,
-          "p90_oere_kwh": 267.687
+          "p10_eur_mwh": 146.459,
+          "p50_eur_mwh": 214.169,
+          "p90_eur_mwh": 276.213,
+          "p10_oere_kwh": 109.258,
+          "p50_oere_kwh": 159.77,
+          "p90_oere_kwh": 206.055
         },
         {
           "time": "2026-12-16T15:00:00Z",
-          "p10_eur_mwh": 121.43,
-          "p50_eur_mwh": 235.785,
-          "p90_eur_mwh": 396.435,
-          "p10_oere_kwh": 90.587,
-          "p50_oere_kwh": 175.895,
-          "p90_oere_kwh": 295.741
+          "p10_eur_mwh": 148.297,
+          "p50_eur_mwh": 219.009,
+          "p90_eur_mwh": 314.034,
+          "p10_oere_kwh": 110.63,
+          "p50_oere_kwh": 163.381,
+          "p90_oere_kwh": 234.27
         },
         {
           "time": "2026-12-16T16:00:00Z",
-          "p10_eur_mwh": 116.444,
-          "p50_eur_mwh": 246.023,
-          "p90_eur_mwh": 412.253,
-          "p10_oere_kwh": 86.867,
-          "p50_oere_kwh": 183.533,
-          "p90_oere_kwh": 307.541
+          "p10_eur_mwh": 154.499,
+          "p50_eur_mwh": 231.853,
+          "p90_eur_mwh": 327.113,
+          "p10_oere_kwh": 115.256,
+          "p50_oere_kwh": 172.962,
+          "p90_oere_kwh": 244.026
         },
         {
           "time": "2026-12-16T17:00:00Z",
-          "p10_eur_mwh": 115.146,
-          "p50_eur_mwh": 244.135,
-          "p90_eur_mwh": 415.872,
-          "p10_oere_kwh": 85.899,
-          "p50_oere_kwh": 182.125,
-          "p90_oere_kwh": 310.241
+          "p10_eur_mwh": 152.428,
+          "p50_eur_mwh": 228.788,
+          "p90_eur_mwh": 328.393,
+          "p10_oere_kwh": 113.711,
+          "p50_oere_kwh": 170.676,
+          "p90_oere_kwh": 244.981
         },
         {
           "time": "2026-12-16T18:00:00Z",
-          "p10_eur_mwh": 107.691,
-          "p50_eur_mwh": 214.738,
-          "p90_eur_mwh": 391.377,
-          "p10_oere_kwh": 80.338,
-          "p50_oere_kwh": 160.194,
-          "p90_oere_kwh": 291.967
+          "p10_eur_mwh": 140.789,
+          "p50_eur_mwh": 199.899,
+          "p90_eur_mwh": 310.955,
+          "p10_oere_kwh": 105.028,
+          "p50_oere_kwh": 149.125,
+          "p90_oere_kwh": 231.973
         },
         {
           "time": "2026-12-16T19:00:00Z",
-          "p10_eur_mwh": 101.656,
-          "p50_eur_mwh": 209.055,
-          "p90_eur_mwh": 352.596,
-          "p10_oere_kwh": 75.836,
-          "p50_oere_kwh": 155.955,
-          "p90_oere_kwh": 263.037
+          "p10_eur_mwh": 123.302,
+          "p50_eur_mwh": 185.888,
+          "p90_eur_mwh": 287.835,
+          "p10_oere_kwh": 91.983,
+          "p50_oere_kwh": 138.673,
+          "p90_oere_kwh": 214.725
         },
         {
           "time": "2026-12-16T20:00:00Z",
-          "p10_eur_mwh": 96.372,
-          "p50_eur_mwh": 194.589,
-          "p90_eur_mwh": 344.53,
-          "p10_oere_kwh": 71.894,
-          "p50_oere_kwh": 145.164,
-          "p90_oere_kwh": 257.019
+          "p10_eur_mwh": 113.081,
+          "p50_eur_mwh": 166.144,
+          "p90_eur_mwh": 275.026,
+          "p10_oere_kwh": 84.359,
+          "p50_oere_kwh": 123.943,
+          "p90_oere_kwh": 205.17
         },
         {
           "time": "2026-12-16T21:00:00Z",
-          "p10_eur_mwh": 95.629,
-          "p50_eur_mwh": 191.797,
-          "p90_eur_mwh": 321.216,
-          "p10_oere_kwh": 71.339,
-          "p50_oere_kwh": 143.081,
-          "p90_oere_kwh": 239.627
+          "p10_eur_mwh": 109.817,
+          "p50_eur_mwh": 164.402,
+          "p90_eur_mwh": 258.214,
+          "p10_oere_kwh": 81.923,
+          "p50_oere_kwh": 122.644,
+          "p90_oere_kwh": 192.627
         },
         {
           "time": "2026-12-16T22:00:00Z",
-          "p10_eur_mwh": 79.96,
-          "p50_eur_mwh": 187.994,
-          "p90_eur_mwh": 317.833,
-          "p10_oere_kwh": 59.65,
-          "p50_oere_kwh": 140.243,
-          "p90_oere_kwh": 237.103
+          "p10_eur_mwh": 102.277,
+          "p50_eur_mwh": 160.104,
+          "p90_eur_mwh": 248.793,
+          "p10_oere_kwh": 76.299,
+          "p50_oere_kwh": 119.438,
+          "p90_oere_kwh": 185.599
         },
         {
           "time": "2026-12-16T23:00:00Z",
-          "p10_eur_mwh": 90.791,
-          "p50_eur_mwh": 188.888,
-          "p90_eur_mwh": 327.539,
-          "p10_oere_kwh": 67.73,
-          "p50_oere_kwh": 140.91,
-          "p90_oere_kwh": 244.344
+          "p10_eur_mwh": 105.77,
+          "p50_eur_mwh": 177.915,
+          "p90_eur_mwh": 266.075,
+          "p10_oere_kwh": 78.904,
+          "p50_oere_kwh": 132.725,
+          "p90_oere_kwh": 198.492
         },
         {
           "time": "2026-12-17T00:00:00Z",
-          "p10_eur_mwh": 85.752,
-          "p50_eur_mwh": 186.714,
-          "p90_eur_mwh": 322.421,
-          "p10_oere_kwh": 63.971,
-          "p50_oere_kwh": 139.288,
-          "p90_oere_kwh": 240.526
+          "p10_eur_mwh": 106.997,
+          "p50_eur_mwh": 172.512,
+          "p90_eur_mwh": 262.624,
+          "p10_oere_kwh": 79.82,
+          "p50_oere_kwh": 128.694,
+          "p90_oere_kwh": 195.917
         },
         {
           "time": "2026-12-17T01:00:00Z",
-          "p10_eur_mwh": 93.495,
-          "p50_eur_mwh": 189.941,
-          "p90_eur_mwh": 318.419,
-          "p10_oere_kwh": 69.747,
-          "p50_oere_kwh": 141.696,
-          "p90_oere_kwh": 237.541
+          "p10_eur_mwh": 112.201,
+          "p50_eur_mwh": 175.158,
+          "p90_eur_mwh": 257.308,
+          "p10_oere_kwh": 83.702,
+          "p50_oere_kwh": 130.668,
+          "p90_oere_kwh": 191.952
         },
         {
           "time": "2026-12-17T02:00:00Z",
-          "p10_eur_mwh": 102.218,
-          "p50_eur_mwh": 199.354,
-          "p90_eur_mwh": 311.276,
-          "p10_oere_kwh": 76.254,
-          "p50_oere_kwh": 148.718,
-          "p90_oere_kwh": 232.212
+          "p10_eur_mwh": 129.204,
+          "p50_eur_mwh": 173.745,
+          "p90_eur_mwh": 255.9,
+          "p10_oere_kwh": 96.386,
+          "p50_oere_kwh": 129.614,
+          "p90_oere_kwh": 190.901
         },
         {
           "time": "2026-12-17T03:00:00Z",
-          "p10_eur_mwh": 105.174,
-          "p50_eur_mwh": 201.388,
-          "p90_eur_mwh": 306.682,
-          "p10_oere_kwh": 78.46,
-          "p50_oere_kwh": 150.236,
-          "p90_oere_kwh": 228.785
+          "p10_eur_mwh": 128.396,
+          "p50_eur_mwh": 173.326,
+          "p90_eur_mwh": 258.839,
+          "p10_oere_kwh": 95.784,
+          "p50_oere_kwh": 129.301,
+          "p90_oere_kwh": 193.094
         },
         {
           "time": "2026-12-17T04:00:00Z",
-          "p10_eur_mwh": 110.091,
-          "p50_eur_mwh": 203.734,
-          "p90_eur_mwh": 309.497,
-          "p10_oere_kwh": 82.128,
-          "p50_oere_kwh": 151.986,
-          "p90_oere_kwh": 230.885
+          "p10_eur_mwh": 132.687,
+          "p50_eur_mwh": 189.813,
+          "p90_eur_mwh": 262.58,
+          "p10_oere_kwh": 98.985,
+          "p50_oere_kwh": 141.601,
+          "p90_oere_kwh": 195.885
         },
         {
           "time": "2026-12-17T05:00:00Z",
-          "p10_eur_mwh": 138.573,
-          "p50_eur_mwh": 241.744,
-          "p90_eur_mwh": 356.685,
-          "p10_oere_kwh": 103.376,
-          "p50_oere_kwh": 180.341,
-          "p90_oere_kwh": 266.087
+          "p10_eur_mwh": 143.002,
+          "p50_eur_mwh": 226.521,
+          "p90_eur_mwh": 309.73,
+          "p10_oere_kwh": 106.679,
+          "p50_oere_kwh": 168.985,
+          "p90_oere_kwh": 231.059
         },
         {
           "time": "2026-12-17T06:00:00Z",
-          "p10_eur_mwh": 146.677,
-          "p50_eur_mwh": 282.847,
-          "p90_eur_mwh": 396.435,
-          "p10_oere_kwh": 109.421,
-          "p50_oere_kwh": 211.004,
-          "p90_oere_kwh": 295.74
+          "p10_eur_mwh": 168.074,
+          "p50_eur_mwh": 269.53,
+          "p90_eur_mwh": 349.943,
+          "p10_oere_kwh": 125.383,
+          "p50_oere_kwh": 201.069,
+          "p90_oere_kwh": 261.057
         },
         {
           "time": "2026-12-17T07:00:00Z",
-          "p10_eur_mwh": 164.757,
-          "p50_eur_mwh": 303.601,
-          "p90_eur_mwh": 458.185,
-          "p10_oere_kwh": 122.909,
-          "p50_oere_kwh": 226.486,
-          "p90_oere_kwh": 341.806
+          "p10_eur_mwh": 193.943,
+          "p50_eur_mwh": 295.882,
+          "p90_eur_mwh": 374.356,
+          "p10_oere_kwh": 144.682,
+          "p50_oere_kwh": 220.728,
+          "p90_oere_kwh": 279.27
         },
         {
           "time": "2026-12-17T08:00:00Z",
-          "p10_eur_mwh": 165.045,
-          "p50_eur_mwh": 297.423,
-          "p90_eur_mwh": 451.374,
-          "p10_oere_kwh": 123.124,
-          "p50_oere_kwh": 221.878,
-          "p90_oere_kwh": 336.725
+          "p10_eur_mwh": 190.345,
+          "p50_eur_mwh": 300.493,
+          "p90_eur_mwh": 373.579,
+          "p10_oere_kwh": 141.997,
+          "p50_oere_kwh": 224.168,
+          "p90_oere_kwh": 278.69
         },
         {
           "time": "2026-12-17T09:00:00Z",
-          "p10_eur_mwh": 149.474,
-          "p50_eur_mwh": 290.458,
-          "p90_eur_mwh": 442.688,
-          "p10_oere_kwh": 111.508,
-          "p50_oere_kwh": 216.682,
-          "p90_oere_kwh": 330.245
+          "p10_eur_mwh": 178.166,
+          "p50_eur_mwh": 292.426,
+          "p90_eur_mwh": 370.101,
+          "p10_oere_kwh": 132.912,
+          "p50_oere_kwh": 218.15,
+          "p90_oere_kwh": 276.095
         },
         {
           "time": "2026-12-17T10:00:00Z",
-          "p10_eur_mwh": 142.065,
-          "p50_eur_mwh": 283.864,
-          "p90_eur_mwh": 436.397,
-          "p10_oere_kwh": 105.981,
-          "p50_oere_kwh": 211.762,
-          "p90_oere_kwh": 325.552
+          "p10_eur_mwh": 173.138,
+          "p50_eur_mwh": 287.171,
+          "p90_eur_mwh": 357.158,
+          "p10_oere_kwh": 129.161,
+          "p50_oere_kwh": 214.229,
+          "p90_oere_kwh": 266.44
         },
         {
           "time": "2026-12-17T11:00:00Z",
-          "p10_eur_mwh": 139.779,
-          "p50_eur_mwh": 275.357,
-          "p90_eur_mwh": 394.18,
-          "p10_oere_kwh": 104.275,
-          "p50_oere_kwh": 205.416,
-          "p90_oere_kwh": 294.059
+          "p10_eur_mwh": 172.421,
+          "p50_eur_mwh": 279.836,
+          "p90_eur_mwh": 338.603,
+          "p10_oere_kwh": 128.626,
+          "p50_oere_kwh": 208.757,
+          "p90_oere_kwh": 252.598
         },
         {
           "time": "2026-12-17T12:00:00Z",
-          "p10_eur_mwh": 156.905,
-          "p50_eur_mwh": 270.276,
-          "p90_eur_mwh": 358.598,
-          "p10_oere_kwh": 117.051,
-          "p50_oere_kwh": 201.626,
-          "p90_oere_kwh": 267.514
+          "p10_eur_mwh": 149.485,
+          "p50_eur_mwh": 271.88,
+          "p90_eur_mwh": 376.727,
+          "p10_oere_kwh": 111.516,
+          "p50_oere_kwh": 202.823,
+          "p90_oere_kwh": 281.038
         },
         {
           "time": "2026-12-17T13:00:00Z",
-          "p10_eur_mwh": 165.876,
-          "p50_eur_mwh": 266.312,
-          "p90_eur_mwh": 360.02,
-          "p10_oere_kwh": 123.743,
-          "p50_oere_kwh": 198.669,
-          "p90_oere_kwh": 268.575
+          "p10_eur_mwh": 163.094,
+          "p50_eur_mwh": 275.454,
+          "p90_eur_mwh": 390.098,
+          "p10_oere_kwh": 121.668,
+          "p50_oere_kwh": 205.489,
+          "p90_oere_kwh": 291.013
         },
         {
           "time": "2026-12-17T14:00:00Z",
-          "p10_eur_mwh": 165.113,
-          "p50_eur_mwh": 275.335,
-          "p90_eur_mwh": 368.747,
-          "p10_oere_kwh": 123.174,
-          "p50_oere_kwh": 205.4,
-          "p90_oere_kwh": 275.085
+          "p10_eur_mwh": 171.357,
+          "p50_eur_mwh": 287.619,
+          "p90_eur_mwh": 398.966,
+          "p10_oere_kwh": 127.832,
+          "p50_oere_kwh": 214.564,
+          "p90_oere_kwh": 297.628
         },
         {
           "time": "2026-12-17T15:00:00Z",
-          "p10_eur_mwh": 172.161,
-          "p50_eur_mwh": 294.118,
-          "p90_eur_mwh": 403.26,
-          "p10_oere_kwh": 128.432,
-          "p50_oere_kwh": 219.412,
-          "p90_oere_kwh": 300.832
+          "p10_eur_mwh": 178.405,
+          "p50_eur_mwh": 301.634,
+          "p90_eur_mwh": 439.507,
+          "p10_oere_kwh": 133.09,
+          "p50_oere_kwh": 225.019,
+          "p90_oere_kwh": 327.872
         },
         {
           "time": "2026-12-17T16:00:00Z",
-          "p10_eur_mwh": 172.201,
-          "p50_eur_mwh": 305.71,
-          "p90_eur_mwh": 407.209,
-          "p10_oere_kwh": 128.462,
-          "p50_oere_kwh": 228.059,
-          "p90_oere_kwh": 303.778
+          "p10_eur_mwh": 180.356,
+          "p50_eur_mwh": 316.291,
+          "p90_eur_mwh": 442.28,
+          "p10_oere_kwh": 134.546,
+          "p50_oere_kwh": 235.953,
+          "p90_oere_kwh": 329.941
         },
         {
           "time": "2026-12-17T17:00:00Z",
-          "p10_eur_mwh": 167.886,
-          "p50_eur_mwh": 307.66,
-          "p90_eur_mwh": 404.273,
-          "p10_oere_kwh": 125.243,
-          "p50_oere_kwh": 229.514,
-          "p90_oere_kwh": 301.588
+          "p10_eur_mwh": 178.998,
+          "p50_eur_mwh": 315.497,
+          "p90_eur_mwh": 435.029,
+          "p10_oere_kwh": 133.532,
+          "p50_oere_kwh": 235.361,
+          "p90_oere_kwh": 324.532
         },
         {
           "time": "2026-12-17T18:00:00Z",
-          "p10_eur_mwh": 164.916,
-          "p50_eur_mwh": 293.706,
-          "p90_eur_mwh": 400.558,
-          "p10_oere_kwh": 123.027,
-          "p50_oere_kwh": 219.104,
-          "p90_oere_kwh": 298.816
+          "p10_eur_mwh": 164.587,
+          "p50_eur_mwh": 292.29,
+          "p90_eur_mwh": 416.118,
+          "p10_oere_kwh": 122.782,
+          "p50_oere_kwh": 218.049,
+          "p90_oere_kwh": 310.424
         },
         {
           "time": "2026-12-17T19:00:00Z",
-          "p10_eur_mwh": 152.524,
-          "p50_eur_mwh": 265.095,
-          "p90_eur_mwh": 356.094,
-          "p10_oere_kwh": 113.783,
-          "p50_oere_kwh": 197.761,
-          "p90_oere_kwh": 265.646
+          "p10_eur_mwh": 156.321,
+          "p50_eur_mwh": 264.924,
+          "p90_eur_mwh": 380.361,
+          "p10_oere_kwh": 116.615,
+          "p50_oere_kwh": 197.633,
+          "p90_oere_kwh": 283.749
         },
         {
           "time": "2026-12-17T20:00:00Z",
-          "p10_eur_mwh": 151.681,
-          "p50_eur_mwh": 254.173,
-          "p90_eur_mwh": 348.24,
-          "p10_oere_kwh": 113.154,
-          "p50_oere_kwh": 189.613,
-          "p90_oere_kwh": 259.787
+          "p10_eur_mwh": 157.409,
+          "p50_eur_mwh": 248.525,
+          "p90_eur_mwh": 365.808,
+          "p10_oere_kwh": 117.427,
+          "p50_oere_kwh": 185.4,
+          "p90_oere_kwh": 272.893
         },
         {
           "time": "2026-12-17T21:00:00Z",
-          "p10_eur_mwh": 139.082,
-          "p50_eur_mwh": 237.534,
-          "p90_eur_mwh": 325.136,
-          "p10_oere_kwh": 103.755,
-          "p50_oere_kwh": 177.2,
-          "p90_oere_kwh": 242.551
+          "p10_eur_mwh": 151.231,
+          "p50_eur_mwh": 236.166,
+          "p90_eur_mwh": 323.745,
+          "p10_oere_kwh": 112.818,
+          "p50_oere_kwh": 176.18,
+          "p90_oere_kwh": 241.514
         },
         {
           "time": "2026-12-17T22:00:00Z",
-          "p10_eur_mwh": 127.508,
-          "p50_eur_mwh": 223.515,
-          "p90_eur_mwh": 314.654,
-          "p10_oere_kwh": 95.121,
-          "p50_oere_kwh": 166.742,
-          "p90_oere_kwh": 234.732
+          "p10_eur_mwh": 140.03,
+          "p50_eur_mwh": 210.234,
+          "p90_eur_mwh": 306.119,
+          "p10_oere_kwh": 104.462,
+          "p50_oere_kwh": 156.835,
+          "p90_oere_kwh": 228.365
         },
         {
           "time": "2026-12-17T23:00:00Z",
-          "p10_eur_mwh": 113.859,
-          "p50_eur_mwh": 196.963,
-          "p90_eur_mwh": 293.497,
-          "p10_oere_kwh": 84.939,
-          "p50_oere_kwh": 146.935,
-          "p90_oere_kwh": 218.948
+          "p10_eur_mwh": 152.488,
+          "p50_eur_mwh": 214.524,
+          "p90_eur_mwh": 311.351,
+          "p10_oere_kwh": 113.756,
+          "p50_oere_kwh": 160.035,
+          "p90_oere_kwh": 232.268
         },
         {
           "time": "2026-12-18T00:00:00Z",
-          "p10_eur_mwh": 86.083,
-          "p50_eur_mwh": 170.973,
-          "p90_eur_mwh": 272.724,
-          "p10_oere_kwh": 64.218,
-          "p50_oere_kwh": 127.546,
-          "p90_oere_kwh": 203.452
+          "p10_eur_mwh": 149.581,
+          "p50_eur_mwh": 207.779,
+          "p90_eur_mwh": 304.663,
+          "p10_oere_kwh": 111.587,
+          "p50_oere_kwh": 155.003,
+          "p90_oere_kwh": 227.279
         },
         {
           "time": "2026-12-18T01:00:00Z",
-          "p10_eur_mwh": 92.311,
-          "p50_eur_mwh": 175.728,
-          "p90_eur_mwh": 271.545,
-          "p10_oere_kwh": 68.864,
-          "p50_oere_kwh": 131.093,
-          "p90_oere_kwh": 202.572
+          "p10_eur_mwh": 148.478,
+          "p50_eur_mwh": 201.548,
+          "p90_eur_mwh": 300.142,
+          "p10_oere_kwh": 110.764,
+          "p50_oere_kwh": 150.355,
+          "p90_oere_kwh": 223.906
         },
         {
           "time": "2026-12-18T02:00:00Z",
-          "p10_eur_mwh": 91.242,
-          "p50_eur_mwh": 175.048,
-          "p90_eur_mwh": 263.051,
-          "p10_oere_kwh": 68.066,
-          "p50_oere_kwh": 130.586,
-          "p90_oere_kwh": 196.236
+          "p10_eur_mwh": 146.72,
+          "p50_eur_mwh": 200.794,
+          "p90_eur_mwh": 297.488,
+          "p10_oere_kwh": 109.453,
+          "p50_oere_kwh": 149.792,
+          "p90_oere_kwh": 221.926
         },
         {
           "time": "2026-12-18T03:00:00Z",
-          "p10_eur_mwh": 91.252,
-          "p50_eur_mwh": 174.274,
-          "p90_eur_mwh": 263.013,
-          "p10_oere_kwh": 68.074,
-          "p50_oere_kwh": 130.009,
-          "p90_oere_kwh": 196.208
+          "p10_eur_mwh": 143.854,
+          "p50_eur_mwh": 199.244,
+          "p90_eur_mwh": 296.662,
+          "p10_oere_kwh": 107.315,
+          "p50_oere_kwh": 148.636,
+          "p90_oere_kwh": 221.31
         },
         {
           "time": "2026-12-18T04:00:00Z",
-          "p10_eur_mwh": 90.694,
-          "p50_eur_mwh": 171.915,
-          "p90_eur_mwh": 263.388,
-          "p10_oere_kwh": 67.658,
-          "p50_oere_kwh": 128.249,
-          "p90_oere_kwh": 196.488
+          "p10_eur_mwh": 145.766,
+          "p50_eur_mwh": 204.627,
+          "p90_eur_mwh": 300.804,
+          "p10_oere_kwh": 108.741,
+          "p50_oere_kwh": 152.651,
+          "p90_oere_kwh": 224.4
         },
         {
           "time": "2026-12-18T05:00:00Z",
-          "p10_eur_mwh": 93.481,
-          "p50_eur_mwh": 201.216,
-          "p90_eur_mwh": 308.955,
-          "p10_oere_kwh": 69.737,
-          "p50_oere_kwh": 150.107,
-          "p90_oere_kwh": 230.48
+          "p10_eur_mwh": 153.669,
+          "p50_eur_mwh": 241.402,
+          "p90_eur_mwh": 360.671,
+          "p10_oere_kwh": 114.637,
+          "p50_oere_kwh": 180.086,
+          "p90_oere_kwh": 269.061
         },
         {
           "time": "2026-12-18T06:00:00Z",
-          "p10_eur_mwh": 98.514,
-          "p50_eur_mwh": 214.601,
-          "p90_eur_mwh": 337.102,
-          "p10_oere_kwh": 73.492,
-          "p50_oere_kwh": 160.092,
-          "p90_oere_kwh": 251.478
+          "p10_eur_mwh": 163.046,
+          "p50_eur_mwh": 285.599,
+          "p90_eur_mwh": 401.266,
+          "p10_oere_kwh": 121.632,
+          "p50_oere_kwh": 213.057,
+          "p90_oere_kwh": 299.344
         },
         {
           "time": "2026-12-18T07:00:00Z",
-          "p10_eur_mwh": 107.719,
-          "p50_eur_mwh": 233.356,
-          "p90_eur_mwh": 374.757,
-          "p10_oere_kwh": 80.359,
-          "p50_oere_kwh": 174.083,
-          "p90_oere_kwh": 279.569
+          "p10_eur_mwh": 172.32,
+          "p50_eur_mwh": 302.33,
+          "p90_eur_mwh": 443.506,
+          "p10_oere_kwh": 128.551,
+          "p50_oere_kwh": 225.538,
+          "p90_oere_kwh": 330.856
         },
         {
           "time": "2026-12-18T08:00:00Z",
-          "p10_eur_mwh": 120.78,
-          "p50_eur_mwh": 231.532,
-          "p90_eur_mwh": 350.066,
-          "p10_oere_kwh": 90.102,
-          "p50_oere_kwh": 172.723,
-          "p90_oere_kwh": 261.149
+          "p10_eur_mwh": 167.723,
+          "p50_eur_mwh": 299.764,
+          "p90_eur_mwh": 436.414,
+          "p10_oere_kwh": 125.121,
+          "p50_oere_kwh": 223.624,
+          "p90_oere_kwh": 325.565
         },
         {
           "time": "2026-12-18T09:00:00Z",
-          "p10_eur_mwh": 114.731,
-          "p50_eur_mwh": 222.032,
-          "p90_eur_mwh": 342.636,
-          "p10_oere_kwh": 85.589,
-          "p50_oere_kwh": 165.636,
-          "p90_oere_kwh": 255.606
+          "p10_eur_mwh": 162.831,
+          "p50_eur_mwh": 290.283,
+          "p90_eur_mwh": 410.142,
+          "p10_oere_kwh": 121.472,
+          "p50_oere_kwh": 216.551,
+          "p90_oere_kwh": 305.966
         },
         {
           "time": "2026-12-18T10:00:00Z",
-          "p10_eur_mwh": 107.062,
-          "p50_eur_mwh": 207.476,
-          "p90_eur_mwh": 337.425,
-          "p10_oere_kwh": 79.868,
-          "p50_oere_kwh": 154.777,
-          "p90_oere_kwh": 251.719
+          "p10_eur_mwh": 152.043,
+          "p50_eur_mwh": 280.143,
+          "p90_eur_mwh": 398.515,
+          "p10_oere_kwh": 113.424,
+          "p50_oere_kwh": 208.986,
+          "p90_oere_kwh": 297.292
         },
         {
           "time": "2026-12-18T11:00:00Z",
-          "p10_eur_mwh": 106.636,
-          "p50_eur_mwh": 195.969,
-          "p90_eur_mwh": 334.426,
-          "p10_oere_kwh": 79.551,
-          "p50_oere_kwh": 146.193,
-          "p90_oere_kwh": 249.482
+          "p10_eur_mwh": 152.078,
+          "p50_eur_mwh": 263.737,
+          "p90_eur_mwh": 394.993,
+          "p10_oere_kwh": 113.45,
+          "p50_oere_kwh": 196.748,
+          "p90_oere_kwh": 294.665
+        },
+        {
+          "time": "2026-12-18T12:00:00Z",
+          "p10_eur_mwh": 155.952,
+          "p50_eur_mwh": 252.319,
+          "p90_eur_mwh": 372.713,
+          "p10_oere_kwh": 116.34,
+          "p50_oere_kwh": 188.23,
+          "p90_oere_kwh": 278.044
+        },
+        {
+          "time": "2026-12-18T13:00:00Z",
+          "p10_eur_mwh": 164.76,
+          "p50_eur_mwh": 277.13,
+          "p90_eur_mwh": 385.129,
+          "p10_oere_kwh": 122.911,
+          "p50_oere_kwh": 206.739,
+          "p90_oere_kwh": 287.306
+        },
+        {
+          "time": "2026-12-18T14:00:00Z",
+          "p10_eur_mwh": 174.464,
+          "p50_eur_mwh": 294.187,
+          "p90_eur_mwh": 397.988,
+          "p10_oere_kwh": 130.15,
+          "p50_oere_kwh": 219.464,
+          "p90_oere_kwh": 296.899
+        },
+        {
+          "time": "2026-12-18T15:00:00Z",
+          "p10_eur_mwh": 183.146,
+          "p50_eur_mwh": 319.052,
+          "p90_eur_mwh": 487.875,
+          "p10_oere_kwh": 136.627,
+          "p50_oere_kwh": 238.013,
+          "p90_oere_kwh": 363.955
+        },
+        {
+          "time": "2026-12-18T16:00:00Z",
+          "p10_eur_mwh": 184.615,
+          "p50_eur_mwh": 330.381,
+          "p90_eur_mwh": 515.886,
+          "p10_oere_kwh": 137.722,
+          "p50_oere_kwh": 246.464,
+          "p90_oere_kwh": 384.851
+        },
+        {
+          "time": "2026-12-18T17:00:00Z",
+          "p10_eur_mwh": 184.615,
+          "p50_eur_mwh": 332.496,
+          "p90_eur_mwh": 511.941,
+          "p10_oere_kwh": 137.722,
+          "p50_oere_kwh": 248.042,
+          "p90_oere_kwh": 381.908
+        },
+        {
+          "time": "2026-12-18T18:00:00Z",
+          "p10_eur_mwh": 183.657,
+          "p50_eur_mwh": 330.381,
+          "p90_eur_mwh": 504.987,
+          "p10_oere_kwh": 137.008,
+          "p50_oere_kwh": 246.464,
+          "p90_oere_kwh": 376.72
+        },
+        {
+          "time": "2026-12-18T19:00:00Z",
+          "p10_eur_mwh": 180.421,
+          "p50_eur_mwh": 307.093,
+          "p90_eur_mwh": 457.187,
+          "p10_oere_kwh": 134.594,
+          "p50_oere_kwh": 229.091,
+          "p90_oere_kwh": 341.062
+        },
+        {
+          "time": "2026-12-18T20:00:00Z",
+          "p10_eur_mwh": 177.557,
+          "p50_eur_mwh": 290.984,
+          "p90_eur_mwh": 424.225,
+          "p10_oere_kwh": 132.458,
+          "p50_oere_kwh": 217.074,
+          "p90_oere_kwh": 316.472
+        },
+        {
+          "time": "2026-12-18T21:00:00Z",
+          "p10_eur_mwh": 175.115,
+          "p50_eur_mwh": 275.271,
+          "p90_eur_mwh": 365.495,
+          "p10_oere_kwh": 130.636,
+          "p50_oere_kwh": 205.352,
+          "p90_oere_kwh": 272.659
+        },
+        {
+          "time": "2026-12-18T22:00:00Z",
+          "p10_eur_mwh": 163.256,
+          "p50_eur_mwh": 251.084,
+          "p90_eur_mwh": 318.735,
+          "p10_oere_kwh": 121.789,
+          "p50_oere_kwh": 187.309,
+          "p90_oere_kwh": 237.777
+        },
+        {
+          "time": "2026-12-18T23:00:00Z",
+          "p10_eur_mwh": 128.392,
+          "p50_eur_mwh": 232.113,
+          "p90_eur_mwh": 284.23,
+          "p10_oere_kwh": 95.781,
+          "p50_oere_kwh": 173.156,
+          "p90_oere_kwh": 212.036
+        },
+        {
+          "time": "2026-12-19T00:00:00Z",
+          "p10_eur_mwh": 125.733,
+          "p50_eur_mwh": 223.031,
+          "p90_eur_mwh": 279.334,
+          "p10_oere_kwh": 93.796,
+          "p50_oere_kwh": 166.381,
+          "p90_oere_kwh": 208.383
+        },
+        {
+          "time": "2026-12-19T01:00:00Z",
+          "p10_eur_mwh": 124.803,
+          "p50_eur_mwh": 220.438,
+          "p90_eur_mwh": 272.082,
+          "p10_oere_kwh": 93.103,
+          "p50_oere_kwh": 164.447,
+          "p90_oere_kwh": 202.973
+        },
+        {
+          "time": "2026-12-19T02:00:00Z",
+          "p10_eur_mwh": 122.265,
+          "p50_eur_mwh": 210.875,
+          "p90_eur_mwh": 269.809,
+          "p10_oere_kwh": 91.209,
+          "p50_oere_kwh": 157.312,
+          "p90_oere_kwh": 201.278
+        },
+        {
+          "time": "2026-12-19T03:00:00Z",
+          "p10_eur_mwh": 119.181,
+          "p50_eur_mwh": 200.076,
+          "p90_eur_mwh": 268.247,
+          "p10_oere_kwh": 88.909,
+          "p50_oere_kwh": 149.256,
+          "p90_oere_kwh": 200.112
+        },
+        {
+          "time": "2026-12-19T04:00:00Z",
+          "p10_eur_mwh": 118.923,
+          "p50_eur_mwh": 198.792,
+          "p90_eur_mwh": 269.01,
+          "p10_oere_kwh": 88.717,
+          "p50_oere_kwh": 148.299,
+          "p90_oere_kwh": 200.681
+        },
+        {
+          "time": "2026-12-19T05:00:00Z",
+          "p10_eur_mwh": 122.249,
+          "p50_eur_mwh": 202.858,
+          "p90_eur_mwh": 276.396,
+          "p10_oere_kwh": 91.197,
+          "p50_oere_kwh": 151.332,
+          "p90_oere_kwh": 206.191
+        },
+        {
+          "time": "2026-12-19T06:00:00Z",
+          "p10_eur_mwh": 130.723,
+          "p50_eur_mwh": 213.995,
+          "p90_eur_mwh": 289.896,
+          "p10_oere_kwh": 97.519,
+          "p50_oere_kwh": 159.641,
+          "p90_oere_kwh": 216.263
+        },
+        {
+          "time": "2026-12-19T07:00:00Z",
+          "p10_eur_mwh": 131.328,
+          "p50_eur_mwh": 227.12,
+          "p90_eur_mwh": 301.219,
+          "p10_oere_kwh": 97.97,
+          "p50_oere_kwh": 169.431,
+          "p90_oere_kwh": 224.709
+        },
+        {
+          "time": "2026-12-19T08:00:00Z",
+          "p10_eur_mwh": 126.052,
+          "p50_eur_mwh": 227.594,
+          "p90_eur_mwh": 301.947,
+          "p10_oere_kwh": 94.034,
+          "p50_oere_kwh": 169.785,
+          "p90_oere_kwh": 225.252
+        },
+        {
+          "time": "2026-12-19T09:00:00Z",
+          "p10_eur_mwh": 120.959,
+          "p50_eur_mwh": 226.539,
+          "p90_eur_mwh": 296.973,
+          "p10_oere_kwh": 90.235,
+          "p50_oere_kwh": 168.998,
+          "p90_oere_kwh": 221.542
+        },
+        {
+          "time": "2026-12-19T10:00:00Z",
+          "p10_eur_mwh": 118.097,
+          "p50_eur_mwh": 223.921,
+          "p90_eur_mwh": 293.713,
+          "p10_oere_kwh": 88.101,
+          "p50_oere_kwh": 167.045,
+          "p90_oere_kwh": 219.11
+        },
+        {
+          "time": "2026-12-19T11:00:00Z",
+          "p10_eur_mwh": 120.205,
+          "p50_eur_mwh": 224.111,
+          "p90_eur_mwh": 296.17,
+          "p10_oere_kwh": 89.673,
+          "p50_oere_kwh": 167.187,
+          "p90_oere_kwh": 220.943
         }
       ]
     },
     "DK2": {
-      "known_day_ahead_until": "2026-12-12T23:00:00Z",
+      "known_day_ahead_until": "2026-12-13T23:00:00Z",
       "forecast": [
         {
-          "time": "2026-12-12T23:00:00Z",
-          "p10_eur_mwh": 159.813,
-          "p50_eur_mwh": 199.358,
-          "p90_eur_mwh": 248.481,
-          "p10_oere_kwh": 119.22,
-          "p50_oere_kwh": 148.721,
-          "p90_oere_kwh": 185.367
-        },
-        {
-          "time": "2026-12-13T00:00:00Z",
-          "p10_eur_mwh": 162.462,
-          "p50_eur_mwh": 191.596,
-          "p90_eur_mwh": 244.859,
-          "p10_oere_kwh": 121.197,
-          "p50_oere_kwh": 142.93,
-          "p90_oere_kwh": 182.664
-        },
-        {
-          "time": "2026-12-13T01:00:00Z",
-          "p10_eur_mwh": 159.101,
-          "p50_eur_mwh": 181.288,
-          "p90_eur_mwh": 236.812,
-          "p10_oere_kwh": 118.689,
-          "p50_oere_kwh": 135.241,
-          "p90_oere_kwh": 176.662
-        },
-        {
-          "time": "2026-12-13T02:00:00Z",
-          "p10_eur_mwh": 152.245,
-          "p50_eur_mwh": 168.049,
-          "p90_eur_mwh": 237.349,
-          "p10_oere_kwh": 113.575,
-          "p50_oere_kwh": 125.365,
-          "p90_oere_kwh": 177.062
-        },
-        {
-          "time": "2026-12-13T03:00:00Z",
-          "p10_eur_mwh": 150.734,
-          "p50_eur_mwh": 165.722,
-          "p90_eur_mwh": 236.447,
-          "p10_oere_kwh": 112.448,
-          "p50_oere_kwh": 123.629,
-          "p90_oere_kwh": 176.39
-        },
-        {
-          "time": "2026-12-13T04:00:00Z",
-          "p10_eur_mwh": 156.344,
-          "p50_eur_mwh": 169.165,
-          "p90_eur_mwh": 242.508,
-          "p10_oere_kwh": 116.633,
-          "p50_oere_kwh": 126.197,
-          "p90_oere_kwh": 180.911
-        },
-        {
-          "time": "2026-12-13T05:00:00Z",
-          "p10_eur_mwh": 159.881,
-          "p50_eur_mwh": 173.178,
-          "p90_eur_mwh": 249.725,
-          "p10_oere_kwh": 119.271,
-          "p50_oere_kwh": 129.191,
-          "p90_oere_kwh": 186.294
-        },
-        {
-          "time": "2026-12-13T06:00:00Z",
-          "p10_eur_mwh": 164.68,
-          "p50_eur_mwh": 178.467,
-          "p90_eur_mwh": 259.518,
-          "p10_oere_kwh": 122.851,
-          "p50_oere_kwh": 133.136,
-          "p90_oere_kwh": 193.6
-        },
-        {
-          "time": "2026-12-13T07:00:00Z",
-          "p10_eur_mwh": 169.234,
-          "p50_eur_mwh": 188.337,
-          "p90_eur_mwh": 266.183,
-          "p10_oere_kwh": 126.249,
-          "p50_oere_kwh": 140.499,
-          "p90_oere_kwh": 198.573
-        },
-        {
-          "time": "2026-12-13T08:00:00Z",
-          "p10_eur_mwh": 165.517,
-          "p50_eur_mwh": 189.428,
-          "p90_eur_mwh": 276.152,
-          "p10_oere_kwh": 123.475,
-          "p50_oere_kwh": 141.313,
-          "p90_oere_kwh": 206.01
-        },
-        {
-          "time": "2026-12-13T09:00:00Z",
-          "p10_eur_mwh": 163.013,
-          "p50_eur_mwh": 189.863,
-          "p90_eur_mwh": 274.314,
-          "p10_oere_kwh": 121.608,
-          "p50_oere_kwh": 141.637,
-          "p90_oere_kwh": 204.639
-        },
-        {
-          "time": "2026-12-13T10:00:00Z",
-          "p10_eur_mwh": 163.047,
-          "p50_eur_mwh": 193.514,
-          "p90_eur_mwh": 274.816,
-          "p10_oere_kwh": 121.633,
-          "p50_oere_kwh": 144.362,
-          "p90_oere_kwh": 205.013
-        },
-        {
-          "time": "2026-12-13T11:00:00Z",
-          "p10_eur_mwh": 163.64,
-          "p50_eur_mwh": 203.23,
-          "p90_eur_mwh": 272.965,
-          "p10_oere_kwh": 122.076,
-          "p50_oere_kwh": 151.61,
-          "p90_oere_kwh": 203.632
-        },
-        {
-          "time": "2026-12-13T12:00:00Z",
-          "p10_eur_mwh": 160.519,
-          "p50_eur_mwh": 212.795,
-          "p90_eur_mwh": 282.052,
-          "p10_oere_kwh": 119.747,
-          "p50_oere_kwh": 158.745,
-          "p90_oere_kwh": 210.41
-        },
-        {
-          "time": "2026-12-13T13:00:00Z",
-          "p10_eur_mwh": 165.725,
-          "p50_eur_mwh": 211.857,
-          "p90_eur_mwh": 281.406,
-          "p10_oere_kwh": 123.631,
-          "p50_oere_kwh": 158.045,
-          "p90_oere_kwh": 209.929
-        },
-        {
-          "time": "2026-12-13T14:00:00Z",
-          "p10_eur_mwh": 174.779,
-          "p50_eur_mwh": 216.19,
-          "p90_eur_mwh": 293.765,
-          "p10_oere_kwh": 130.385,
-          "p50_oere_kwh": 161.278,
-          "p90_oere_kwh": 219.149
-        },
-        {
-          "time": "2026-12-13T15:00:00Z",
-          "p10_eur_mwh": 185.911,
-          "p50_eur_mwh": 236.804,
-          "p90_eur_mwh": 297.451,
-          "p10_oere_kwh": 138.69,
-          "p50_oere_kwh": 176.656,
-          "p90_oere_kwh": 221.898
-        },
-        {
-          "time": "2026-12-13T16:00:00Z",
-          "p10_eur_mwh": 186.93,
-          "p50_eur_mwh": 248.17,
-          "p90_eur_mwh": 309.658,
-          "p10_oere_kwh": 139.449,
-          "p50_oere_kwh": 185.135,
-          "p90_oere_kwh": 231.005
-        },
-        {
-          "time": "2026-12-13T17:00:00Z",
-          "p10_eur_mwh": 188.629,
-          "p50_eur_mwh": 248.552,
-          "p90_eur_mwh": 309.507,
-          "p10_oere_kwh": 140.717,
-          "p50_oere_kwh": 185.419,
-          "p90_oere_kwh": 230.892
-        },
-        {
-          "time": "2026-12-13T18:00:00Z",
-          "p10_eur_mwh": 180.31,
-          "p50_eur_mwh": 240.085,
-          "p90_eur_mwh": 301.529,
-          "p10_oere_kwh": 134.511,
-          "p50_oere_kwh": 179.104,
-          "p90_oere_kwh": 224.94
-        },
-        {
-          "time": "2026-12-13T19:00:00Z",
-          "p10_eur_mwh": 177.183,
-          "p50_eur_mwh": 231.092,
-          "p90_eur_mwh": 286.505,
-          "p10_oere_kwh": 132.178,
-          "p50_oere_kwh": 172.395,
-          "p90_oere_kwh": 213.733
-        },
-        {
-          "time": "2026-12-13T20:00:00Z",
-          "p10_eur_mwh": 171.33,
-          "p50_eur_mwh": 223.696,
-          "p90_eur_mwh": 275.388,
-          "p10_oere_kwh": 127.812,
-          "p50_oere_kwh": 166.877,
-          "p90_oere_kwh": 205.439
-        },
-        {
-          "time": "2026-12-13T21:00:00Z",
-          "p10_eur_mwh": 170.632,
-          "p50_eur_mwh": 211.72,
-          "p90_eur_mwh": 270.102,
-          "p10_oere_kwh": 127.292,
-          "p50_oere_kwh": 157.943,
-          "p90_oere_kwh": 201.496
-        },
-        {
-          "time": "2026-12-13T22:00:00Z",
-          "p10_eur_mwh": 162.337,
-          "p50_eur_mwh": 206.583,
-          "p90_eur_mwh": 261.668,
-          "p10_oere_kwh": 121.104,
-          "p50_oere_kwh": 154.111,
-          "p90_oere_kwh": 195.205
-        },
-        {
           "time": "2026-12-13T23:00:00Z",
-          "p10_eur_mwh": 177.561,
-          "p50_eur_mwh": 215.359,
-          "p90_eur_mwh": 270.847,
-          "p10_oere_kwh": 132.461,
-          "p50_oere_kwh": 160.658,
-          "p90_oere_kwh": 202.052
+          "p10_eur_mwh": 175.576,
+          "p50_eur_mwh": 198.656,
+          "p90_eur_mwh": 235.629,
+          "p10_oere_kwh": 130.98,
+          "p50_oere_kwh": 148.198,
+          "p90_oere_kwh": 175.779
         },
         {
           "time": "2026-12-14T00:00:00Z",
-          "p10_eur_mwh": 172.715,
-          "p50_eur_mwh": 212.995,
-          "p90_eur_mwh": 261.828,
-          "p10_oere_kwh": 128.845,
-          "p50_oere_kwh": 158.894,
-          "p90_oere_kwh": 195.324
+          "p10_eur_mwh": 172.438,
+          "p50_eur_mwh": 199.141,
+          "p90_eur_mwh": 230.587,
+          "p10_oere_kwh": 128.639,
+          "p50_oere_kwh": 148.559,
+          "p90_oere_kwh": 172.018
         },
         {
           "time": "2026-12-14T01:00:00Z",
-          "p10_eur_mwh": 175.848,
-          "p50_eur_mwh": 209.259,
-          "p90_eur_mwh": 262.433,
-          "p10_oere_kwh": 131.182,
-          "p50_oere_kwh": 156.107,
-          "p90_oere_kwh": 195.775
+          "p10_eur_mwh": 172.969,
+          "p50_eur_mwh": 200.407,
+          "p90_eur_mwh": 230.211,
+          "p10_oere_kwh": 129.035,
+          "p50_oere_kwh": 149.504,
+          "p90_oere_kwh": 171.738
         },
         {
           "time": "2026-12-14T02:00:00Z",
-          "p10_eur_mwh": 171.832,
-          "p50_eur_mwh": 210.073,
-          "p90_eur_mwh": 263.601,
-          "p10_oere_kwh": 128.187,
-          "p50_oere_kwh": 156.714,
-          "p90_oere_kwh": 196.646
+          "p10_eur_mwh": 171.325,
+          "p50_eur_mwh": 199.491,
+          "p90_eur_mwh": 228.56,
+          "p10_oere_kwh": 127.808,
+          "p50_oere_kwh": 148.821,
+          "p90_oere_kwh": 170.506
         },
         {
           "time": "2026-12-14T03:00:00Z",
-          "p10_eur_mwh": 169.751,
-          "p50_eur_mwh": 210.267,
-          "p90_eur_mwh": 262.307,
-          "p10_oere_kwh": 126.634,
-          "p50_oere_kwh": 156.859,
-          "p90_oere_kwh": 195.681
+          "p10_eur_mwh": 167.035,
+          "p50_eur_mwh": 195.62,
+          "p90_eur_mwh": 227.227,
+          "p10_oere_kwh": 124.608,
+          "p50_oere_kwh": 145.933,
+          "p90_oere_kwh": 169.512
         },
         {
           "time": "2026-12-14T04:00:00Z",
-          "p10_eur_mwh": 176.557,
-          "p50_eur_mwh": 225.71,
-          "p90_eur_mwh": 300.983,
-          "p10_oere_kwh": 131.712,
-          "p50_oere_kwh": 168.38,
-          "p90_oere_kwh": 224.533
+          "p10_eur_mwh": 167.691,
+          "p50_eur_mwh": 199.078,
+          "p90_eur_mwh": 237.834,
+          "p10_oere_kwh": 125.097,
+          "p50_oere_kwh": 148.512,
+          "p90_oere_kwh": 177.424
         },
         {
           "time": "2026-12-14T05:00:00Z",
-          "p10_eur_mwh": 190.737,
-          "p50_eur_mwh": 274.646,
-          "p90_eur_mwh": 379.497,
-          "p10_oere_kwh": 142.29,
-          "p50_oere_kwh": 204.886,
-          "p90_oere_kwh": 283.105
+          "p10_eur_mwh": 179.286,
+          "p50_eur_mwh": 225.077,
+          "p90_eur_mwh": 292.467,
+          "p10_oere_kwh": 133.748,
+          "p50_oere_kwh": 167.907,
+          "p90_oere_kwh": 218.18
         },
         {
           "time": "2026-12-14T06:00:00Z",
-          "p10_eur_mwh": 199.215,
-          "p50_eur_mwh": 308.075,
-          "p90_eur_mwh": 418.905,
-          "p10_oere_kwh": 148.614,
-          "p50_oere_kwh": 229.824,
-          "p90_oere_kwh": 312.503
+          "p10_eur_mwh": 185.339,
+          "p50_eur_mwh": 257.71,
+          "p90_eur_mwh": 328.155,
+          "p10_oere_kwh": 138.263,
+          "p50_oere_kwh": 192.252,
+          "p90_oere_kwh": 244.804
         },
         {
           "time": "2026-12-14T07:00:00Z",
-          "p10_eur_mwh": 207.126,
-          "p50_eur_mwh": 321.106,
-          "p90_eur_mwh": 424.858,
-          "p10_oere_kwh": 154.516,
-          "p50_oere_kwh": 239.545,
-          "p90_oere_kwh": 316.944
+          "p10_eur_mwh": 199.875,
+          "p50_eur_mwh": 267.129,
+          "p90_eur_mwh": 346.261,
+          "p10_oere_kwh": 149.107,
+          "p50_oere_kwh": 199.278,
+          "p90_oere_kwh": 258.311
         },
         {
           "time": "2026-12-14T08:00:00Z",
-          "p10_eur_mwh": 204.317,
-          "p50_eur_mwh": 312.735,
-          "p90_eur_mwh": 419.936,
-          "p10_oere_kwh": 152.421,
-          "p50_oere_kwh": 233.301,
-          "p90_oere_kwh": 313.273
+          "p10_eur_mwh": 198.313,
+          "p50_eur_mwh": 274.569,
+          "p90_eur_mwh": 336.073,
+          "p10_oere_kwh": 147.941,
+          "p50_oere_kwh": 204.828,
+          "p90_oere_kwh": 250.71
         },
         {
           "time": "2026-12-14T09:00:00Z",
-          "p10_eur_mwh": 197.433,
-          "p50_eur_mwh": 300.423,
-          "p90_eur_mwh": 418.506,
-          "p10_oere_kwh": 147.285,
-          "p50_oere_kwh": 224.115,
-          "p90_oere_kwh": 312.205
+          "p10_eur_mwh": 189.232,
+          "p50_eur_mwh": 273.949,
+          "p90_eur_mwh": 328.177,
+          "p10_oere_kwh": 141.167,
+          "p50_oere_kwh": 204.366,
+          "p90_oere_kwh": 244.82
         },
         {
           "time": "2026-12-14T10:00:00Z",
-          "p10_eur_mwh": 193.355,
-          "p50_eur_mwh": 288.992,
-          "p90_eur_mwh": 391.802,
-          "p10_oere_kwh": 144.242,
-          "p50_oere_kwh": 215.588,
-          "p90_oere_kwh": 292.285
+          "p10_eur_mwh": 186.53,
+          "p50_eur_mwh": 268.712,
+          "p90_eur_mwh": 324.908,
+          "p10_oere_kwh": 139.151,
+          "p50_oere_kwh": 200.459,
+          "p90_oere_kwh": 242.381
         },
         {
           "time": "2026-12-14T11:00:00Z",
-          "p10_eur_mwh": 192.715,
-          "p50_eur_mwh": 294.496,
-          "p90_eur_mwh": 381.683,
-          "p10_oere_kwh": 143.765,
-          "p50_oere_kwh": 219.694,
-          "p90_oere_kwh": 284.736
+          "p10_eur_mwh": 186.628,
+          "p50_eur_mwh": 264.458,
+          "p90_eur_mwh": 324.433,
+          "p10_oere_kwh": 139.224,
+          "p50_oere_kwh": 197.286,
+          "p90_oere_kwh": 242.027
         },
         {
           "time": "2026-12-14T12:00:00Z",
-          "p10_eur_mwh": 193.426,
-          "p50_eur_mwh": 304.259,
-          "p90_eur_mwh": 400.956,
-          "p10_oere_kwh": 144.296,
-          "p50_oere_kwh": 226.977,
-          "p90_oere_kwh": 299.113
+          "p10_eur_mwh": 171.136,
+          "p50_eur_mwh": 258.034,
+          "p90_eur_mwh": 339.347,
+          "p10_oere_kwh": 127.667,
+          "p50_oere_kwh": 192.493,
+          "p90_oere_kwh": 253.153
         },
         {
           "time": "2026-12-14T13:00:00Z",
-          "p10_eur_mwh": 201.518,
-          "p50_eur_mwh": 308.216,
-          "p90_eur_mwh": 412.947,
-          "p10_oere_kwh": 150.332,
-          "p50_oere_kwh": 229.929,
-          "p90_oere_kwh": 308.058
+          "p10_eur_mwh": 183.989,
+          "p50_eur_mwh": 263.19,
+          "p90_eur_mwh": 338.988,
+          "p10_oere_kwh": 137.256,
+          "p50_oere_kwh": 196.34,
+          "p90_oere_kwh": 252.885
         },
         {
           "time": "2026-12-14T14:00:00Z",
-          "p10_eur_mwh": 215.821,
-          "p50_eur_mwh": 306.119,
-          "p90_eur_mwh": 418.207,
-          "p10_oere_kwh": 161.003,
-          "p50_oere_kwh": 228.365,
-          "p90_oere_kwh": 311.982
+          "p10_eur_mwh": 195.228,
+          "p50_eur_mwh": 266.587,
+          "p90_eur_mwh": 349.38,
+          "p10_oere_kwh": 145.64,
+          "p50_oere_kwh": 198.874,
+          "p90_oere_kwh": 260.638
         },
         {
           "time": "2026-12-14T15:00:00Z",
-          "p10_eur_mwh": 227.446,
-          "p50_eur_mwh": 319.275,
-          "p90_eur_mwh": 459.764,
-          "p10_oere_kwh": 169.675,
-          "p50_oere_kwh": 238.179,
-          "p90_oere_kwh": 342.984
+          "p10_eur_mwh": 200.65,
+          "p50_eur_mwh": 273.681,
+          "p90_eur_mwh": 361.647,
+          "p10_oere_kwh": 149.685,
+          "p50_oere_kwh": 204.166,
+          "p90_oere_kwh": 269.788
         },
         {
           "time": "2026-12-14T16:00:00Z",
-          "p10_eur_mwh": 223.943,
-          "p50_eur_mwh": 323.292,
-          "p90_eur_mwh": 436.829,
-          "p10_oere_kwh": 167.062,
-          "p50_oere_kwh": 241.176,
-          "p90_oere_kwh": 325.874
+          "p10_eur_mwh": 201.15,
+          "p50_eur_mwh": 278.009,
+          "p90_eur_mwh": 360.759,
+          "p10_oere_kwh": 150.058,
+          "p50_oere_kwh": 207.395,
+          "p90_oere_kwh": 269.127
         },
         {
           "time": "2026-12-14T17:00:00Z",
-          "p10_eur_mwh": 220.434,
-          "p50_eur_mwh": 320.835,
-          "p90_eur_mwh": 412.652,
-          "p10_oere_kwh": 164.443,
-          "p50_oere_kwh": 239.343,
-          "p90_oere_kwh": 307.838
+          "p10_eur_mwh": 201.649,
+          "p50_eur_mwh": 275.558,
+          "p90_eur_mwh": 356.245,
+          "p10_oere_kwh": 150.43,
+          "p50_oere_kwh": 205.566,
+          "p90_oere_kwh": 265.759
         },
         {
           "time": "2026-12-14T18:00:00Z",
-          "p10_eur_mwh": 198.225,
-          "p50_eur_mwh": 282.094,
-          "p90_eur_mwh": 366.06,
-          "p10_oere_kwh": 147.876,
-          "p50_oere_kwh": 210.442,
-          "p90_oere_kwh": 273.081
+          "p10_eur_mwh": 185.734,
+          "p50_eur_mwh": 249.774,
+          "p90_eur_mwh": 328.329,
+          "p10_oere_kwh": 138.558,
+          "p50_oere_kwh": 186.331,
+          "p90_oere_kwh": 244.933
         },
         {
           "time": "2026-12-14T19:00:00Z",
-          "p10_eur_mwh": 190.536,
-          "p50_eur_mwh": 261.198,
-          "p90_eur_mwh": 317.977,
-          "p10_oere_kwh": 142.14,
-          "p50_oere_kwh": 194.854,
-          "p90_oere_kwh": 237.211
+          "p10_eur_mwh": 177.337,
+          "p50_eur_mwh": 230.254,
+          "p90_eur_mwh": 294.336,
+          "p10_oere_kwh": 132.293,
+          "p50_oere_kwh": 171.77,
+          "p90_oere_kwh": 219.575
         },
         {
           "time": "2026-12-14T20:00:00Z",
-          "p10_eur_mwh": 181.69,
-          "p50_eur_mwh": 248.02,
-          "p90_eur_mwh": 296.197,
-          "p10_oere_kwh": 135.541,
-          "p50_oere_kwh": 185.023,
-          "p90_oere_kwh": 220.963
+          "p10_eur_mwh": 161.8,
+          "p50_eur_mwh": 215.476,
+          "p90_eur_mwh": 272.215,
+          "p10_oere_kwh": 120.703,
+          "p50_oere_kwh": 160.745,
+          "p90_oere_kwh": 203.072
         },
         {
           "time": "2026-12-14T21:00:00Z",
-          "p10_eur_mwh": 180.183,
-          "p50_eur_mwh": 228.439,
-          "p90_eur_mwh": 270.185,
-          "p10_oere_kwh": 134.417,
-          "p50_oere_kwh": 170.416,
-          "p90_oere_kwh": 201.558
+          "p10_eur_mwh": 160.147,
+          "p50_eur_mwh": 195.45,
+          "p90_eur_mwh": 248.967,
+          "p10_oere_kwh": 119.47,
+          "p50_oere_kwh": 145.806,
+          "p90_oere_kwh": 185.73
         },
         {
           "time": "2026-12-14T22:00:00Z",
-          "p10_eur_mwh": 157.524,
-          "p50_eur_mwh": 213.536,
-          "p90_eur_mwh": 260.779,
-          "p10_oere_kwh": 117.513,
-          "p50_oere_kwh": 159.298,
-          "p90_oere_kwh": 194.541
+          "p10_eur_mwh": 144.757,
+          "p50_eur_mwh": 180.42,
+          "p90_eur_mwh": 227.816,
+          "p10_oere_kwh": 107.988,
+          "p50_oere_kwh": 134.594,
+          "p90_oere_kwh": 169.951
         },
         {
           "time": "2026-12-14T23:00:00Z",
-          "p10_eur_mwh": 145.648,
-          "p50_eur_mwh": 198.821,
-          "p90_eur_mwh": 237.422,
-          "p10_oere_kwh": 108.653,
-          "p50_oere_kwh": 148.32,
-          "p90_oere_kwh": 177.117
+          "p10_eur_mwh": 101.006,
+          "p50_eur_mwh": 163.188,
+          "p90_eur_mwh": 210.526,
+          "p10_oere_kwh": 75.35,
+          "p50_oere_kwh": 121.738,
+          "p90_oere_kwh": 157.053
         },
         {
           "time": "2026-12-15T00:00:00Z",
-          "p10_eur_mwh": 131.02,
-          "p50_eur_mwh": 196.083,
-          "p90_eur_mwh": 234.537,
-          "p10_oere_kwh": 97.741,
-          "p50_oere_kwh": 146.278,
-          "p90_oere_kwh": 174.964
+          "p10_eur_mwh": 95.043,
+          "p50_eur_mwh": 158.051,
+          "p90_eur_mwh": 207.239,
+          "p10_oere_kwh": 70.902,
+          "p50_oere_kwh": 117.906,
+          "p90_oere_kwh": 154.6
         },
         {
           "time": "2026-12-15T01:00:00Z",
-          "p10_eur_mwh": 130.99,
-          "p50_eur_mwh": 191.887,
-          "p90_eur_mwh": 233.167,
-          "p10_oere_kwh": 97.718,
-          "p50_oere_kwh": 143.148,
-          "p90_oere_kwh": 173.943
+          "p10_eur_mwh": 97.425,
+          "p50_eur_mwh": 151.711,
+          "p90_eur_mwh": 206.735,
+          "p10_oere_kwh": 72.679,
+          "p50_oere_kwh": 113.176,
+          "p90_oere_kwh": 154.224
         },
         {
           "time": "2026-12-15T02:00:00Z",
-          "p10_eur_mwh": 129.866,
-          "p50_eur_mwh": 189.687,
-          "p90_eur_mwh": 230.719,
-          "p10_oere_kwh": 96.88,
-          "p50_oere_kwh": 141.506,
-          "p90_oere_kwh": 172.116
+          "p10_eur_mwh": 97.303,
+          "p50_eur_mwh": 154.213,
+          "p90_eur_mwh": 206.254,
+          "p10_oere_kwh": 72.588,
+          "p50_oere_kwh": 115.043,
+          "p90_oere_kwh": 153.865
         },
         {
           "time": "2026-12-15T03:00:00Z",
-          "p10_eur_mwh": 129.305,
-          "p50_eur_mwh": 186.933,
-          "p90_eur_mwh": 230.859,
-          "p10_oere_kwh": 96.462,
-          "p50_oere_kwh": 139.452,
-          "p90_oere_kwh": 172.221
+          "p10_eur_mwh": 81.111,
+          "p50_eur_mwh": 148.579,
+          "p90_eur_mwh": 207.29,
+          "p10_oere_kwh": 60.509,
+          "p50_oere_kwh": 110.84,
+          "p90_oere_kwh": 154.638
         },
         {
           "time": "2026-12-15T04:00:00Z",
-          "p10_eur_mwh": 133.564,
-          "p50_eur_mwh": 190.09,
-          "p90_eur_mwh": 232.744,
-          "p10_oere_kwh": 99.639,
-          "p50_oere_kwh": 141.807,
-          "p90_oere_kwh": 173.627
+          "p10_eur_mwh": 91.573,
+          "p50_eur_mwh": 161.138,
+          "p90_eur_mwh": 214.194,
+          "p10_oere_kwh": 68.314,
+          "p50_oere_kwh": 120.209,
+          "p90_oere_kwh": 159.789
         },
         {
           "time": "2026-12-15T05:00:00Z",
-          "p10_eur_mwh": 155.673,
-          "p50_eur_mwh": 201.218,
-          "p90_eur_mwh": 255.212,
-          "p10_oere_kwh": 116.132,
-          "p50_oere_kwh": 150.109,
-          "p90_oere_kwh": 190.388
+          "p10_eur_mwh": 112.123,
+          "p50_eur_mwh": 184.104,
+          "p90_eur_mwh": 237.853,
+          "p10_oere_kwh": 83.644,
+          "p50_oere_kwh": 137.342,
+          "p90_oere_kwh": 177.438
         },
         {
           "time": "2026-12-15T06:00:00Z",
-          "p10_eur_mwh": 167.413,
-          "p50_eur_mwh": 243.931,
-          "p90_eur_mwh": 296.336,
-          "p10_oere_kwh": 124.89,
-          "p50_oere_kwh": 181.972,
-          "p90_oere_kwh": 221.067
+          "p10_eur_mwh": 126.583,
+          "p50_eur_mwh": 220.842,
+          "p90_eur_mwh": 262.121,
+          "p10_oere_kwh": 94.431,
+          "p50_oere_kwh": 164.748,
+          "p90_oere_kwh": 195.542
         },
         {
           "time": "2026-12-15T07:00:00Z",
-          "p10_eur_mwh": 187.358,
-          "p50_eur_mwh": 270.928,
-          "p90_eur_mwh": 321.673,
-          "p10_oere_kwh": 139.769,
-          "p50_oere_kwh": 202.112,
-          "p90_oere_kwh": 239.968
+          "p10_eur_mwh": 131.385,
+          "p50_eur_mwh": 234.354,
+          "p90_eur_mwh": 274.296,
+          "p10_oere_kwh": 98.013,
+          "p50_oere_kwh": 174.828,
+          "p90_oere_kwh": 204.625
         },
         {
           "time": "2026-12-15T08:00:00Z",
-          "p10_eur_mwh": 189.468,
-          "p50_eur_mwh": 270.472,
-          "p90_eur_mwh": 327.766,
-          "p10_oere_kwh": 141.343,
-          "p50_oere_kwh": 201.772,
-          "p90_oere_kwh": 244.514
+          "p10_eur_mwh": 129.665,
+          "p50_eur_mwh": 229.042,
+          "p90_eur_mwh": 277.869,
+          "p10_oere_kwh": 96.73,
+          "p50_oere_kwh": 170.865,
+          "p90_oere_kwh": 207.29
         },
         {
           "time": "2026-12-15T09:00:00Z",
-          "p10_eur_mwh": 183.781,
-          "p50_eur_mwh": 261.861,
-          "p90_eur_mwh": 324.024,
-          "p10_oere_kwh": 137.101,
-          "p50_oere_kwh": 195.349,
-          "p90_oere_kwh": 241.722
+          "p10_eur_mwh": 126.666,
+          "p50_eur_mwh": 215.251,
+          "p90_eur_mwh": 277.114,
+          "p10_oere_kwh": 94.492,
+          "p50_oere_kwh": 160.577,
+          "p90_oere_kwh": 206.727
         },
         {
           "time": "2026-12-15T10:00:00Z",
-          "p10_eur_mwh": 176.039,
-          "p50_eur_mwh": 261.158,
-          "p90_eur_mwh": 321.119,
-          "p10_oere_kwh": 131.325,
-          "p50_oere_kwh": 194.824,
-          "p90_oere_kwh": 239.555
+          "p10_eur_mwh": 128.659,
+          "p50_eur_mwh": 215.075,
+          "p90_eur_mwh": 273.834,
+          "p10_oere_kwh": 95.98,
+          "p50_oere_kwh": 160.446,
+          "p90_oere_kwh": 204.28
         },
         {
           "time": "2026-12-15T11:00:00Z",
-          "p10_eur_mwh": 162.406,
-          "p50_eur_mwh": 251.406,
-          "p90_eur_mwh": 322.207,
-          "p10_oere_kwh": 121.155,
-          "p50_oere_kwh": 187.549,
-          "p90_oere_kwh": 240.366
+          "p10_eur_mwh": 128.659,
+          "p50_eur_mwh": 211.373,
+          "p90_eur_mwh": 271.494,
+          "p10_oere_kwh": 95.98,
+          "p50_oere_kwh": 157.684,
+          "p90_oere_kwh": 202.534
         },
         {
           "time": "2026-12-15T12:00:00Z",
-          "p10_eur_mwh": 158.492,
-          "p50_eur_mwh": 264.123,
-          "p90_eur_mwh": 350.078,
-          "p10_oere_kwh": 118.235,
-          "p50_oere_kwh": 197.036,
-          "p90_oere_kwh": 261.158
+          "p10_eur_mwh": 124.297,
+          "p50_eur_mwh": 218.71,
+          "p90_eur_mwh": 280.31,
+          "p10_oere_kwh": 92.726,
+          "p50_oere_kwh": 163.158,
+          "p90_oere_kwh": 209.112
         },
         {
           "time": "2026-12-15T13:00:00Z",
-          "p10_eur_mwh": 170.039,
-          "p50_eur_mwh": 269.845,
-          "p90_eur_mwh": 362.627,
-          "p10_oere_kwh": 126.849,
-          "p50_oere_kwh": 201.305,
-          "p90_oere_kwh": 270.52
+          "p10_eur_mwh": 137.581,
+          "p50_eur_mwh": 220.253,
+          "p90_eur_mwh": 282.739,
+          "p10_oere_kwh": 102.635,
+          "p50_oere_kwh": 164.309,
+          "p90_oere_kwh": 210.924
         },
         {
           "time": "2026-12-15T14:00:00Z",
-          "p10_eur_mwh": 181.821,
-          "p50_eur_mwh": 276.715,
-          "p90_eur_mwh": 376.187,
-          "p10_oere_kwh": 135.638,
-          "p50_oere_kwh": 206.43,
-          "p90_oere_kwh": 280.636
+          "p10_eur_mwh": 139.527,
+          "p50_eur_mwh": 233.262,
+          "p90_eur_mwh": 294.164,
+          "p10_oere_kwh": 104.087,
+          "p50_oere_kwh": 174.013,
+          "p90_oere_kwh": 219.446
         },
         {
           "time": "2026-12-15T15:00:00Z",
-          "p10_eur_mwh": 190.288,
-          "p50_eur_mwh": 287.541,
-          "p90_eur_mwh": 384.267,
-          "p10_oere_kwh": 141.955,
-          "p50_oere_kwh": 214.506,
-          "p90_oere_kwh": 286.663
+          "p10_eur_mwh": 140.197,
+          "p50_eur_mwh": 252.865,
+          "p90_eur_mwh": 299.975,
+          "p10_oere_kwh": 104.587,
+          "p50_oere_kwh": 188.637,
+          "p90_oere_kwh": 223.781
         },
         {
           "time": "2026-12-15T16:00:00Z",
-          "p10_eur_mwh": 187.294,
-          "p50_eur_mwh": 293.512,
-          "p90_eur_mwh": 397.065,
-          "p10_oere_kwh": 139.721,
-          "p50_oere_kwh": 218.96,
-          "p90_oere_kwh": 296.21
+          "p10_eur_mwh": 150.038,
+          "p50_eur_mwh": 260.191,
+          "p90_eur_mwh": 313.917,
+          "p10_oere_kwh": 111.928,
+          "p50_oere_kwh": 194.103,
+          "p90_oere_kwh": 234.182
         },
         {
           "time": "2026-12-15T17:00:00Z",
-          "p10_eur_mwh": 187.294,
-          "p50_eur_mwh": 290.658,
-          "p90_eur_mwh": 397.832,
-          "p10_oere_kwh": 139.721,
-          "p50_oere_kwh": 216.831,
-          "p90_oere_kwh": 296.782
+          "p10_eur_mwh": 151.829,
+          "p50_eur_mwh": 256.973,
+          "p90_eur_mwh": 313.944,
+          "p10_oere_kwh": 113.265,
+          "p50_oere_kwh": 191.702,
+          "p90_oere_kwh": 234.202
         },
         {
           "time": "2026-12-15T18:00:00Z",
-          "p10_eur_mwh": 170.714,
-          "p50_eur_mwh": 267.747,
-          "p90_eur_mwh": 368.116,
-          "p10_oere_kwh": 127.352,
-          "p50_oere_kwh": 199.739,
-          "p90_oere_kwh": 274.615
+          "p10_eur_mwh": 141.937,
+          "p50_eur_mwh": 241.239,
+          "p90_eur_mwh": 301.09,
+          "p10_oere_kwh": 105.885,
+          "p50_oere_kwh": 179.964,
+          "p90_oere_kwh": 224.613
         },
         {
           "time": "2026-12-15T19:00:00Z",
-          "p10_eur_mwh": 157.947,
-          "p50_eur_mwh": 252.716,
-          "p90_eur_mwh": 337.493,
-          "p10_oere_kwh": 117.828,
-          "p50_oere_kwh": 188.526,
-          "p90_oere_kwh": 251.77
+          "p10_eur_mwh": 138.175,
+          "p50_eur_mwh": 225.785,
+          "p90_eur_mwh": 285.065,
+          "p10_oere_kwh": 103.078,
+          "p50_oere_kwh": 168.435,
+          "p90_oere_kwh": 212.659
         },
         {
           "time": "2026-12-15T20:00:00Z",
-          "p10_eur_mwh": 147.827,
-          "p50_eur_mwh": 245.111,
-          "p90_eur_mwh": 319.417,
-          "p10_oere_kwh": 110.279,
-          "p50_oere_kwh": 182.853,
-          "p90_oere_kwh": 238.285
+          "p10_eur_mwh": 138.417,
+          "p50_eur_mwh": 220.094,
+          "p90_eur_mwh": 266.7,
+          "p10_oere_kwh": 103.259,
+          "p50_oere_kwh": 164.19,
+          "p90_oere_kwh": 198.958
         },
         {
           "time": "2026-12-15T21:00:00Z",
-          "p10_eur_mwh": 139.62,
-          "p50_eur_mwh": 224.319,
-          "p90_eur_mwh": 288.915,
-          "p10_oere_kwh": 104.156,
-          "p50_oere_kwh": 167.342,
-          "p90_oere_kwh": 215.531
+          "p10_eur_mwh": 140.982,
+          "p50_eur_mwh": 208.595,
+          "p90_eur_mwh": 240.794,
+          "p10_oere_kwh": 105.173,
+          "p50_oere_kwh": 155.612,
+          "p90_oere_kwh": 179.632
         },
         {
           "time": "2026-12-15T22:00:00Z",
-          "p10_eur_mwh": 108.822,
-          "p50_eur_mwh": 204.434,
-          "p90_eur_mwh": 277.135,
-          "p10_oere_kwh": 81.181,
-          "p50_oere_kwh": 152.508,
-          "p90_oere_kwh": 206.743
+          "p10_eur_mwh": 121.071,
+          "p50_eur_mwh": 192.522,
+          "p90_eur_mwh": 225.029,
+          "p10_oere_kwh": 90.319,
+          "p50_oere_kwh": 143.621,
+          "p90_oere_kwh": 167.872
         },
         {
           "time": "2026-12-15T23:00:00Z",
-          "p10_eur_mwh": 96.492,
-          "p50_eur_mwh": 206.119,
-          "p90_eur_mwh": 279.964,
-          "p10_oere_kwh": 71.983,
-          "p50_oere_kwh": 153.765,
-          "p90_oere_kwh": 208.853
+          "p10_eur_mwh": 123.464,
+          "p50_eur_mwh": 181.129,
+          "p90_eur_mwh": 220.99,
+          "p10_oere_kwh": 92.104,
+          "p50_oere_kwh": 135.122,
+          "p90_oere_kwh": 164.858
         },
         {
           "time": "2026-12-16T00:00:00Z",
-          "p10_eur_mwh": 86.502,
-          "p50_eur_mwh": 185.976,
-          "p90_eur_mwh": 275.546,
-          "p10_oere_kwh": 64.53,
-          "p50_oere_kwh": 138.738,
-          "p90_oere_kwh": 205.557
+          "p10_eur_mwh": 124.47,
+          "p50_eur_mwh": 160.939,
+          "p90_eur_mwh": 219.894,
+          "p10_oere_kwh": 92.854,
+          "p50_oere_kwh": 120.061,
+          "p90_oere_kwh": 164.041
         },
         {
           "time": "2026-12-16T01:00:00Z",
-          "p10_eur_mwh": 84.986,
-          "p50_eur_mwh": 176.205,
-          "p90_eur_mwh": 271.449,
-          "p10_oere_kwh": 63.4,
-          "p50_oere_kwh": 131.449,
-          "p90_oere_kwh": 202.501
+          "p10_eur_mwh": 122.895,
+          "p50_eur_mwh": 160.73,
+          "p90_eur_mwh": 217.468,
+          "p10_oere_kwh": 91.68,
+          "p50_oere_kwh": 119.904,
+          "p90_oere_kwh": 162.231
         },
         {
           "time": "2026-12-16T02:00:00Z",
-          "p10_eur_mwh": 83.897,
-          "p50_eur_mwh": 175.121,
-          "p90_eur_mwh": 267.781,
-          "p10_oere_kwh": 62.587,
-          "p50_oere_kwh": 130.64,
-          "p90_oere_kwh": 199.765
+          "p10_eur_mwh": 117.709,
+          "p50_eur_mwh": 153.631,
+          "p90_eur_mwh": 215.83,
+          "p10_oere_kwh": 87.811,
+          "p50_oere_kwh": 114.609,
+          "p90_oere_kwh": 161.009
         },
         {
           "time": "2026-12-16T03:00:00Z",
-          "p10_eur_mwh": 81.589,
-          "p50_eur_mwh": 179.388,
-          "p90_eur_mwh": 268.285,
-          "p10_oere_kwh": 60.865,
-          "p50_oere_kwh": 133.824,
-          "p90_oere_kwh": 200.14
+          "p10_eur_mwh": 111.33,
+          "p50_eur_mwh": 152.946,
+          "p90_eur_mwh": 215.223,
+          "p10_oere_kwh": 83.052,
+          "p50_oere_kwh": 114.098,
+          "p90_oere_kwh": 160.557
         },
         {
           "time": "2026-12-16T04:00:00Z",
-          "p10_eur_mwh": 83.215,
-          "p50_eur_mwh": 178.834,
-          "p90_eur_mwh": 271.625,
-          "p10_oere_kwh": 62.078,
-          "p50_oere_kwh": 133.41,
-          "p90_oere_kwh": 202.632
+          "p10_eur_mwh": 115.066,
+          "p50_eur_mwh": 152.715,
+          "p90_eur_mwh": 216.607,
+          "p10_oere_kwh": 85.839,
+          "p50_oere_kwh": 113.926,
+          "p90_oere_kwh": 161.589
         },
         {
           "time": "2026-12-16T05:00:00Z",
-          "p10_eur_mwh": 104.23,
-          "p50_eur_mwh": 201.794,
-          "p90_eur_mwh": 297.99,
-          "p10_oere_kwh": 77.756,
-          "p50_oere_kwh": 150.538,
-          "p90_oere_kwh": 222.301
+          "p10_eur_mwh": 130.47,
+          "p50_eur_mwh": 178.58,
+          "p90_eur_mwh": 246.03,
+          "p10_oere_kwh": 97.33,
+          "p50_oere_kwh": 133.221,
+          "p90_oere_kwh": 183.539
         },
         {
           "time": "2026-12-16T06:00:00Z",
-          "p10_eur_mwh": 125.496,
-          "p50_eur_mwh": 239.823,
-          "p90_eur_mwh": 336.251,
-          "p10_oere_kwh": 93.62,
-          "p50_oere_kwh": 178.908,
-          "p90_oere_kwh": 250.843
+          "p10_eur_mwh": 149.842,
+          "p50_eur_mwh": 199.837,
+          "p90_eur_mwh": 262.731,
+          "p10_oere_kwh": 111.782,
+          "p50_oere_kwh": 149.078,
+          "p90_oere_kwh": 195.997
         },
         {
           "time": "2026-12-16T07:00:00Z",
-          "p10_eur_mwh": 133.07,
-          "p50_eur_mwh": 254.336,
-          "p90_eur_mwh": 348.486,
-          "p10_oere_kwh": 99.27,
-          "p50_oere_kwh": 189.735,
-          "p90_oere_kwh": 259.97
+          "p10_eur_mwh": 156.238,
+          "p50_eur_mwh": 207.241,
+          "p90_eur_mwh": 273.617,
+          "p10_oere_kwh": 116.554,
+          "p50_oere_kwh": 154.602,
+          "p90_oere_kwh": 204.118
         },
         {
           "time": "2026-12-16T08:00:00Z",
-          "p10_eur_mwh": 143.836,
-          "p50_eur_mwh": 255.651,
-          "p90_eur_mwh": 348.277,
-          "p10_oere_kwh": 107.302,
-          "p50_oere_kwh": 190.716,
-          "p90_oere_kwh": 259.815
+          "p10_eur_mwh": 150.948,
+          "p50_eur_mwh": 201.52,
+          "p90_eur_mwh": 269.736,
+          "p10_oere_kwh": 112.607,
+          "p50_oere_kwh": 150.334,
+          "p90_oere_kwh": 201.223
         },
         {
           "time": "2026-12-16T09:00:00Z",
-          "p10_eur_mwh": 143.074,
-          "p50_eur_mwh": 248.992,
-          "p90_eur_mwh": 354.453,
-          "p10_oere_kwh": 106.733,
-          "p50_oere_kwh": 185.748,
-          "p90_oere_kwh": 264.422
+          "p10_eur_mwh": 140.311,
+          "p50_eur_mwh": 196.76,
+          "p90_eur_mwh": 273.662,
+          "p10_oere_kwh": 104.672,
+          "p50_oere_kwh": 146.783,
+          "p90_oere_kwh": 204.152
         },
         {
           "time": "2026-12-16T10:00:00Z",
-          "p10_eur_mwh": 138.668,
-          "p50_eur_mwh": 247.602,
-          "p90_eur_mwh": 342.134,
-          "p10_oere_kwh": 103.446,
-          "p50_oere_kwh": 184.711,
-          "p90_oere_kwh": 255.232
+          "p10_eur_mwh": 147.323,
+          "p50_eur_mwh": 202.727,
+          "p90_eur_mwh": 263.656,
+          "p10_oere_kwh": 109.903,
+          "p50_oere_kwh": 151.235,
+          "p90_oere_kwh": 196.687
         },
         {
           "time": "2026-12-16T11:00:00Z",
-          "p10_eur_mwh": 142.472,
-          "p50_eur_mwh": 240.594,
-          "p90_eur_mwh": 336.024,
-          "p10_oere_kwh": 106.284,
-          "p50_oere_kwh": 179.483,
-          "p90_oere_kwh": 250.674
+          "p10_eur_mwh": 147.265,
+          "p50_eur_mwh": 197.877,
+          "p90_eur_mwh": 263.308,
+          "p10_oere_kwh": 109.859,
+          "p50_oere_kwh": 147.616,
+          "p90_oere_kwh": 196.428
         },
         {
           "time": "2026-12-16T12:00:00Z",
-          "p10_eur_mwh": 123.616,
-          "p50_eur_mwh": 234.397,
-          "p90_eur_mwh": 368.26,
-          "p10_oere_kwh": 92.218,
-          "p50_oere_kwh": 174.86,
-          "p90_oere_kwh": 274.722
+          "p10_eur_mwh": 143.972,
+          "p50_eur_mwh": 207.465,
+          "p90_eur_mwh": 289.381,
+          "p10_oere_kwh": 107.403,
+          "p50_oere_kwh": 154.769,
+          "p90_oere_kwh": 215.878
         },
         {
           "time": "2026-12-16T13:00:00Z",
-          "p10_eur_mwh": 131.849,
-          "p50_eur_mwh": 245.572,
-          "p90_eur_mwh": 372.73,
-          "p10_oere_kwh": 98.359,
-          "p50_oere_kwh": 183.197,
-          "p90_oere_kwh": 278.056
+          "p10_eur_mwh": 154.49,
+          "p50_eur_mwh": 222.614,
+          "p90_eur_mwh": 289.138,
+          "p10_oere_kwh": 115.25,
+          "p50_oere_kwh": 166.07,
+          "p90_oere_kwh": 215.697
         },
         {
           "time": "2026-12-16T14:00:00Z",
-          "p10_eur_mwh": 132.603,
-          "p50_eur_mwh": 246.593,
-          "p90_eur_mwh": 376.266,
-          "p10_oere_kwh": 98.922,
-          "p50_oere_kwh": 183.959,
-          "p90_oere_kwh": 280.694
+          "p10_eur_mwh": 160.843,
+          "p50_eur_mwh": 222.715,
+          "p90_eur_mwh": 293.729,
+          "p10_oere_kwh": 119.989,
+          "p50_oere_kwh": 166.145,
+          "p90_oere_kwh": 219.122
         },
         {
           "time": "2026-12-16T15:00:00Z",
-          "p10_eur_mwh": 127.53,
-          "p50_eur_mwh": 254.363,
-          "p90_eur_mwh": 403.873,
-          "p10_oere_kwh": 95.137,
-          "p50_oere_kwh": 189.754,
-          "p90_oere_kwh": 301.289
+          "p10_eur_mwh": 159.992,
+          "p50_eur_mwh": 230.226,
+          "p90_eur_mwh": 329.672,
+          "p10_oere_kwh": 119.354,
+          "p50_oere_kwh": 171.749,
+          "p90_oere_kwh": 245.935
         },
         {
           "time": "2026-12-16T16:00:00Z",
-          "p10_eur_mwh": 123.989,
-          "p50_eur_mwh": 258.957,
-          "p90_eur_mwh": 416.514,
-          "p10_oere_kwh": 92.496,
-          "p50_oere_kwh": 193.182,
-          "p90_oere_kwh": 310.72
+          "p10_eur_mwh": 166.891,
+          "p50_eur_mwh": 233.034,
+          "p90_eur_mwh": 339.38,
+          "p10_oere_kwh": 124.501,
+          "p50_oere_kwh": 173.843,
+          "p90_oere_kwh": 253.177
         },
         {
           "time": "2026-12-16T17:00:00Z",
-          "p10_eur_mwh": 124.357,
-          "p50_eur_mwh": 259.016,
-          "p90_eur_mwh": 420.171,
-          "p10_oere_kwh": 92.77,
-          "p50_oere_kwh": 193.226,
-          "p90_oere_kwh": 313.447
+          "p10_eur_mwh": 165.273,
+          "p50_eur_mwh": 231.759,
+          "p90_eur_mwh": 340.261,
+          "p10_oere_kwh": 123.293,
+          "p50_oere_kwh": 172.892,
+          "p90_oere_kwh": 253.835
         },
         {
           "time": "2026-12-16T18:00:00Z",
-          "p10_eur_mwh": 115.801,
-          "p50_eur_mwh": 230.972,
-          "p90_eur_mwh": 395.255,
-          "p10_oere_kwh": 86.388,
-          "p50_oere_kwh": 172.305,
-          "p90_oere_kwh": 294.86
+          "p10_eur_mwh": 151.992,
+          "p50_eur_mwh": 206.507,
+          "p90_eur_mwh": 319.761,
+          "p10_oere_kwh": 113.386,
+          "p50_oere_kwh": 154.055,
+          "p90_oere_kwh": 238.542
         },
         {
           "time": "2026-12-16T19:00:00Z",
-          "p10_eur_mwh": 110.028,
-          "p50_eur_mwh": 222.016,
-          "p90_eur_mwh": 370.082,
-          "p10_oere_kwh": 82.081,
-          "p50_oere_kwh": 165.624,
-          "p90_oere_kwh": 276.081
+          "p10_eur_mwh": 135.908,
+          "p50_eur_mwh": 189.338,
+          "p90_eur_mwh": 295.244,
+          "p10_oere_kwh": 101.387,
+          "p50_oere_kwh": 141.246,
+          "p90_oere_kwh": 220.252
         },
         {
           "time": "2026-12-16T20:00:00Z",
-          "p10_eur_mwh": 105.371,
-          "p50_eur_mwh": 205.175,
-          "p90_eur_mwh": 353.313,
-          "p10_oere_kwh": 78.607,
-          "p50_oere_kwh": 153.061,
-          "p90_oere_kwh": 263.572
+          "p10_eur_mwh": 125.226,
+          "p50_eur_mwh": 173.457,
+          "p90_eur_mwh": 280.641,
+          "p10_oere_kwh": 93.418,
+          "p50_oere_kwh": 129.399,
+          "p90_oere_kwh": 209.358
         },
         {
           "time": "2026-12-16T21:00:00Z",
-          "p10_eur_mwh": 98.748,
-          "p50_eur_mwh": 198.852,
-          "p90_eur_mwh": 321.433,
-          "p10_oere_kwh": 73.666,
-          "p50_oere_kwh": 148.344,
-          "p90_oere_kwh": 239.789
+          "p10_eur_mwh": 117.642,
+          "p50_eur_mwh": 170.694,
+          "p90_eur_mwh": 259.167,
+          "p10_oere_kwh": 87.761,
+          "p50_oere_kwh": 127.338,
+          "p90_oere_kwh": 193.339
         },
         {
           "time": "2026-12-16T22:00:00Z",
-          "p10_eur_mwh": 80.959,
-          "p50_eur_mwh": 187.704,
-          "p90_eur_mwh": 317.353,
-          "p10_oere_kwh": 60.396,
-          "p50_oere_kwh": 140.027,
-          "p90_oere_kwh": 236.745
+          "p10_eur_mwh": 106.285,
+          "p50_eur_mwh": 161.77,
+          "p90_eur_mwh": 249.823,
+          "p10_oere_kwh": 79.289,
+          "p50_oere_kwh": 120.681,
+          "p90_oere_kwh": 186.368
         },
         {
           "time": "2026-12-16T23:00:00Z",
-          "p10_eur_mwh": 89.85,
-          "p50_eur_mwh": 188.596,
-          "p90_eur_mwh": 330.815,
-          "p10_oere_kwh": 67.028,
-          "p50_oere_kwh": 140.693,
-          "p90_oere_kwh": 246.788
+          "p10_eur_mwh": 111.151,
+          "p50_eur_mwh": 174.706,
+          "p90_eur_mwh": 264.305,
+          "p10_oere_kwh": 82.919,
+          "p50_oere_kwh": 130.331,
+          "p90_oere_kwh": 197.171
         },
         {
           "time": "2026-12-17T00:00:00Z",
-          "p10_eur_mwh": 85.59,
-          "p50_eur_mwh": 186.127,
-          "p90_eur_mwh": 324.936,
-          "p10_oere_kwh": 63.85,
-          "p50_oere_kwh": 138.851,
-          "p90_oere_kwh": 242.402
+          "p10_eur_mwh": 110.193,
+          "p50_eur_mwh": 175.274,
+          "p90_eur_mwh": 258.652,
+          "p10_oere_kwh": 82.204,
+          "p50_oere_kwh": 130.755,
+          "p90_oere_kwh": 192.954
         },
         {
           "time": "2026-12-17T01:00:00Z",
-          "p10_eur_mwh": 93.322,
-          "p50_eur_mwh": 189.648,
-          "p90_eur_mwh": 322.514,
-          "p10_oere_kwh": 69.618,
-          "p50_oere_kwh": 141.478,
-          "p90_oere_kwh": 240.596
+          "p10_eur_mwh": 115.525,
+          "p50_eur_mwh": 173.424,
+          "p90_eur_mwh": 257.92,
+          "p10_oere_kwh": 86.182,
+          "p50_oere_kwh": 129.375,
+          "p90_oere_kwh": 192.408
         },
         {
           "time": "2026-12-17T02:00:00Z",
-          "p10_eur_mwh": 102.032,
-          "p50_eur_mwh": 199.047,
-          "p90_eur_mwh": 314.275,
-          "p10_oere_kwh": 76.116,
-          "p50_oere_kwh": 148.489,
-          "p90_oere_kwh": 234.449
+          "p10_eur_mwh": 132.955,
+          "p50_eur_mwh": 172.024,
+          "p90_eur_mwh": 256.527,
+          "p10_oere_kwh": 99.184,
+          "p50_oere_kwh": 128.33,
+          "p90_oere_kwh": 191.369
         },
         {
           "time": "2026-12-17T03:00:00Z",
-          "p10_eur_mwh": 104.984,
-          "p50_eur_mwh": 201.079,
-          "p90_eur_mwh": 310.287,
-          "p10_oere_kwh": 78.318,
-          "p50_oere_kwh": 150.005,
-          "p90_oere_kwh": 231.474
+          "p10_eur_mwh": 132.127,
+          "p50_eur_mwh": 173.986,
+          "p90_eur_mwh": 260.063,
+          "p10_oere_kwh": 98.566,
+          "p50_oere_kwh": 129.793,
+          "p90_oere_kwh": 194.007
         },
         {
           "time": "2026-12-17T04:00:00Z",
-          "p10_eur_mwh": 109.893,
-          "p50_eur_mwh": 203.031,
-          "p90_eur_mwh": 311.719,
-          "p10_oere_kwh": 81.98,
-          "p50_oere_kwh": 151.461,
-          "p90_oere_kwh": 232.542
+          "p10_eur_mwh": 136.629,
+          "p50_eur_mwh": 192.657,
+          "p90_eur_mwh": 263.222,
+          "p10_oere_kwh": 101.925,
+          "p50_oere_kwh": 143.722,
+          "p90_oere_kwh": 196.364
         },
         {
           "time": "2026-12-17T05:00:00Z",
-          "p10_eur_mwh": 140.428,
-          "p50_eur_mwh": 241.763,
-          "p90_eur_mwh": 360.27,
-          "p10_oere_kwh": 104.759,
-          "p50_oere_kwh": 180.355,
-          "p90_oere_kwh": 268.761
+          "p10_eur_mwh": 147.587,
+          "p50_eur_mwh": 228.104,
+          "p90_eur_mwh": 313.959,
+          "p10_oere_kwh": 110.1,
+          "p50_oere_kwh": 170.165,
+          "p90_oere_kwh": 234.214
         },
         {
           "time": "2026-12-17T06:00:00Z",
-          "p10_eur_mwh": 149.54,
-          "p50_eur_mwh": 284.861,
-          "p90_eur_mwh": 435.741,
-          "p10_oere_kwh": 111.557,
-          "p50_oere_kwh": 212.506,
-          "p90_oere_kwh": 325.063
+          "p10_eur_mwh": 174.405,
+          "p50_eur_mwh": 271.879,
+          "p90_eur_mwh": 363.021,
+          "p10_oere_kwh": 130.106,
+          "p50_oere_kwh": 202.822,
+          "p90_oere_kwh": 270.813
         },
         {
           "time": "2026-12-17T07:00:00Z",
-          "p10_eur_mwh": 165.66,
-          "p50_eur_mwh": 305.766,
-          "p90_eur_mwh": 462.57,
-          "p10_oere_kwh": 123.582,
-          "p50_oere_kwh": 228.101,
-          "p90_oere_kwh": 345.077
+          "p10_eur_mwh": 200.932,
+          "p50_eur_mwh": 301.187,
+          "p90_eur_mwh": 380.898,
+          "p10_oere_kwh": 149.896,
+          "p50_oere_kwh": 224.685,
+          "p90_oere_kwh": 284.15
         },
         {
           "time": "2026-12-17T08:00:00Z",
-          "p10_eur_mwh": 165.949,
-          "p50_eur_mwh": 299.981,
-          "p90_eur_mwh": 455.708,
-          "p10_oere_kwh": 123.798,
-          "p50_oere_kwh": 223.786,
-          "p90_oere_kwh": 339.958
+          "p10_eur_mwh": 197.213,
+          "p50_eur_mwh": 307.798,
+          "p90_eur_mwh": 389.989,
+          "p10_oere_kwh": 147.121,
+          "p50_oere_kwh": 229.617,
+          "p90_oere_kwh": 290.932
         },
         {
           "time": "2026-12-17T09:00:00Z",
-          "p10_eur_mwh": 159.535,
-          "p50_eur_mwh": 295.782,
-          "p90_eur_mwh": 453.533,
-          "p10_oere_kwh": 119.013,
-          "p50_oere_kwh": 220.653,
-          "p90_oere_kwh": 338.336
+          "p10_eur_mwh": 190.377,
+          "p50_eur_mwh": 301.339,
+          "p90_eur_mwh": 374.587,
+          "p10_oere_kwh": 142.021,
+          "p50_oere_kwh": 224.799,
+          "p90_oere_kwh": 279.442
         },
         {
           "time": "2026-12-17T10:00:00Z",
-          "p10_eur_mwh": 141.84,
-          "p50_eur_mwh": 282.54,
-          "p90_eur_mwh": 439.698,
-          "p10_oere_kwh": 105.813,
-          "p50_oere_kwh": 210.775,
-          "p90_oere_kwh": 328.014
+          "p10_eur_mwh": 179.426,
+          "p50_eur_mwh": 295.928,
+          "p90_eur_mwh": 361.099,
+          "p10_oere_kwh": 133.852,
+          "p50_oere_kwh": 220.762,
+          "p90_oere_kwh": 269.38
         },
         {
           "time": "2026-12-17T11:00:00Z",
-          "p10_eur_mwh": 142.348,
-          "p50_eur_mwh": 276.368,
-          "p90_eur_mwh": 427.26,
-          "p10_oere_kwh": 106.191,
-          "p50_oere_kwh": 206.17,
-          "p90_oere_kwh": 318.736
+          "p10_eur_mwh": 178.703,
+          "p50_eur_mwh": 285.144,
+          "p90_eur_mwh": 357.134,
+          "p10_oere_kwh": 133.313,
+          "p50_oere_kwh": 212.717,
+          "p90_oere_kwh": 266.422
         },
         {
           "time": "2026-12-17T12:00:00Z",
-          "p10_eur_mwh": 158.585,
-          "p50_eur_mwh": 272.701,
-          "p90_eur_mwh": 371.203,
-          "p10_oere_kwh": 118.305,
-          "p50_oere_kwh": 203.435,
-          "p90_oere_kwh": 276.917
+          "p10_eur_mwh": 155.594,
+          "p50_eur_mwh": 276.64,
+          "p90_eur_mwh": 395.434,
+          "p10_oere_kwh": 116.073,
+          "p50_oere_kwh": 206.374,
+          "p90_oere_kwh": 294.993
         },
         {
           "time": "2026-12-17T13:00:00Z",
-          "p10_eur_mwh": 168.17,
-          "p50_eur_mwh": 279.372,
-          "p90_eur_mwh": 367.966,
-          "p10_oere_kwh": 125.455,
-          "p50_oere_kwh": 208.411,
-          "p90_oere_kwh": 274.503
+          "p10_eur_mwh": 169.045,
+          "p50_eur_mwh": 287.655,
+          "p90_eur_mwh": 397.425,
+          "p10_oere_kwh": 126.108,
+          "p50_oere_kwh": 214.59,
+          "p90_oere_kwh": 296.479
         },
         {
           "time": "2026-12-17T14:00:00Z",
-          "p10_eur_mwh": 168.095,
-          "p50_eur_mwh": 286.331,
-          "p90_eur_mwh": 377.006,
-          "p10_oere_kwh": 125.399,
-          "p50_oere_kwh": 213.603,
-          "p90_oere_kwh": 281.246
+          "p10_eur_mwh": 177.585,
+          "p50_eur_mwh": 301.133,
+          "p90_eur_mwh": 419.718,
+          "p10_oere_kwh": 132.478,
+          "p50_oere_kwh": 224.646,
+          "p90_oere_kwh": 313.11
         },
         {
           "time": "2026-12-17T15:00:00Z",
-          "p10_eur_mwh": 185.726,
-          "p50_eur_mwh": 302.388,
-          "p90_eur_mwh": 436.945,
-          "p10_oere_kwh": 138.552,
-          "p50_oere_kwh": 225.582,
-          "p90_oere_kwh": 325.961
+          "p10_eur_mwh": 189.698,
+          "p50_eur_mwh": 313.653,
+          "p90_eur_mwh": 455.57,
+          "p10_oere_kwh": 141.515,
+          "p50_oere_kwh": 233.985,
+          "p90_oere_kwh": 339.855
         },
         {
           "time": "2026-12-17T16:00:00Z",
-          "p10_eur_mwh": 184.691,
-          "p50_eur_mwh": 312.727,
-          "p90_eur_mwh": 439.75,
-          "p10_oere_kwh": 137.78,
-          "p50_oere_kwh": 233.294,
-          "p90_oere_kwh": 328.053
+          "p10_eur_mwh": 191.764,
+          "p50_eur_mwh": 330.101,
+          "p90_eur_mwh": 463.338,
+          "p10_oere_kwh": 143.056,
+          "p50_oere_kwh": 246.255,
+          "p90_oere_kwh": 345.65
         },
         {
           "time": "2026-12-17T17:00:00Z",
-          "p10_eur_mwh": 184.565,
-          "p50_eur_mwh": 314.721,
-          "p90_eur_mwh": 437.541,
-          "p10_oere_kwh": 137.686,
-          "p50_oere_kwh": 234.782,
-          "p90_oere_kwh": 326.405
+          "p10_eur_mwh": 190.325,
+          "p50_eur_mwh": 329.024,
+          "p90_eur_mwh": 448.503,
+          "p10_oere_kwh": 141.983,
+          "p50_oere_kwh": 245.452,
+          "p90_oere_kwh": 334.583
         },
         {
           "time": "2026-12-17T18:00:00Z",
-          "p10_eur_mwh": 170.411,
-          "p50_eur_mwh": 294.832,
-          "p90_eur_mwh": 434.021,
-          "p10_oere_kwh": 127.127,
-          "p50_oere_kwh": 219.944,
-          "p90_oere_kwh": 323.779
+          "p10_eur_mwh": 170.527,
+          "p50_eur_mwh": 300.111,
+          "p90_eur_mwh": 428.263,
+          "p10_oere_kwh": 127.213,
+          "p50_oere_kwh": 223.883,
+          "p90_oere_kwh": 319.484
         },
         {
           "time": "2026-12-17T19:00:00Z",
-          "p10_eur_mwh": 154.649,
-          "p50_eur_mwh": 274.069,
-          "p90_eur_mwh": 363.417,
-          "p10_oere_kwh": 115.368,
-          "p50_oere_kwh": 204.456,
-          "p90_oere_kwh": 271.109
+          "p10_eur_mwh": 161.931,
+          "p50_eur_mwh": 277.973,
+          "p90_eur_mwh": 382.839,
+          "p10_oere_kwh": 120.801,
+          "p50_oere_kwh": 207.368,
+          "p90_oere_kwh": 285.598
         },
         {
           "time": "2026-12-17T20:00:00Z",
-          "p10_eur_mwh": 151.42,
-          "p50_eur_mwh": 257.182,
-          "p90_eur_mwh": 351.696,
-          "p10_oere_kwh": 112.959,
-          "p50_oere_kwh": 191.858,
-          "p90_oere_kwh": 262.365
+          "p10_eur_mwh": 163.054,
+          "p50_eur_mwh": 257.467,
+          "p90_eur_mwh": 369.801,
+          "p10_oere_kwh": 121.638,
+          "p50_oere_kwh": 192.07,
+          "p90_oere_kwh": 275.872
         },
         {
           "time": "2026-12-17T21:00:00Z",
-          "p10_eur_mwh": 144.64,
-          "p50_eur_mwh": 237.171,
-          "p90_eur_mwh": 327.524,
-          "p10_oere_kwh": 107.902,
-          "p50_oere_kwh": 176.93,
-          "p90_oere_kwh": 244.333
+          "p10_eur_mwh": 156.721,
+          "p50_eur_mwh": 242.872,
+          "p90_eur_mwh": 327.159,
+          "p10_oere_kwh": 116.914,
+          "p50_oere_kwh": 181.182,
+          "p90_oere_kwh": 244.061
         },
         {
           "time": "2026-12-17T22:00:00Z",
-          "p10_eur_mwh": 129.233,
-          "p50_eur_mwh": 224.618,
-          "p90_eur_mwh": 317.686,
-          "p10_oere_kwh": 96.408,
-          "p50_oere_kwh": 167.565,
-          "p90_oere_kwh": 236.994
+          "p10_eur_mwh": 144.541,
+          "p50_eur_mwh": 215.381,
+          "p90_eur_mwh": 309.351,
+          "p10_oere_kwh": 107.828,
+          "p50_oere_kwh": 160.674,
+          "p90_oere_kwh": 230.776
         },
         {
           "time": "2026-12-17T23:00:00Z",
-          "p10_eur_mwh": 112.748,
-          "p50_eur_mwh": 196.66,
-          "p90_eur_mwh": 294.639,
-          "p10_oere_kwh": 84.11,
-          "p50_oere_kwh": 146.709,
-          "p90_oere_kwh": 219.8
+          "p10_eur_mwh": 156.889,
+          "p50_eur_mwh": 214.561,
+          "p90_eur_mwh": 310.063,
+          "p10_oere_kwh": 117.039,
+          "p50_oere_kwh": 160.062,
+          "p90_oere_kwh": 231.307
         },
         {
           "time": "2026-12-18T00:00:00Z",
-          "p10_eur_mwh": 85.934,
-          "p50_eur_mwh": 172.584,
-          "p90_eur_mwh": 272.807,
-          "p10_oere_kwh": 64.107,
-          "p50_oere_kwh": 128.747,
-          "p90_oere_kwh": 203.514
+          "p10_eur_mwh": 154.805,
+          "p50_eur_mwh": 207.971,
+          "p90_eur_mwh": 305.322,
+          "p10_oere_kwh": 115.485,
+          "p50_oere_kwh": 155.146,
+          "p90_oere_kwh": 227.77
         },
         {
           "time": "2026-12-18T01:00:00Z",
-          "p10_eur_mwh": 92.154,
-          "p50_eur_mwh": 175.456,
-          "p90_eur_mwh": 270.053,
-          "p10_oere_kwh": 68.747,
-          "p50_oere_kwh": 130.89,
-          "p90_oere_kwh": 201.46
+          "p10_eur_mwh": 153.667,
+          "p50_eur_mwh": 207.712,
+          "p90_eur_mwh": 302.929,
+          "p10_oere_kwh": 114.636,
+          "p50_oere_kwh": 154.953,
+          "p90_oere_kwh": 225.985
         },
         {
           "time": "2026-12-18T02:00:00Z",
-          "p10_eur_mwh": 91.086,
-          "p50_eur_mwh": 174.776,
-          "p90_eur_mwh": 263.131,
-          "p10_oere_kwh": 67.951,
-          "p50_oere_kwh": 130.383,
-          "p90_oere_kwh": 196.296
+          "p10_eur_mwh": 151.855,
+          "p50_eur_mwh": 206.936,
+          "p90_eur_mwh": 300.398,
+          "p10_oere_kwh": 113.284,
+          "p50_oere_kwh": 154.374,
+          "p90_oere_kwh": 224.097
         },
         {
           "time": "2026-12-18T03:00:00Z",
-          "p10_eur_mwh": 91.097,
-          "p50_eur_mwh": 174.004,
-          "p90_eur_mwh": 263.093,
-          "p10_oere_kwh": 67.958,
-          "p50_oere_kwh": 129.807,
-          "p90_oere_kwh": 196.268
+          "p10_eur_mwh": 148.052,
+          "p50_eur_mwh": 205.73,
+          "p90_eur_mwh": 299.564,
+          "p10_oere_kwh": 110.447,
+          "p50_oere_kwh": 153.475,
+          "p90_oere_kwh": 223.475
         },
         {
           "time": "2026-12-18T04:00:00Z",
-          "p10_eur_mwh": 90.54,
-          "p50_eur_mwh": 175.804,
-          "p90_eur_mwh": 262.344,
-          "p10_oere_kwh": 67.543,
-          "p50_oere_kwh": 131.15,
-          "p90_oere_kwh": 195.709
+          "p10_eur_mwh": 150.278,
+          "p50_eur_mwh": 210.88,
+          "p90_eur_mwh": 303.745,
+          "p10_oere_kwh": 112.107,
+          "p50_oere_kwh": 157.316,
+          "p90_oere_kwh": 226.594
         },
         {
           "time": "2026-12-18T05:00:00Z",
-          "p10_eur_mwh": 94.831,
-          "p50_eur_mwh": 201.918,
-          "p90_eur_mwh": 309.332,
-          "p10_oere_kwh": 70.744,
-          "p50_oere_kwh": 150.631,
-          "p90_oere_kwh": 230.761
+          "p10_eur_mwh": 157.463,
+          "p50_eur_mwh": 253.623,
+          "p90_eur_mwh": 364.669,
+          "p10_oere_kwh": 117.467,
+          "p50_oere_kwh": 189.203,
+          "p90_oere_kwh": 272.043
         },
         {
           "time": "2026-12-18T06:00:00Z",
-          "p10_eur_mwh": 103.032,
-          "p50_eur_mwh": 218.276,
-          "p90_eur_mwh": 357.462,
-          "p10_oere_kwh": 76.862,
-          "p50_oere_kwh": 162.834,
-          "p90_oere_kwh": 266.666
+          "p10_eur_mwh": 169.013,
+          "p50_eur_mwh": 296.591,
+          "p90_eur_mwh": 430.746,
+          "p10_oere_kwh": 126.084,
+          "p50_oere_kwh": 221.257,
+          "p90_oere_kwh": 321.337
         },
         {
           "time": "2026-12-18T07:00:00Z",
-          "p10_eur_mwh": 108.016,
-          "p50_eur_mwh": 233.746,
-          "p90_eur_mwh": 374.752,
-          "p10_oere_kwh": 80.58,
-          "p50_oere_kwh": 174.375,
-          "p90_oere_kwh": 279.565
+          "p10_eur_mwh": 178.581,
+          "p50_eur_mwh": 309.832,
+          "p90_eur_mwh": 453.067,
+          "p10_oere_kwh": 133.221,
+          "p50_oere_kwh": 231.135,
+          "p90_oere_kwh": 337.988
         },
         {
           "time": "2026-12-18T08:00:00Z",
-          "p10_eur_mwh": 121.82,
-          "p50_eur_mwh": 233.715,
-          "p90_eur_mwh": 372.551,
-          "p10_oere_kwh": 90.878,
-          "p50_oere_kwh": 174.352,
-          "p90_oere_kwh": 277.923
+          "p10_eur_mwh": 173.847,
+          "p50_eur_mwh": 306.35,
+          "p90_eur_mwh": 447.526,
+          "p10_oere_kwh": 129.69,
+          "p50_oere_kwh": 228.537,
+          "p90_oere_kwh": 333.854
         },
         {
           "time": "2026-12-18T09:00:00Z",
-          "p10_eur_mwh": 121.279,
-          "p50_eur_mwh": 226.836,
-          "p90_eur_mwh": 348.282,
-          "p10_oere_kwh": 90.474,
-          "p50_oere_kwh": 169.22,
-          "p90_oere_kwh": 259.818
+          "p10_eur_mwh": 168.774,
+          "p50_eur_mwh": 302.175,
+          "p90_eur_mwh": 442.471,
+          "p10_oere_kwh": 125.905,
+          "p50_oere_kwh": 225.422,
+          "p90_oere_kwh": 330.084
         },
         {
           "time": "2026-12-18T10:00:00Z",
-          "p10_eur_mwh": 106.886,
-          "p50_eur_mwh": 209.566,
-          "p90_eur_mwh": 336.916,
-          "p10_oere_kwh": 79.737,
-          "p50_oere_kwh": 156.336,
-          "p90_oere_kwh": 251.34
+          "p10_eur_mwh": 157.626,
+          "p50_eur_mwh": 289.187,
+          "p90_eur_mwh": 408.295,
+          "p10_oere_kwh": 117.589,
+          "p50_oere_kwh": 215.733,
+          "p90_oere_kwh": 304.588
         },
         {
           "time": "2026-12-18T11:00:00Z",
-          "p10_eur_mwh": 107.867,
-          "p50_eur_mwh": 195.674,
-          "p90_eur_mwh": 333.261,
-          "p10_oere_kwh": 80.469,
-          "p50_oere_kwh": 145.973,
-          "p90_oere_kwh": 248.613
+          "p10_eur_mwh": 157.663,
+          "p50_eur_mwh": 281.774,
+          "p90_eur_mwh": 404.432,
+          "p10_oere_kwh": 117.616,
+          "p50_oere_kwh": 210.203,
+          "p90_oere_kwh": 301.706
+        },
+        {
+          "time": "2026-12-18T12:00:00Z",
+          "p10_eur_mwh": 162.482,
+          "p50_eur_mwh": 264.199,
+          "p90_eur_mwh": 386.317,
+          "p10_oere_kwh": 121.211,
+          "p50_oere_kwh": 197.092,
+          "p90_oere_kwh": 288.192
+        },
+        {
+          "time": "2026-12-18T13:00:00Z",
+          "p10_eur_mwh": 170.767,
+          "p50_eur_mwh": 288.852,
+          "p90_eur_mwh": 394.732,
+          "p10_oere_kwh": 127.392,
+          "p50_oere_kwh": 215.484,
+          "p90_oere_kwh": 294.47
+        },
+        {
+          "time": "2026-12-18T14:00:00Z",
+          "p10_eur_mwh": 180.797,
+          "p50_eur_mwh": 305.42,
+          "p90_eur_mwh": 407.877,
+          "p10_oere_kwh": 134.875,
+          "p50_oere_kwh": 227.843,
+          "p90_oere_kwh": 304.276
+        },
+        {
+          "time": "2026-12-18T15:00:00Z",
+          "p10_eur_mwh": 189.77,
+          "p50_eur_mwh": 332.941,
+          "p90_eur_mwh": 524.647,
+          "p10_oere_kwh": 141.569,
+          "p50_oere_kwh": 248.374,
+          "p90_oere_kwh": 391.387
+        },
+        {
+          "time": "2026-12-18T16:00:00Z",
+          "p10_eur_mwh": 191.289,
+          "p50_eur_mwh": 344.627,
+          "p90_eur_mwh": 532.928,
+          "p10_oere_kwh": 142.701,
+          "p50_oere_kwh": 257.091,
+          "p90_oere_kwh": 397.564
+        },
+        {
+          "time": "2026-12-18T17:00:00Z",
+          "p10_eur_mwh": 191.289,
+          "p50_eur_mwh": 347.921,
+          "p90_eur_mwh": 520.569,
+          "p10_oere_kwh": 142.701,
+          "p50_oere_kwh": 259.549,
+          "p90_oere_kwh": 388.344
+        },
+        {
+          "time": "2026-12-18T18:00:00Z",
+          "p10_eur_mwh": 190.231,
+          "p50_eur_mwh": 343.59,
+          "p90_eur_mwh": 517.763,
+          "p10_oere_kwh": 141.913,
+          "p50_oere_kwh": 256.318,
+          "p90_oere_kwh": 386.251
+        },
+        {
+          "time": "2026-12-18T19:00:00Z",
+          "p10_eur_mwh": 186.625,
+          "p50_eur_mwh": 319.3,
+          "p90_eur_mwh": 459.164,
+          "p10_oere_kwh": 139.222,
+          "p50_oere_kwh": 238.198,
+          "p90_oere_kwh": 342.536
+        },
+        {
+          "time": "2026-12-18T20:00:00Z",
+          "p10_eur_mwh": 183.669,
+          "p50_eur_mwh": 302.359,
+          "p90_eur_mwh": 425.998,
+          "p10_oere_kwh": 137.017,
+          "p50_oere_kwh": 225.56,
+          "p90_oere_kwh": 317.794
+        },
+        {
+          "time": "2026-12-18T21:00:00Z",
+          "p10_eur_mwh": 181.149,
+          "p50_eur_mwh": 283.823,
+          "p90_eur_mwh": 368.862,
+          "p10_oere_kwh": 135.137,
+          "p50_oere_kwh": 211.732,
+          "p90_oere_kwh": 275.171
+        },
+        {
+          "time": "2026-12-18T22:00:00Z",
+          "p10_eur_mwh": 168.745,
+          "p50_eur_mwh": 257.563,
+          "p90_eur_mwh": 323.23,
+          "p10_oere_kwh": 125.884,
+          "p50_oere_kwh": 192.142,
+          "p90_oere_kwh": 241.13
+        },
+        {
+          "time": "2026-12-18T23:00:00Z",
+          "p10_eur_mwh": 132.061,
+          "p50_eur_mwh": 226.517,
+          "p90_eur_mwh": 284.771,
+          "p10_oere_kwh": 98.517,
+          "p50_oere_kwh": 168.982,
+          "p90_oere_kwh": 212.439
+        },
+        {
+          "time": "2026-12-19T00:00:00Z",
+          "p10_eur_mwh": 130.403,
+          "p50_eur_mwh": 222.255,
+          "p90_eur_mwh": 279.742,
+          "p10_oere_kwh": 97.281,
+          "p50_oere_kwh": 165.802,
+          "p90_oere_kwh": 208.688
+        },
+        {
+          "time": "2026-12-19T01:00:00Z",
+          "p10_eur_mwh": 129.444,
+          "p50_eur_mwh": 222.235,
+          "p90_eur_mwh": 274.659,
+          "p10_oere_kwh": 96.565,
+          "p50_oere_kwh": 165.787,
+          "p90_oere_kwh": 204.895
+        },
+        {
+          "time": "2026-12-19T02:00:00Z",
+          "p10_eur_mwh": 126.338,
+          "p50_eur_mwh": 213.769,
+          "p90_eur_mwh": 271.98,
+          "p10_oere_kwh": 94.248,
+          "p50_oere_kwh": 159.471,
+          "p90_oere_kwh": 202.897
+        },
+        {
+          "time": "2026-12-19T03:00:00Z",
+          "p10_eur_mwh": 123.641,
+          "p50_eur_mwh": 203.292,
+          "p90_eur_mwh": 271.98,
+          "p10_oere_kwh": 92.237,
+          "p50_oere_kwh": 151.656,
+          "p90_oere_kwh": 202.897
+        },
+        {
+          "time": "2026-12-19T04:00:00Z",
+          "p10_eur_mwh": 122.954,
+          "p50_eur_mwh": 201.989,
+          "p90_eur_mwh": 271.599,
+          "p10_oere_kwh": 91.724,
+          "p50_oere_kwh": 150.684,
+          "p90_oere_kwh": 202.613
+        },
+        {
+          "time": "2026-12-19T05:00:00Z",
+          "p10_eur_mwh": 126.647,
+          "p50_eur_mwh": 201.489,
+          "p90_eur_mwh": 281.781,
+          "p10_oere_kwh": 94.478,
+          "p50_oere_kwh": 150.311,
+          "p90_oere_kwh": 210.208
+        },
+        {
+          "time": "2026-12-19T06:00:00Z",
+          "p10_eur_mwh": 135.759,
+          "p50_eur_mwh": 219.357,
+          "p90_eur_mwh": 295.474,
+          "p10_oere_kwh": 101.277,
+          "p50_oere_kwh": 163.64,
+          "p90_oere_kwh": 220.423
+        },
+        {
+          "time": "2026-12-19T07:00:00Z",
+          "p10_eur_mwh": 136.229,
+          "p50_eur_mwh": 229.373,
+          "p90_eur_mwh": 306.864,
+          "p10_oere_kwh": 101.627,
+          "p50_oere_kwh": 171.112,
+          "p90_oere_kwh": 228.921
+        },
+        {
+          "time": "2026-12-19T08:00:00Z",
+          "p10_eur_mwh": 130.781,
+          "p50_eur_mwh": 228.957,
+          "p90_eur_mwh": 306.717,
+          "p10_oere_kwh": 97.562,
+          "p50_oere_kwh": 170.802,
+          "p90_oere_kwh": 228.811
+        },
+        {
+          "time": "2026-12-19T09:00:00Z",
+          "p10_eur_mwh": 125.668,
+          "p50_eur_mwh": 228.557,
+          "p90_eur_mwh": 301.668,
+          "p10_oere_kwh": 93.748,
+          "p50_oere_kwh": 170.503,
+          "p90_oere_kwh": 225.044
+        },
+        {
+          "time": "2026-12-19T10:00:00Z",
+          "p10_eur_mwh": 122.569,
+          "p50_eur_mwh": 224.985,
+          "p90_eur_mwh": 298.668,
+          "p10_oere_kwh": 91.437,
+          "p50_oere_kwh": 167.839,
+          "p90_oere_kwh": 222.806
+        },
+        {
+          "time": "2026-12-19T11:00:00Z",
+          "p10_eur_mwh": 124.745,
+          "p50_eur_mwh": 225.719,
+          "p90_eur_mwh": 301.352,
+          "p10_oere_kwh": 93.06,
+          "p50_oere_kwh": 168.387,
+          "p90_oere_kwh": 224.809
         }
       ]
     }

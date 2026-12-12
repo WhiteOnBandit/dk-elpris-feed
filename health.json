@@ -1,23 +1,44 @@
 {
-  "generated_at": "2026-12-12T12:06:18Z",
-  "last_success_at": "2026-12-11T12:06:01Z",
+  "generated_at": "2026-12-12T12:36:03Z",
+  "last_success_at": "2026-12-12T12:36:03Z",
   "origin_utc": "2026-12-12T12:00:00Z",
-  "published": false,
-  "detail": "Kendt day-ahead er ikke komplet.",
-  "coverage_note": "De udgivne P10–P90 er de rå kvantiler og ikke et 80-procents-bånd. Den målte dækning på udgivne forecasts står i accuracy.json.",
+  "price_max_utc": "2026-12-13T22:00:00Z",
+  "weather_run_utc": "2026-12-12T00:00:00Z",
+  "model_version": "model-v3",
+  "model_source": "retrained",
+  "level_correction": {
+    "2": 0.0929,
+    "3": 0.1003,
+    "4": 0.1271,
+    "5": 0.1583,
+    "6": 0.1517,
+    "7": 0.1516
+  },
+  "interval_calibration": {
+    "2": 0.0136,
+    "3": 0.0717,
+    "4": 0.0728,
+    "5": 0.1208,
+    "6": 0.2357,
+    "7": 0.1941
+  },
+  "training_rows": 95838,
+  "training_origins": 363,
+  "training_window_start_utc": "2025-12-13T12:00:00Z",
+  "training_window_end_utc": "2026-12-10T12:00:00Z",
+  "training_skipped_days": 0,
+  "training_warning": null,
+  "published": true,
+  "coverage_note": "P10–P90 justeres hver dag ud fra modellens fejl de seneste 28 dage og sigter mod, at 80 procent af timerne ligger inden for. Den målte dækning står i accuracy.json.",
   "published_forecast_note": "Published forecast excludes known day-ahead hours; those prices are published separately in actuals.json.",
-  "issued_run_count": 775,
-  "region_days": 775,
+  "issued_run_count": 776,
+  "region_days": 776,
   "dmi_days": 57,
   "energinet_days": 64,
   "umm_days": 1438,
   "archive_missing_dates": {
-    "ecmwf": [
-      "2026-12-12"
-    ],
-    "ecmwf_region": [
-      "2026-12-12"
-    ],
+    "ecmwf": [],
+    "ecmwf_region": [],
     "dmi": [
       "2026-10-17",
       "2026-10-18",
@@ -33,7 +54,7 @@
     ]
   },
   "archive_complete": false,
-  "started_local": "2026-12-12T13:05",
+  "started_local": "2026-12-12T13:35",
   "schedule_late": false,
   "snapshot_warning": null
 }
