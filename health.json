@@ -1,40 +1,33 @@
 {
-  "generated_at": "2026-12-12T12:36:03Z",
-  "last_success_at": "2026-12-12T12:36:03Z",
-  "origin_utc": "2026-12-12T12:00:00Z",
-  "price_max_utc": "2026-12-13T22:00:00Z",
-  "weather_run_utc": "2026-12-12T00:00:00Z",
-  "model_version": "model-v3",
+  "generated_at": "2026-12-13T12:05:50Z",
+  "last_success_at": "2026-12-13T12:05:50Z",
+  "origin_utc": "2026-12-13T12:00:00Z",
+  "price_max_utc": "2026-12-14T22:00:00Z",
+  "weather_run_utc": "2026-12-13T00:00:00Z",
+  "model_version": "model-v4",
   "model_source": "retrained",
-  "level_correction": {
-    "2": 0.0929,
-    "3": 0.1003,
-    "4": 0.1271,
-    "5": 0.1583,
-    "6": 0.1517,
-    "7": 0.1516
-  },
+  "level_correction": null,
   "interval_calibration": {
-    "2": 0.0136,
-    "3": 0.0717,
-    "4": 0.0728,
-    "5": 0.1208,
-    "6": 0.2357,
-    "7": 0.1941
+    "2": 0.0821,
+    "3": 0.1157,
+    "4": 0.1244,
+    "5": 0.145,
+    "6": 0.2905,
+    "7": 0.2346
   },
   "training_rows": 95838,
   "training_origins": 363,
-  "training_window_start_utc": "2025-12-13T12:00:00Z",
-  "training_window_end_utc": "2026-12-10T12:00:00Z",
+  "training_window_start_utc": "2025-12-14T12:00:00Z",
+  "training_window_end_utc": "2026-12-11T12:00:00Z",
   "training_skipped_days": 0,
   "training_warning": null,
   "published": true,
   "coverage_note": "P10–P90 justeres hver dag ud fra modellens fejl de seneste 28 dage og sigter mod, at 80 procent af timerne ligger inden for. Den målte dækning står i accuracy.json.",
   "published_forecast_note": "Published forecast excludes known day-ahead hours; those prices are published separately in actuals.json.",
-  "issued_run_count": 776,
-  "region_days": 776,
-  "dmi_days": 57,
-  "energinet_days": 64,
+  "issued_run_count": 777,
+  "region_days": 777,
+  "dmi_days": 58,
+  "energinet_days": 65,
   "umm_days": 1438,
   "archive_missing_dates": {
     "ecmwf": [],
@@ -44,17 +37,18 @@
       "2026-10-18",
       "2026-10-19",
       "2026-10-20",
-      "2026-12-12"
+      "2026-12-13"
     ],
     "energinet": [],
     "umm": [
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-12"
     ]
   },
   "archive_complete": false,
-  "started_local": "2026-12-12T13:35",
+  "started_local": "2026-12-13T13:05",
   "schedule_late": false,
   "snapshot_warning": null
 }
