@@ -1,43 +1,29 @@
 {
-  "generated_at": "2026-12-14T12:35:54Z",
+  "generated_at": "2026-12-15T12:05:55Z",
   "last_success_at": "2026-12-14T12:35:54Z",
-  "origin_utc": "2026-12-14T12:00:00Z",
-  "price_max_utc": "2026-12-15T22:00:00Z",
-  "weather_run_utc": "2026-12-14T00:00:00Z",
-  "model_version": "model-v4",
-  "model_source": "retrained",
-  "level_correction": null,
-  "interval_calibration": {
-    "2": 0.0944,
-    "3": 0.0965,
-    "4": 0.1163,
-    "5": 0.1512,
-    "6": 0.2777,
-    "7": 0.2122
-  },
-  "training_rows": 95838,
-  "training_origins": 363,
-  "training_window_start_utc": "2025-12-15T12:00:00Z",
-  "training_window_end_utc": "2026-12-12T12:00:00Z",
-  "training_skipped_days": 0,
-  "training_warning": null,
-  "published": true,
-  "coverage_note": "P10–P90 justeres hver dag ud fra modellens fejl de seneste 28 dage og sigter mod, at 80 procent af timerne ligger inden for. Den målte dækning står i accuracy.json.",
+  "origin_utc": "2026-12-15T12:00:00Z",
+  "published": false,
+  "detail": "Kendt day-ahead er ikke komplet.",
+  "coverage_note": "De udgivne P10–P90 er de rå kvantiler og ikke et 80-procents-bånd. Den målte dækning på udgivne forecasts står i accuracy.json.",
   "published_forecast_note": "Published forecast excludes known day-ahead hours; those prices are published separately in actuals.json.",
   "issued_run_count": 778,
   "region_days": 778,
-  "dmi_days": 59,
-  "energinet_days": 66,
+  "dmi_days": 60,
+  "energinet_days": 67,
   "umm_days": 1438,
   "archive_missing_dates": {
-    "ecmwf": [],
-    "ecmwf_region": [],
+    "ecmwf": [
+      "2026-12-15"
+    ],
+    "ecmwf_region": [
+      "2026-12-15"
+    ],
     "dmi": [
       "2026-10-17",
       "2026-10-18",
       "2026-10-19",
       "2026-10-20",
-      "2026-12-14"
+      "2026-12-15"
     ],
     "energinet": [],
     "umm": [
@@ -45,11 +31,12 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-12",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ]
   },
   "archive_complete": false,
-  "started_local": "2026-12-14T13:35",
+  "started_local": "2026-12-15T13:05",
   "schedule_late": false,
   "snapshot_warning": null
 }
