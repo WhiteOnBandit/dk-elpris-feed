@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-16T12:49:19Z",
+  "generated_at": "2026-12-17T12:07:16Z",
   "jobs": {
     "forecast": {
       "conclusion": null,
       "status": "in_progress",
       "event": "workflow_dispatch",
-      "started_at": "2026-12-16T12:35:08Z",
+      "started_at": "2026-12-17T12:05:09Z",
       "late": false
     },
     "dmi-snapshot": {
       "conclusion": "success",
       "status": "completed",
       "event": "schedule",
-      "started_at": "2026-12-16T07:19:47Z",
+      "started_at": "2026-12-17T07:20:53Z",
       "late": false
     },
     "ecmwf-backfill": {
       "conclusion": "success",
       "status": "completed",
       "event": "schedule",
-      "started_at": "2026-12-14T05:49:24Z",
+      "started_at": "2026-12-16T15:35:28Z",
       "late": false
     },
     "train": {
