@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:19:00Z",
+  "generated_at": "2026-12-28T21:03:48Z",
   "jobs": {
     "forecast": {
       "conclusion": null,
@@ -11,8 +11,8 @@
     "dmi-snapshot": {
       "conclusion": "success",
       "status": "completed",
-      "event": "schedule",
-      "started_at": "2026-12-28T07:22:44Z",
+      "event": "daily",
+      "started_at": "2026-12-28T21:03:15Z",
       "late": false
     },
     "ecmwf-backfill": {
