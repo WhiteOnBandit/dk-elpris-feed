@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T12:06:02Z",
+  "generated_at": "2026-12-28T13:17:56Z",
   "unit": "EUR/MWh",
-  "scored_publications": 76,
+  "scored_publications": 77,
   "model_beats_baselines_30d": true,
-  "note": "Over de seneste 30 udgivelser med realiserede timer er modellens MAE lavere end begge naive regler (MAE 84.2 mod 86.0 for same_hour_yesterday). P10–P90 dækkede 62 procent af timerne.",
+  "note": "Over de seneste 30 udgivelser med realiserede timer er modellens MAE lavere end begge naive regler (MAE 82.8 mod 83.5 for same_hour_yesterday). P10–P90 dækkede 61 procent af timerne.",
   "rolling": {
     "7": {
       "days": 7,
@@ -11,103 +11,103 @@
         "lightgbm": {
           "days": 7,
           "n": 1252,
-          "mae": 61.791,
+          "mae": 67.07,
           "mae_by_horizon_day": [
             null,
-            52.099,
-            52.765,
-            62.501,
-            64.789,
-            69.307,
-            82.864
+            44.513,
+            52.0,
+            63.122,
+            71.135,
+            99.474,
+            97.263
           ],
           "hit_rate_3h_by_horizon_day": [
             null,
             0.214,
-            0.0,
-            0.333,
+            0.143,
+            0.5,
             0.1,
-            0.25,
-            0.0
+            0.0,
+            0.333
           ],
           "hit_rate_4h_by_horizon_day": [
             null,
             0.286,
+            0.286,
+            0.25,
             0.0,
-            0.083,
-            0.0,
-            0.375,
-            0.0
+            0.125,
+            0.333
           ],
-          "coverage": 0.47,
+          "coverage": 0.455,
           "coverage_by_horizon_day": [
             null,
-            0.357,
-            0.648,
-            0.496,
-            0.505,
-            0.422,
-            0.119
+            0.5,
+            0.639,
+            0.511,
+            0.43,
+            0.199,
+            0.186
           ]
         },
         "same_hour_yesterday": {
           "days": 7,
           "n": 1252,
-          "mae": 82.959,
+          "mae": 74.786,
           "mae_by_horizon_day": [
             null,
-            50.251,
-            56.982,
-            79.189,
-            86.328,
-            121.079,
-            150.283
+            49.355,
+            55.719,
+            63.113,
+            86.122,
+            109.069,
+            121.229
           ],
           "hit_rate_3h_by_horizon_day": [
             null,
             0.143,
-            0.143,
+            0.286,
             0.167,
             0.0,
-            0.25,
-            0.0
+            0.0,
+            0.333
           ],
           "hit_rate_4h_by_horizon_day": [
             null,
             0.214,
-            0.143,
+            0.286,
             0.25,
             0.1,
-            0.25,
-            0.0
+            0.0,
+            0.333
           ]
         },
         "same_hour_last_week": {
           "days": 7,
           "n": 1252,
-          "mae": 102.786,
+          "mae": 120.234,
           "mae_by_horizon_day": [
             null,
-            79.808,
-            87.226,
-            99.083,
-            105.324,
-            121.537,
-            156.348
+            98.864,
+            105.62,
+            111.916,
+            125.971,
+            151.998,
+            154.971
           ],
           "hit_rate_3h_by_horizon_day": [
             null,
-            0.571,
-            0.286,
+            0.429,
+            0.143,
             0.167,
-            0.2,
+            0.0,
             0.0,
             0.0
           ],
           "hit_rate_4h_by_horizon_day": [
             null,
-            0.286,
             0.143,
+            0.0,
             0.0,
             0.0,
             0.0,
@@ -122,218 +122,218 @@
         "lightgbm": {
           "days": 30,
           "n": 7370,
-          "mae": 84.211,
+          "mae": 82.839,
           "mae_by_horizon_day": [
             null,
-            57.557,
-            70.678,
-            82.233,
-            88.275,
-            101.677,
-            96.558
+            57.004,
+            70.901,
+            83.207,
+            90.62,
+            99.926,
+            86.58
           ],
           "hit_rate_3h_by_horizon_day": [
             null,
             0.283,
-            0.133,
-            0.362,
-            0.179,
-            0.278,
-            0.173
+            0.15,
+            0.379,
+            0.196,
+            0.241,
+            0.212
           ],
           "hit_rate_4h_by_horizon_day": [
             null,
             0.317,
-            0.2,
-            0.293,
-            0.268,
-            0.241,
-            0.135
+            0.25,
+            0.328,
+            0.25,
+            0.204,
+            0.173
           ],
-          "coverage": 0.619,
+          "coverage": 0.608,
           "coverage_by_horizon_day": [
             null,
             0.636,
-            0.675,
-            0.649,
-            0.608,
-            0.587,
-            0.556
+            0.671,
+            0.63,
+            0.583,
+            0.565,
+            0.562
           ]
         },
         "same_hour_yesterday": {
           "days": 30,
           "n": 7370,
-          "mae": 85.98,
+          "mae": 83.45,
           "mae_by_horizon_day": [
             null,
-            60.323,
-            71.413,
-            81.817,
-            88.452,
-            101.666,
-            104.901
+            59.209,
+            70.387,
+            81.315,
+            90.139,
+            97.208,
+            94.912
           ],
           "hit_rate_3h_by_horizon_day": [
             null,
             0.2,
-            0.167,
+            0.2,
             0.19,
             0.196,
-            0.333,
-            0.115
+            0.296,
+            0.154
           ],
           "hit_rate_4h_by_horizon_day": [
             null,
             0.217,
-            0.167,
+            0.2,
             0.155,
             0.161,
-            0.333,
-            0.192
+            0.296,
+            0.231
           ]
         },
         "same_hour_last_week": {
           "days": 30,
           "n": 7370,
-          "mae": 96.656,
+          "mae": 98.368,
           "mae_by_horizon_day": [
             null,
-            84.454,
-            94.729,
-            97.533,
-            99.068,
-            100.064,
-            99.551
+            87.762,
+            99.019,
+            100.552,
+            101.566,
+            101.129,
+            95.625
           ],
           "hit_rate_3h_by_horizon_day": [
             null,
-            0.433,
-            0.35,
+            0.417,
+            0.333,
             0.345,
             0.357,
-            0.37,
-            0.346
+            0.333,
+            0.327
           ],
           "hit_rate_4h_by_horizon_day": [
             null,
-            0.367,
-            0.317,
+            0.35,
+            0.3,
             0.31,
             0.321,
-            0.333,
-            0.308
+            0.296,
+            0.288
           ]
         }
       }
     },
     "90": {
-      "days": 76,
+      "days": 77,
       "methods": {
         "lightgbm": {
-          "days": 76,
-          "n": 19602,
-          "mae": 79.692,
+          "days": 77,
+          "n": 19868,
+          "mae": 79.782,
           "mae_by_horizon_day": [
             null,
-            61.651,
-            73.229,
-            78.867,
-            79.519,
-            87.035,
-            90.48
+            61.167,
+            72.808,
+            78.785,
+            79.832,
+            87.637,
+            90.857
           ],
           "hit_rate_3h_by_horizon_day": [
             null,
-            0.355,
-            0.257,
-            0.313,
-            0.284,
-            0.363,
-            0.264
+            0.351,
+            0.266,
+            0.322,
+            0.287,
+            0.345,
+            0.274
           ],
           "hit_rate_4h_by_horizon_day": [
             null,
-            0.276,
-            0.237,
-            0.307,
-            0.324,
-            0.267,
-            0.257
+            0.273,
+            0.26,
+            0.316,
+            0.32,
+            0.25,
+            0.267
           ],
-          "coverage": 0.418,
+          "coverage": 0.419,
           "coverage_by_horizon_day": [
             null,
-            0.423,
-            0.43,
-            0.424,
-            0.416,
+            0.431,
+            0.437,
+            0.425,
             0.415,
-            0.401
+            0.411,
+            0.398
           ]
         },
         "same_hour_yesterday": {
-          "days": 76,
-          "n": 19602,
-          "mae": 75.516,
+          "days": 77,
+          "n": 19868,
+          "mae": 75.193,
           "mae_by_horizon_day": [
             null,
-            51.513,
-            61.344,
-            71.425,
-            80.694,
-            87.931,
-            90.632
+            51.043,
+            60.701,
+            70.864,
+            80.547,
+            87.47,
+            90.922
           ],
           "hit_rate_3h_by_horizon_day": [
             null,
-            0.197,
-            0.197,
-            0.18,
-            0.203,
-            0.247,
-            0.181
+            0.195,
+            0.208,
+            0.178,
+            0.2,
+            0.23,
+            0.192
           ],
           "hit_rate_4h_by_horizon_day": [
             null,
-            0.191,
-            0.204,
-            0.153,
-            0.162,
-            0.199,
-            0.243
+            0.188,
+            0.214,
+            0.151,
+            0.16,
+            0.182,
+            0.253
           ]
         },
         "same_hour_last_week": {
-          "days": 76,
-          "n": 19602,
-          "mae": 90.345,
+          "days": 77,
+          "n": 19868,
+          "mae": 91.029,
           "mae_by_horizon_day": [
             null,
-            83.167,
-            91.076,
-            91.122,
-            91.66,
-            91.582,
-            90.286
+            83.94,
+            91.733,
+            91.787,
+            92.327,
+            92.259,
+            90.99
           ],
           "hit_rate_3h_by_horizon_day": [
             null,
-            0.355,
-            0.289,
-            0.3,
+            0.351,
+            0.286,
+            0.296,
+            0.293,
             0.297,
-            0.301,
-            0.319
+            0.315
           ],
           "hit_rate_4h_by_horizon_day": [
             null,
-            0.329,
+            0.325,
+            0.247,
             0.25,
-            0.253,
-            0.243,
             0.24,
-            0.257
+            0.236,
+            0.253
           ]
         }
       }
@@ -8226,8 +8226,8 @@
       "methods": {
         "lightgbm": {
           "days": 1,
-          "n": 240,
-          "mae": 56.124,
+          "n": 266,
+          "mae": 60.7,
           "mae_by_horizon_day": [
             null,
             60.27,
@@ -8235,7 +8235,7 @@
             15.126,
             68.391,
             88.313,
-            114.176
+            108.093
           ],
           "hit_rate_3h_by_horizon_day": [
             null,
@@ -8244,7 +8244,7 @@
             1.0,
             0.0,
             0.0,
-            0.0
+            1.0
           ],
           "hit_rate_4h_by_horizon_day": [
             null,
@@ -8253,9 +8253,9 @@
             0.5,
             0.0,
             0.0,
-            0.0
+            1.0
           ],
-          "coverage": 0.492,
+          "coverage": 0.444,
           "coverage_by_horizon_day": [
             null,
             0.308,
@@ -8263,13 +8263,13 @@
             0.958,
             0.042,
             0.25,
-            0.091
+            0.042
           ]
         },
         "same_hour_yesterday": {
           "days": 1,
-          "n": 240,
-          "mae": 91.702,
+          "n": 266,
+          "mae": 96.718,
           "mae_by_horizon_day": [
             null,
             121.933,
@@ -8277,7 +8277,7 @@
             69.621,
             132.266,
             119.083,
-            72.386
+            110.646
           ],
           "hit_rate_3h_by_horizon_day": [
             null,
@@ -8300,8 +8300,8 @@
         },
         "same_hour_last_week": {
           "days": 1,
-          "n": 240,
-          "mae": 105.421,
+          "n": 266,
+          "mae": 109.053,
           "mae_by_horizon_day": [
             null,
             106.226,
@@ -8309,7 +8309,7 @@
             35.962,
             144.688,
             167.208,
-            158.092
+            149.685
           ],
           "hit_rate_3h_by_horizon_day": [
             null,
@@ -8337,16 +8337,16 @@
       "methods": {
         "lightgbm": {
           "days": 1,
-          "n": 192,
-          "mae": 82.956,
+          "n": 240,
+          "mae": 95.353,
           "mae_by_horizon_day": [
             null,
             60.663,
             51.569,
             103.857,
             81.057,
-            136.322,
-            null
+            145.37,
+            135.385
           ],
           "hit_rate_3h_by_horizon_day": [
             null,
@@ -8354,8 +8354,8 @@
             0.0,
             0.0,
             0.0,
-            1.0,
-            null
+            0.0,
+            0.0
           ],
           "hit_rate_4h_by_horizon_day": [
             null,
@@ -8363,32 +8363,32 @@
             0.0,
             0.0,
             0.0,
-            1.0,
-            null
+            0.0,
+            0.0
           ],
-          "coverage": 0.38,
+          "coverage": 0.338,
           "coverage_by_horizon_day": [
             null,
             0.308,
             0.771,
             0.0,
             0.25,
-            0.727,
-            null
+            0.333,
+            0.364
           ]
         },
         "same_hour_yesterday": {
           "days": 1,
-          "n": 192,
-          "mae": 61.561,
+          "n": 240,
+          "mae": 58.493,
           "mae_by_horizon_day": [
             null,
             76.987,
             38.739,
             70.677,
             57.493,
-            82.111,
-            null
+            49.705,
+            74.508
           ],
           "hit_rate_3h_by_horizon_day": [
             null,
@@ -8396,8 +8396,8 @@
             0.0,
             0.0,
             0.0,
-            1.0,
-            null
+            0.0,
+            1.0
           ],
           "hit_rate_4h_by_horizon_day": [
             null,
@@ -8405,22 +8405,22 @@
             0.0,
             1.0,
             0.5,
-            1.0,
-            null
+            0.0,
+            1.0
           ]
         },
         "same_hour_last_week": {
           "days": 1,
-          "n": 192,
-          "mae": 109.758,
+          "n": 240,
+          "mae": 116.067,
           "mae_by_horizon_day": [
             null,
             34.552,
             35.962,
             144.688,
             167.208,
-            158.092,
-            null
+            149.685,
+            139.807
           ],
           "hit_rate_3h_by_horizon_day": [
             null,
@@ -8429,7 +8429,7 @@
             0.0,
             0.0,
             0.0,
-            null
+            0.0
           ],
           "hit_rate_4h_by_horizon_day": [
             null,
@@ -8438,7 +8438,7 @@
             0.0,
             0.0,
             0.0,
-            null
+            0.0
           ]
         }
       }
@@ -8448,15 +8448,15 @@
       "methods": {
         "lightgbm": {
           "days": 1,
-          "n": 144,
-          "mae": 88.999,
+          "n": 192,
+          "mae": 92.557,
           "mae_by_horizon_day": [
             null,
             45.33,
             107.014,
             92.126,
-            94.477,
-            null,
+            98.127,
+            105.615,
             null
           ],
           "hit_rate_3h_by_horizon_day": [
@@ -8464,8 +8464,8 @@
             0.0,
             0.0,
             0.0,
+            0.5,
             0.0,
-            null,
             null
           ],
           "hit_rate_4h_by_horizon_day": [
@@ -8474,31 +8474,31 @@
             0.0,
             0.0,
             0.0,
-            null,
+            0.0,
             null
           ],
-          "coverage": 0.194,
+          "coverage": 0.161,
           "coverage_by_horizon_day": [
             null,
             0.462,
             0.0,
             0.0,
-            0.727,
-            null,
+            0.333,
+            0.136,
             null
           ]
         },
         "same_hour_yesterday": {
           "days": 1,
-          "n": 144,
-          "mae": 101.847,
+          "n": 192,
+          "mae": 100.166,
           "mae_by_horizon_day": [
             null,
             60.531,
             120.227,
             107.044,
-            99.236,
-            null,
+            98.607,
+            91.633,
             null
           ],
           "hit_rate_3h_by_horizon_day": [
@@ -8507,7 +8507,7 @@
             1.0,
             1.0,
             0.0,
-            null,
+            0.0,
             null
           ],
           "hit_rate_4h_by_horizon_day": [
@@ -8516,21 +8516,21 @@
             1.0,
             0.5,
             0.0,
-            null,
+            0.0,
             null
           ]
         },
         "same_hour_last_week": {
           "days": 1,
-          "n": 144,
-          "mae": 137.23,
+          "n": 192,
+          "mae": 138.248,
           "mae_by_horizon_day": [
             null,
             50.464,
             144.688,
             167.208,
-            158.092,
-            null,
+            149.685,
+            139.807,
             null
           ],
           "hit_rate_3h_by_horizon_day": [
@@ -8539,7 +8539,7 @@
             0.0,
             0.0,
             0.0,
-            null,
+            0.0,
             null
           ],
           "hit_rate_4h_by_horizon_day": [
@@ -8548,7 +8548,7 @@
             0.0,
             0.0,
             0.0,
-            null,
+            0.0,
             null
           ]
         }
@@ -8559,14 +8559,14 @@
       "methods": {
         "lightgbm": {
           "days": 1,
-          "n": 96,
-          "mae": 60.111,
+          "n": 144,
+          "mae": 72.773,
           "mae_by_horizon_day": [
             null,
             58.391,
             55.878,
-            71.379,
-            null,
+            82.82,
+            104.711,
             null,
             null
           ],
@@ -8575,7 +8575,7 @@
             0.0,
             0.0,
             0.0,
-            null,
+            0.0,
             null,
             null
           ],
@@ -8584,31 +8584,31 @@
             0.0,
             0.0,
             0.0,
-            null,
+            0.0,
             null,
             null
           ],
-          "coverage": 0.406,
+          "coverage": 0.382,
           "coverage_by_horizon_day": [
             null,
             0.038,
             0.417,
-            0.818,
-            null,
+            0.375,
+            0.727,
             null,
             null
           ]
         },
         "same_hour_yesterday": {
           "days": 1,
-          "n": 96,
-          "mae": 42.405,
+          "n": 144,
+          "mae": 41.151,
           "mae_by_horizon_day": [
             null,
             53.202,
             41.948,
-            30.641,
-            null,
+            36.063,
+            36.268,
             null,
             null
           ],
@@ -8617,7 +8617,7 @@
             0.0,
             0.0,
             0.0,
-            null,
+            0.0,
             null,
             null
           ],
@@ -8626,21 +8626,21 @@
             0.0,
             0.0,
             0.0,
-            null,
+            0.0,
             null,
             null
           ]
         },
         "same_hour_last_week": {
           "days": 1,
-          "n": 96,
-          "mae": 161.617,
+          "n": 144,
+          "mae": 154.846,
           "mae_by_horizon_day": [
             null,
             154.28,
             167.208,
-            158.092,
-            null,
+            149.685,
+            139.807,
             null,
             null
           ],
@@ -8649,7 +8649,7 @@
             1.0,
             0.0,
             0.0,
-            null,
+            0.0,
             null,
             null
           ],
@@ -8658,7 +8658,7 @@
             0.0,
             0.0,
             0.0,
-            null,
+            0.0,
             null,
             null
           ]
@@ -8670,13 +8670,13 @@
       "methods": {
         "lightgbm": {
           "days": 1,
-          "n": 48,
-          "mae": 37.532,
+          "n": 96,
+          "mae": 43.862,
           "mae_by_horizon_day": [
             null,
             47.784,
-            25.416,
-            null,
+            39.331,
+            49.109,
             null,
             null,
             null
@@ -8685,7 +8685,81 @@
             null,
             0.5,
             0.0,
+            1.0,
             null,
+            null,
+            null
+          ],
+          "hit_rate_4h_by_horizon_day": [
+            null,
+            0.0,
+            1.0,
+            1.0,
+            null,
+            null,
+            null
+          ],
+          "coverage": 0.781,
+          "coverage_by_horizon_day": [
+            null,
+            0.385,
+            0.896,
+            1.0,
+            null,
+            null,
+            null
+          ]
+        },
+        "same_hour_yesterday": {
+          "days": 1,
+          "n": 96,
+          "mae": 12.895,
+          "mae_by_horizon_day": [
+            null,
+            3.639,
+            16.762,
+            15.395,
+            null,
+            null,
+            null
+          ],
+          "hit_rate_3h_by_horizon_day": [
+            null,
+            1.0,
+            0.0,
+            0.0,
+            null,
+            null,
+            null
+          ],
+          "hit_rate_4h_by_horizon_day": [
+            null,
+            0.5,
+            0.0,
+            0.0,
+            null,
+            null,
+            null
+          ]
+        },
+        "same_hour_last_week": {
+          "days": 1,
+          "n": 96,
+          "mae": 155.534,
+          "mae_by_horizon_day": [
+            null,
+            179.642,
+            149.685,
+            139.807,
+            null,
+            null,
+            null
+          ],
+          "hit_rate_3h_by_horizon_day": [
+            null,
+            0.0,
+            0.0,
+            0.0,
             null,
             null,
             null
@@ -8694,15 +8768,52 @@
             null,
             0.0,
             0.0,
+            0.0,
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "day": "2026-12-27",
+      "methods": {
+        "lightgbm": {
+          "days": 1,
+          "n": 48,
+          "mae": 26.581,
+          "mae_by_horizon_day": [
+            null,
+            24.42,
+            29.134,
             null,
             null,
             null,
             null
           ],
-          "coverage": 0.667,
+          "hit_rate_3h_by_horizon_day": [
+            null,
+            0.0,
+            1.0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "hit_rate_4h_by_horizon_day": [
+            null,
+            0.0,
+            1.0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "coverage": 1.0,
           "coverage_by_horizon_day": [
             null,
-            0.385,
+            1.0,
             1.0,
             null,
             null,
@@ -8713,11 +8824,11 @@
         "same_hour_yesterday": {
           "days": 1,
           "n": 48,
-          "mae": 10.251,
+          "mae": 12.009,
           "mae_by_horizon_day": [
             null,
-            3.639,
-            18.065,
+            15.4,
+            8.002,
             null,
             null,
             null,
@@ -8725,8 +8836,8 @@
           ],
           "hit_rate_3h_by_horizon_day": [
             null,
-            1.0,
             0.0,
+            1.0,
             null,
             null,
             null,
@@ -8734,8 +8845,8 @@
           ],
           "hit_rate_4h_by_horizon_day": [
             null,
-            0.5,
             0.0,
+            1.0,
             null,
             null,
             null,
@@ -8745,11 +8856,11 @@
         "same_hour_last_week": {
           "days": 1,
           "n": 48,
-          "mae": 169.765,
+          "mae": 141.304,
           "mae_by_horizon_day": [
             null,
-            179.642,
-            158.092,
+            142.571,
+            139.807,
             null,
             null,
             null,
