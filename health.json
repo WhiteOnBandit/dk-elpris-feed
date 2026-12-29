@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-28T13:06:10Z",
-  "last_success_at": "2026-12-28T13:06:10Z",
-  "origin_utc": "2026-12-28T12:00:00Z",
-  "price_max_utc": "2026-12-29T22:00:00Z",
-  "weather_run_utc": "2026-12-28T00:00:00Z",
+  "generated_at": "2026-12-29T12:21:26Z",
+  "last_success_at": "2026-12-29T12:21:26Z",
+  "origin_utc": "2026-12-29T12:00:00Z",
+  "price_max_utc": "2026-12-30T22:00:00Z",
+  "weather_run_utc": "2026-12-29T00:00:00Z",
   "model_version": "model-v5",
   "model_source": "retrained",
   "level_correction": null,
   "interval_calibration": {
-    "2": 0.2251,
-    "3": 0.1767,
-    "4": 0.2234,
-    "5": 0.166,
-    "6": 0.2862,
-    "7": 0.3126
+    "2": 0.1819,
+    "3": 0.1625,
+    "4": 0.2078,
+    "5": 0.1593,
+    "6": 0.3004,
+    "7": 0.3711
   },
   "training_rows": 95838,
   "training_origins": 363,
-  "training_window_start_utc": "2025-12-29T12:00:00Z",
-  "training_window_end_utc": "2026-12-26T12:00:00Z",
+  "training_window_start_utc": "2025-12-30T12:00:00Z",
+  "training_window_end_utc": "2026-12-27T12:00:00Z",
   "training_skipped_days": 0,
   "training_warning": null,
   "published": true,
   "coverage_note": "P10–P90 justeres hver dag ud fra modellens fejl de seneste 28 dage og sigter mod, at 80 procent af timerne ligger inden for. Den målte dækning står i accuracy.json.",
   "published_forecast_note": "Published forecast excludes known day-ahead hours; those prices are published separately in actuals.json.",
-  "issued_run_count": 792,
-  "region_days": 792,
-  "dmi_days": 73,
-  "energinet_days": 80,
+  "issued_run_count": 793,
+  "region_days": 793,
+  "dmi_days": 74,
+  "energinet_days": 81,
   "umm_days": 1438,
   "archive_missing_dates": {
     "ecmwf": [],
@@ -37,7 +37,7 @@
       "2026-10-18",
       "2026-10-19",
       "2026-10-20",
-      "2026-12-28"
+      "2026-12-29"
     ],
     "energinet": [],
     "umm": [
@@ -59,11 +59,12 @@
       "2026-12-24",
       "2026-12-25",
       "2026-12-26",
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ]
   },
   "archive_complete": false,
-  "started_local": "2026-12-28T14:05",
+  "started_local": "2026-12-29T13:21",
   "schedule_late": false,
   "snapshot_warning": null
 }
