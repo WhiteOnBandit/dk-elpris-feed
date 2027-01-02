@@ -1,18 +1,18 @@
 {
-  "generated_at": "2027-01-01T12:52:44Z",
+  "generated_at": "2027-01-02T12:36:19Z",
   "jobs": {
     "forecast": {
       "conclusion": "success",
       "status": "completed",
       "event": "daily",
-      "started_at": "2027-01-01T12:21:05Z",
+      "started_at": "2027-01-02T12:21:03Z",
       "late": false
     },
     "dmi-snapshot": {
       "conclusion": "success",
       "status": "completed",
       "event": "daily",
-      "started_at": "2027-01-01T12:21:05Z",
+      "started_at": "2027-01-02T12:21:03Z",
       "late": false
     },
     "ecmwf-backfill": {
